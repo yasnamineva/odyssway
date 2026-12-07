@@ -1,0 +1,1172 @@
+# Source changes — 2026-12-07
+
+Official sources changed (or could not be checked). A human must review
+each item, update the affected data, and bump `verified_at`.
+
+Watched 1618 sources: 244 changed, 812 first snapshots, 12 volatile (differ between fetches, not flagged), 209 newly unmonitorable, 113 still unmonitorable (unreachable, JS-rendered or bot-challenged).
+
+## Changed
+
+- **ec-schengen-area-page** — CONTENT CHANGED. Review https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en and re-verify: data/countries.json (membership list, Cyprus status).
+  - Removed: “Schengen area - Migration and Home Affairs - European Commission Skip to main content en Select your language Close EU official languages bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv la…”
+  - Removed: “This includes: the EU asylum system, legal migration, irregular migration and return, migration management in the Member States, migrant integration and statistics on migration to Europe.”
+  - Removed: “Asylum in the EU Determining the Member State responsible for an asylum application Reception conditions Temporary protection Who qualifies for international protection &nbsp; See all EU Immigration Portal Highly-qualified worker in Slovenia Highly-qualified worker in Spain Hi…”
+  - Removed: “What category do I fit into?”
+  - Removed: “EU Blue Card &nbsp; See all Irregular migration and return An effective, firm and fair EU return and readmission policy International Conference on a Global Alliance to Counter Migrant Smuggling Migrant smuggling The EU Return Coordinator 2025 International Conference of the G…”
+  - Added: “Schengen area - Migration and Home Affairs - European Commission Skip to main content en Select your language Close EU official languages bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano lv la…”
+  - Added: “Asylum in the EU Determining the Member State responsible for an asylum application Reception conditions Temporary protection Who qualifies for international protection &nbsp; See all Preventing illegal migration and migrant smuggling EU legal framework to prevent illegal migr…”
+- **ec-ees-policy-page** — CONTENT CHANGED. Review https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en and re-verify: /ees and /ees/what-to-expect content (rollout dates, data collected).
+  - Removed: “Entry-Exit System - Migration and Home Affairs - European Commission Skip to main content en Select your language Close EU official languages bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano l…”
+  - Removed: “This includes: the EU asylum system, legal migration, irregular migration and return, migration management in the Member States, migrant integration and statistics on migration to Europe.”
+  - Removed: “Asylum in the EU Determining the Member State responsible for an asylum application Reception conditions Temporary protection Who qualifies for international protection &nbsp; See all EU Immigration Portal Highly-qualified worker in Slovenia Highly-qualified worker in Spain Hi…”
+  - Removed: “What category do I fit into?”
+  - Removed: “EU Blue Card &nbsp; See all Irregular migration and return An effective, firm and fair EU return and readmission policy International Conference on a Global Alliance to Counter Migrant Smuggling Migrant smuggling The EU Return Coordinator 2025 International Conference of the G…”
+  - Added: “Entry-Exit System - Migration and Home Affairs - European Commission Skip to main content en Select your language Close EU official languages bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italiano l…”
+  - Added: “Asylum in the EU Determining the Member State responsible for an asylum application Reception conditions Temporary protection Who qualifies for international protection &nbsp; See all Preventing illegal migration and migrant smuggling EU legal framework to prevent illegal migr…”
+- **ec-short-stay-calculator-page** — CONTENT CHANGED. Review https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en and re-verify: engine rules, /rules/90-180-rule.
+  - Removed: “Short-stay calculator - Migration and Home Affairs - European Commission Skip to main content en Select your language Close EU official languages bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italia…”
+  - Removed: “This includes: the EU asylum system, legal migration, irregular migration and return, migration management in the Member States, migrant integration and statistics on migration to Europe.”
+  - Removed: “Asylum in the EU Determining the Member State responsible for an asylum application Reception conditions Temporary protection Who qualifies for international protection &nbsp; See all EU Immigration Portal Highly-qualified worker in Slovenia Highly-qualified worker in Spain Hi…”
+  - Removed: “What category do I fit into?”
+  - Removed: “EU Blue Card &nbsp; See all Irregular migration and return An effective, firm and fair EU return and readmission policy International Conference on a Global Alliance to Counter Migrant Smuggling Migrant smuggling The EU Return Coordinator 2025 International Conference of the G…”
+  - Added: “Short-stay calculator - Migration and Home Affairs - European Commission Skip to main content en Select your language Close EU official languages bg български es español cs čeština da dansk de Deutsch et eesti el ελληνικά en English fr français ga Gaeilge hr hrvatski it italia…”
+  - Added: “Asylum in the EU Determining the Member State responsible for an asylum application Reception conditions Temporary protection Who qualifies for international protection &nbsp; See all Preventing illegal migration and migrant smuggling EU legal framework to prevent illegal migr…”
+- **uk-standard-visitor** — CONTENT CHANGED. Review https://www.gov.uk/standard-visitor-visa and re-verify: data/entry-requirements.json (UK Standard Visitor route, ETA, stay length, documents).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **eulisa-home** — CONTENT CHANGED. Review https://www.eulisa.europa.eu/ and re-verify: eu-LISA announcements — EES/ETIAS operational news and official EU traveler app releases (tracked competitive risk per AGENTS.md §11).
+  - Removed: “eu-LISA | European Union Agency for the Operational Management of Large-Scale IT Systems in the Area of Freedom, Security and Justice Skip to main content eu-LISA Menu Main navigation Home About Open submenu About Back About Who We Are Discover eu-LISA Access to Documents Open…”
+  - Removed: “Type Highlight Publication Date 19/11/2026 eu-LISA sets strategic priorities for 2027 eu-LISA's Management Committee met in Tallinn on 6 and 7 October 2026 for a strategic retreat to discuss the Agency's priorities for 2027, review key operational and organisational developmen…”
+  - Removed: “Hosted at the premises of the European Commission Representation in Estonia, the meeting provided an opportunity to take stock of the Agency's...”
+  - Removed: “Type Highlight Publication Date 19/10/2026 See all updates Publications Eurodac Monthly Reports - 2026 Publication Type Reports Publication Date 25/11/2026 EES Quarterly Report - Q1 2026 Publication Type Reports Publication Date 10/07/2026 Eurodac Annual Statistics 2025 Public…”
+  - Added: “eu-LISA | European Union Agency for the Operational Management of Large-Scale IT Systems in the Area of Freedom, Security and Justice Skip to main content eu-LISA Menu Main navigation Home About Open submenu About Back About Who We Are Discover eu-LISA Access to Documents Open…”
+  - Added: “Progress and upcoming operational milestones Regarding the European Travel Information and Authorisation System (ETIAS), the...”
+  - Added: “Type Highlight Publication Date 04/12/2026 eu-LISA starts publishing monthly statistics on the new Eurodac eu-LISA has published the first series of monthly statistical reports on the use of the new Eurodac system, covering the period from June to October 2026.”
+  - Added: “Type Highlight Publication Date 19/11/2026 See all updates Publications Eurodac Monthly Reports - 2026 Publication Type Reports Publication Date 25/11/2026 EES Quarterly Report - Q1 2026 Publication Type Reports Publication Date 10/07/2026 Eurodac Annual Statistics 2025 Public…”
+- **ca-eta-eligibility** — CONTENT CHANGED. Review https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1016&top=16 and re-verify: data/entry-requirements.json (Canada eTA eligibility, stay length).
+  - Removed: “Page details Date modified:&#32; 2026-11-03 About this site Immigration and citizenship Help Centre Contact us Government of Canada All contacts Departments and agencies About government Themes and topics Jobs Immigration and citizenship Travel and tourism Business Benefits He…”
+  - Added: “Page details Date modified:&#32; 2026-11-30 About this site Immigration and citizenship Help Centre Contact us Government of Canada All contacts Departments and agencies About government Themes and topics Jobs Immigration and citizenship Travel and tourism Business Benefits He…”
+- **eu-cash-declaration-regulation** — CONTENT CHANGED. Review http://publications.europa.eu/resource/celex/32018R1672 and re-verify: data/customs-items.json (EU €10,000 cash declaration threshold), fetched via the Publications Office CELLAR API (eur-lex.europa.eu itself blocks automated fetching).
+  - Removed: “N 45 N44 reception-ID: PO-20260106-2817; environment: PROD; CERES: 4.29.5; IMMC2CDM: 3.2.3; workflow: CASELAW_METADATA_UPDATE; rules: caselaw-legacy-20250930-0; builddate: 2026-01-06T17:14:37.996; N 118 N43 reception-ID: PO-20260106-2817; environment: PROD; CERES: 4.29.5; IMMC…”
+  - Removed: “EDTSTADLER oj:JOL_2018_284_R_0003 2018 2021-06-03 oj:JOL_2018_284_R_0003 oj:JOL_2018_284_R_0003 N 113 N76 reception-ID: PO-20260106-2817; environment: PROD; CERES: 4.29.5; IMMC2CDM: 3.2.3; workflow: CASELAW_METADATA_UPDATE; rules: caselaw-legacy-20250930-0; builddate: 2026-01-…”
+  - Added: “reception-ID: PO-20260106-2817; environment: PROD; CERES: 4.29.5; IMMC2CDM: 3.2.3; workflow: CASELAW_METADATA_UPDATE; rules: caselaw-legacy-20250930-0; builddate: 2026-01-06T17:14:37.996; N 32 1 16 A16P1PTA) N 118 N44 reception-ID: PO-20260106-2817; environment: PROD; CERES: 4…”
+  - Added: “EDTSTADLER oj:JOL_2018_284_R_0003 2018 2021-06-03 oj:JOL_2018_284_R_0003 oj:JOL_2018_284_R_0003 RD {V|http://publications.europa.eu/resource/authority/fd_335/V} {ART|http://publications.europa.eu/resource/authority/fd_335/ART} 19.1 2024-06-03 N 22 72 reception-ID: PO-20261027-…”
+- **za-visa-exemption-list** — CONTENT CHANGED. Review https://www.dha.gov.za/index.php/immigration-services/exempt-countries and re-verify: data/entry-requirements.json (South Africa DHA visa exemption list — also watch for the new ETA's eligibility/fee terms once published).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **au-eta-subclass-601** — CONTENT CHANGED. Review https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601 and re-verify: data/entry-requirements.json (Australia ETA subclass 601 and eVisitor terms).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **ng-tourism-visa** — CONTENT CHANGED. Review https://immigration.gov.ng/info-center/tourism-visa-f5a/ and re-verify: data/entry-requirements.json (Nigeria Tourism Visa F5A e-Visa terms).
+  - Removed: “Previous Study Tour Visa – F7G Next Transit Visa – F3B Business (Frequently Travelled Executives) Visa – F4C March 30, 2025 Visiting (Single Entry) Visa – F6A March 30, 2025 Related Posts Events News Press release NIS Top Management, during a strategic meeting with the Czech J…”
+  - Added: “Previous Study Tour Visa – F7G Next Transit Visa – F3B Business (Frequently Travelled Executives) Visa – F4C March 30, 2025 Visiting (Single Entry) Visa – F6A March 30, 2025 Related Posts Events News The CGIS KN Nandap, paid a courtesy visit to the Fiscal Responsibility Commis…”
+- **tr-visa-information** — CONTENT CHANGED. Review https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa and re-verify: data/entry-requirements.json (Turkey visa-exemption regime, Law No. 6458; also the source for China's very recent 2026-01-02 visa-free grant — worth periodic recheck given how new that change is). Note: evisa.gov.tr — the domain named in secondary sources as Turkey's e-Visa portal — currently redirects to a private company; not used as a citation, but worth periodically re-checking..
+  - Removed: “Montenegro : Official and Ordinary passport holders are exempt from visa for their travels up to 90 days within 6 months starting from the first entry date.”
+  - Added: “Montenegro : Holders of official passports are exempt from visa for their travels up to 90 days within any 180 days period.”
+  - Added: “Ordinary passport holders are required to obtain visa to enter into Türkiye as of 7 December 2026.”
+- **in-evisa-tvoa** — CONTENT CHANGED. Review https://indianvisaonline.gov.in/evisa/tvoa.html and re-verify: data/entry-requirements.json (India e-Tourist Visa eligible-country list and terms).
+  - Removed: “Payment Helpdesk +91-022-65361671 (24 x 7) +91 1800-419-0073 (24 x 7) +91-99626 56444 (24 x 7) AXIS Bank Toll free Numbers from: USA : 1855 205 5577 Uk : 0808 178 5040 Singapore : 800 1206 355 Australia : 1800 153 861 UAE : 8000 3570 3218 Saudi Arabia : 800 850 0000 Qatar : 00…”
+  - Removed: “Razorpay Payment Support: Email : sng-service[at]razorpay[dot]com Contact number: 99626 56444 For queries related to the e-Visa application, visa processing or immigration, applicants should contact the relevant e-Visa/BoI support team.”
+  - Removed: “Close Authorized Immigration Checkposts &times; Entry Points Airports Persons holding eVisa will be allowed to enter into India only through the designated international airports (37) namely : Delhi Mumbai Chennai Kolkata Thiruvananthapuram Bengaluru Hyderabad Cochin Goa(Dabol…”
+  - Added: “Payment Helpdesk +91-022-65361671 (24 x 7) +91 1800-419-0073 (24 x 7) +91-022-65361671 (24 x 7) AXIS Bank Toll free Numbers from: USA : 1855 205 5577 Uk : 0808 178 5040 Singapore : 800 1206 355 Australia : 1800 153 861 UAE : 8000 3570 3218 Saudi Arabia : 800 850 0000 Qatar : 0…”
+  - Added: “Razorpay Payment Support: Email : sng-service[at]razorpay[dot]com Contact number: 99626 5644 For queries related to the e-Visa application, visa processing or immigration, applicants should contact the relevant e-Visa/BoI support team.”
+  - Added: “Close Authorized Immigration Checkposts &times; Entry Points Airports Persons holding eVisa will be allowed to enter into India only through the designated international airports (39) namely : Delhi Mumbai Chennai Kolkata Thiruvananthapuram Bengaluru Hyderabad Cochin Goa(Dabol…”
+- **sg-ica-entering-singapore** — CONTENT CHANGED. Review https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements and re-verify: data/entry-requirements.json (Singapore ICA visa-required country list — exact per-nationality stay lengths for several countries are not published by ICA and were sourced from converging secondary reporting; recheck if precision matters).
+  - Removed: “Your details Edit Your Answer Expand All Sections Immigration &amp; Checkpoints Authority Customer Experience Panel Contact Us Feedback FAQs Sitemap Reach.gov.sg Report Vulnerability Privacy Statement Terms of Use &copy; 2026 Government of Singapore, &nbsp;Last updated 24 Nov …”
+  - Added: “Your details Edit Your Answer Expand All Sections Immigration &amp; Checkpoints Authority Customer Experience Panel Contact Us Feedback FAQs Sitemap Reach.gov.sg Report Vulnerability Privacy Statement Terms of Use &copy; 2026 Government of Singapore, &nbsp;Last updated 25 Nov …”
+- **cn-nia-visa-free-list** — CONTENT CHANGED. Review https://www.nia.gov.cn/n741440/n741577/c1731154/content.html and re-verify: data/entry-requirements.json (China NIA unilateral visa-free list).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-f2acc12473** — CONTENT CHANGED. Review https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items and re-verify: customs-items.json:prescription-medication-us, customs-items.json:meat-dairy-us, customs-items.json:fresh-produce-us.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-8915f944e3** — CONTENT CHANGED. Review https://www.cbp.gov/travel/clearing-cbp/cbp-reminds-travelers-canada-marijuana-remains-illegal-united-states and re-verify: customs-items.json:cannabis-us.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **nz-nzeta-visa-waiver-list** — CONTENT CHANGED. Review https://www.immigration.govt.nz/new-zealand-visas/visas/visa/nzeta and re-verify: data/entry-requirements.json (New Zealand NZeTA + visa-waiver country list, IVL fee).
+  - Removed: “New Zealand Electronic Travel Authority (NZeTA) &raquo; Immigration New Zealand New Zealand Electronic Travel Authority (NZeTA) :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Lo…”
+  - Added: “New Zealand Electronic Travel Authority (NZeTA) &raquo; Immigration New Zealand New Zealand Electronic Travel Authority (NZeTA) :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Application system upgrade Issued…”
+  - Added: “You should save and exit any draft applications before this time.”
+  - Added: “See the list of applications affected: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.”
+- **data-ab1ede5ddc** — CONTENT CHANGED. Review https://www.gov.uk/bringing-cash-into-uk and re-verify: customs-items.json:cash-gb.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-67cad9183f** — CONTENT CHANGED. Review https://www.cbsa-asfc.gc.ca/travel-voyage/cannabis-eng.html and re-verify: customs-items.json:cannabis-cbd-ca.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-64ef24d6ed** — CONTENT CHANGED. Review https://www.ncd.mhlw.go.jp/en/application2.html and re-verify: customs-items.json:prescription-medication-jp, customs-items.json:amphetamine-medication-jp, customs-items.json:stimulant-medication-jp (+2 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-fd17882e55** — CONTENT CHANGED. Review https://www.sars.gov.za/wp-content/uploads/Docs/Customs/SC-PA-01-03-Duty-Free-Allowances-for-Travellers-External-Guide.pdf and re-verify: customs-items.json:alcohol-za, customs-items.json:tobacco-za, customs-items.json:prescription-medication-za (+5 more).
+- **data-25660e47c7** — CONTENT CHANGED. Review https://www.gob.mx/senasica/documentos/productos-prohibidos?state=published and re-verify: customs-items.json:food-animal-mx, customs-items.json:food-plant-mx.
+  - Removed: “Productos prohibidos | Servicio Nacional de Sanidad, Inocuidad y Calidad Agroalimentaria | Gobierno | gob.mx Interruptor de Navegación Trámites Gobierno English Interruptor de Navegación Trámites y servicios Acciones y programas Prensa Blogs Directorio Contacto Ligas de Interé…”
+  - Added: “Productos prohibidos | Servicio Nacional de Sanidad, Inocuidad y Calidad Agroalimentaria | Gobierno | gob.mx Interruptor de Navegación Trámites Gobierno English Interruptor de Navegación Trámites y servicios Acciones y programas Prensa Blogs Directorio Contacto Ligas de Interé…”
+- **data-78b0ef0edc** — CONTENT CHANGED. Review https://www.gob.mx/afac/acciones-y-programas/rpas-drones and re-verify: customs-items.json:drones-mx.
+  - Removed: “Directorio Reportes de Seguridad Datos Personales Transparencia Inicio Agencia Federal de Aviación Civil Acciones y Programas > Trámites Aa+ Aa- Publicaciones Recientes Nuevo 2026-11-17 13:55:00 -0600 AFAC INFORMA SOBRE ACCIDENTE DE AERONAVE EN DURANGO Nuevo 2026-11-16 14:02:0…”
+  - Added: “Directorio Reportes de Seguridad Datos Personales Transparencia Inicio Agencia Federal de Aviación Civil Acciones y Programas > Trámites Aa+ Aa- Publicaciones Recientes Nuevo 2026-12-02 09:52:00 -0600 AFAC ACOMPAÑA EL CRECIMIENTO AEROPORTUARIO Y EL FORTALECIMIENTO DE LA CONECT…”
+- **data-682e06be47** — CONTENT CHANGED. Review https://en.fda.moph.go.th/entrepreneurs-narcotic-drugs-and-psychotropic-substances/category/guidance-for-travelers-under-treatment-carrying-personal-medications-containing-narcotic-drugs-into-/ and re-verify: customs-items.json:controlled-medication-th.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-67eaba008f** — CONTENT CHANGED. Review https://www.rra.gov.rw/en/customs-services/travelers/prohibited-goods and re-verify: customs-items.json:cannabis-rw, customs-items.json:weapons-rw.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-ea582cfddd** — CONTENT CHANGED. Review https://www.customs.gov.eg/Legislations/TravelAndTourism?travelAndTourismId=1 and re-verify: customs-items.json:alcohol-eg, customs-items.json:tobacco-eg, customs-items.json:prescription-medication-eg (+7 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-b6aac31de0** — CONTENT CHANGED. Review https://www.douane.gov.ma/dms/loadDocument?documentId=94052 and re-verify: customs-items.json:food-animal-ma, customs-items.json:food-plant-ma, customs-items.json:drones-ma.
+- **data-1123fae2b5** — CONTENT CHANGED. Review https://dor.gov.in/international-travellers-requiring-ndps-medical-use and re-verify: customs-items.json:medication-in.
+  - Removed: “Designed, Developed and Hosted by National Informatics Centre (NIC) Last updated on : 13 November, 2026 Visitors Count : 1994450 Your browser does not support Javascript Your browser does not support Javascript Your browser does not support Javascript Your browser does not sup…”
+  - Added: “Designed, Developed and Hosted by National Informatics Centre (NIC) Last updated on : 26 November, 2026 Visitors Count : 2015097 Your browser does not support Javascript Your browser does not support Javascript Your browser does not support Javascript Your browser does not sup…”
+- **data-d45b75858a** — CONTENT CHANGED. Review https://www.tga.gov.au/resources/explore-topic/medicinal-cannabis-hub/medicinal-cannabis-information-patients/medicinal-cannabis-importation-and-travellers-exemption and re-verify: customs-items.json:cannabis-au.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-68336cdeb9** — CONTENT CHANGED. Review https://www.tga.gov.au/products/unapproved-therapeutic-goods/therapeutic-vaping-goods/vaping-hub/vapes-information-individuals-and-patients and re-verify: customs-items.json:e-cigarettes-au.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-a0eb4b6659** — CONTENT CHANGED. Review https://www.tga.gov.au/resources/consumer-information-and-resources/travelling-medicines-and-medical-devices/entering-australia and re-verify: customs-items.json:medication-au, customs-items.json:injectable-medication-au.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-a1a325946a** — CONTENT CHANGED. Review https://www.agriculture.gov.au/biosecurity-trade/travelling/to-australia and re-verify: customs-items.json:fresh-produce-au.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-0467ff9207** — CONTENT CHANGED. Review https://www.austrac.gov.au/general-public/moving-money-overseas and re-verify: customs-items.json:cash-au.
+  - Removed: “Moving money overseas | AUSTRAC Skip to main content Secondary navigation Careers Contact us AUSTRAC Online Subscribe to InBrief Main navigation New to AUSTRAC Check if you may be regulated Enrol with us Enrol with us overview Preparing for our new enrolment forms New enrolmen…”
+  - Added: “Moving money overseas | AUSTRAC Skip to main content Secondary navigation Careers Contact us AUSTRAC Online Subscribe to InBrief Main navigation New to AUSTRAC Check if you may be regulated Enrol with us Enrol with us overview Preparing for our new enrolment forms New enrolmen…”
+- **data-a0b151e50b** — CONTENT CHANGED. Review https://www.agriculture.gov.au/biosecurity-trade/travelling/bringing-mailing-goods and re-verify: customs-items.json:meat-dairy-au.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-98146a831e** — CONTENT CHANGED. Review https://import.firearms.gov.au/landing/ and re-verify: customs-items.json:weapons-au.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-b34a87124c** — CONTENT CHANGED. Review https://www.dubaicustoms.gov.ae/en/eServices/ServicesForIndividuals/ViewCustomsProcedure/Pages/DeclaringMoneyProcedure.aspx and re-verify: customs-items.json:cash-ae.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-7fda14a6fe** — CONTENT CHANGED. Review https://www.mpi.govt.nz/bring-send-to-nz/bringing-and-posting-items-to-nz/travelling-to-new-zealand and re-verify: customs-items.json:food-plant-nz.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-94ecd36525** — CONTENT CHANGED. Review https://www.gcaa.gov.ae/en/pages/UASRegistration.aspx/ and re-verify: customs-items.json:drones-ae.
+  - Removed: “× Home Notebook Documents Pages Recent ImportantLinks MobileDownTimeConfiguration Content_Tasks PushNotification EPublicationMobileMenu Site contents English (United States) Currently selected Home Accessibility Events All Notifications All Quick Links Abu Dhabi Declaration Al…”
+  - Added: “× Home Notebook Documents Pages Recent ImportantLinks MobileDownTimeConfiguration EPublicationMobileMenu Site contents English (United States) Currently selected Home Accessibility Events All Notifications All Quick Links Abu Dhabi Declaration All Frequently Used Eservices New…”
+- **data-e58529e7a0** — CONTENT CHANGED. Review https://www.customs.govt.nz/travel-to-and-from-new-zealand/border-cash-report and re-verify: customs-items.json:cash-nz.
+  - Removed: “What &quot;stored value instruments&quot; (SVIs) are Stored value instruments include:&nbsp; portable items that hold or represent value and can be redeemed for cash, such as vouchers or casino chips&nbsp; precious metals:&nbsp;&nbsp; gold&nbsp; silver&nbsp; platinum&nbsp; pal…”
+  - Removed: “Note that the translations do not include SVIs.”
+  - Removed: “These are being prepared but are not ready yet.”
+  - Removed: “Arabic Chinese (Simplified) Chinese (Traditional) French German Japanese Korean Māori Portuguese Spanish More information For more information: Phone Customs on 0800 428 786 Contact us via our online enquiry form at&nbsp; service.customs.govt.nz Submit an online Border Cash Re…”
+  - Added: “What &quot;stored value instruments&quot; (SVIs) are Stored value instruments include:&nbsp; portable items that hold or represent value and can be redeemed for cash, such as vouchers or casino chips&nbsp; precious metals in bullion form:&nbsp;&nbsp; gold&nbsp; silver&nbsp; pl…”
+  - Added: “Arabic (PDF, 693 KB) Chinese (Simplified) (PDF, 474 KB) Chinese (Traditional) (PDF, 494 KB) French (PDF, 317 KB) German (PDF, 369 KB) Japanese (PDF, 369 KB) Korean (PDF, 415 KB) Māori (PDF, 280 KB) Portuguese (PDF, 310 KB) Spanish (PDF, 301 KB) More information For more inform…”
+- **data-2b8c25415d** — CONTENT CHANGED. Review https://www.customs.govt.nz/personal/travel-to-and-from-nz/duty-free-shopping/ and re-verify: customs-items.json:alcohol-nz, customs-items.json:tobacco-nz.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-24609addbf** — CONTENT CHANGED. Review https://www.auswaertiges-amt.de/de/reiseundsicherheit/saudiarabiensicherheit-202298 and re-verify: customs-items.json:cash-sa, entry-requirements.json:DE>SA.
+  - Removed: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht TÜRKEI &nbsp; Türkei &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Removed: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und Aufenthalt Kons…”
+  - Removed: “Derzeit kommt es weiterhin in mehreren Teilen Saudi-Arabiens zu Luftschlägen, bei denen die Flughäfen und Ölanlagen, zuletzt aber auch Gebäude im King Abdullah Financial District (KAFD) in Riad, im Fokus stehen.”
+  - Removed: “Auch der Internationale Flughafen in der Hauptstadt Riad wird weiter angegriffen.”
+  - Removed: “Der Flugbetrieb wurde dort zwar wieder aufgenommen, ist jedoch stark eingeschränkt.”
+  - Removed: “Die Huthi haben den Flughafen Riad erneut zum Angriffsziel erklärt und vor einer Nutzung gewarnt.”
+  - Removed: “Die Behörden Saudi-Arabiens haben dazu aufgerufen, sich vor Flugantritt zur Sicherheitslage zu informieren Aufgrund der Luftangriffe auf saudi-arabische Flughäfen ist der Flugverkehr derzeit auch an anderen Flughäfen teilweise unregelmäßig und mit Risiken verbunden.”
+  - Removed: “Die Unsicherheiten in der Region und die Risiken einer plötzlichen Eskalation im Zuge des Iran-Konflikts bestehen fort und wurden zuletzt durch die militärischen Auseinandersetzungen zwischen den Huthis und Saudi-Arabien noch verstärkt.”
+  - …and 11 more removed
+  - Added: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht записаться на очередь &nbsp; TÜRKEI &nbsp; Elektronische reisegenehmigung eta nach Großbritannien &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Added: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und Aufenthalt Kons…”
+  - Added: “Im Fokus der aktuellen Luftschläge in mehreren Teilen Saudi-Arabiens stehen Flughäfen, Ölanlagen und Häfen, vereinzelt aber auch Hochhäuser im King Abdullah Financial District (KAFD) sowie der Al-Faisaliah-Tower in der Hauptstadt Riad.”
+  - Added: “Auch der Internationale Flughafen in Riad wird weiter angegriffen.”
+  - Added: “Die Huthi haben den Flughafen Riad wiederholt zum Ziel erklärt und vor einer Nutzung gewarnt; der Flugbetrieb ist stark eingeschränkt.”
+  - Added: “Die Behörden Saudi-Arabiens haben dazu aufgerufen, sich vor Flugantritt zur Sicherheitslage zu informieren.”
+  - Added: “Aufgrund der Luftangriffe auf saudi-arabische Flughäfen ist der Flugverkehr derzeit auch an anderen Flughäfen teilweise unregelmäßig und mit Risiken verbunden; es kommt auch kurzfristig zur Stornierung internationaler Flüge und größeren Verspätungen.”
+  - Added: “Die Unsicherheiten in der Region und die Risiken einer plötzlichen Eskalation im Zuge des Iran-Konflikts bestehen fort und wurden zuletzt durch die militärischen Auseinandersetzungen zwischen den Huthi und Saudi-Arabien noch verstärkt.”
+  - …and 12 more added
+- **data-2f70a998ae** — CONTENT CHANGED. Review https://www.beacukai.go.id/selamat-datang and re-verify: customs-items.json:cash-id.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-0effffcdb0** — CONTENT CHANGED. Review https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/viagens-internacionais/guia-do-viajante/entrada-no-brasil/cota-de-isencao-duty-free-e-bagagem-tributavel and re-verify: customs-items.json:alcohol-br, customs-items.json:tobacco-br.
+  - Removed: “Isenções e Outros Benefícios Operador Econômico Autorizado Painel Receita Prêmio de Criatividade e Inovação (PCI) Receita Sintonia Reforma Tributária do Consumo Remessa Conforme Participação Social Audiências e Consultas Públicas Conselhos e Órgãos Colegiados Congressos Ouvido…”
+  - Removed: “Vídeos das Histórias de Trabalho Portais Relacionados Empresas e Negócios ENAT eSocial ITR Orientações para celebração de convênios Nota Fiscal de Serviço Eletrônica (NFS-e) Nota Fiscal Eletrônica Nota Fiscal Eletrônica do Ouro (NF-e Ouro) Portal CNIR Procuradoria da Fazenda (…”
+  - Removed: “Vídeos das Histórias de Trabalho Portais Relacionados Empresas e Negócios ENAT eSocial ITR Orientações para celebração de convênios Nota Fiscal de Serviço Eletrônica (NFS-e) Nota Fiscal Eletrônica Nota Fiscal Eletrônica do Ouro (NF-e Ouro) Portal CNIR Procuradoria da Fazenda (…”
+  - Added: “Isenções e Outros Benefícios Operador Econômico Autorizado Painel Receita Prêmio de Criatividade e Inovação (PCI) Receita Sintonia Reforma Tributária do Consumo Remessa Conforme Participação Social Audiências e Consultas Públicas Conselhos e Órgãos Colegiados Congressos Ouvido…”
+  - Added: “Histórias de Trabalho - Depoimentos Portais Relacionados Empresas e Negócios ENAT eSocial ITR Orientações para celebração de convênios Nota Fiscal de Serviço Eletrônica (NFS-e) Nota Fiscal Eletrônica Nota Fiscal Eletrônica do Ouro (NF-e Ouro) Portal CNIR Procuradoria da Fazend…”
+  - Added: “Histórias de Trabalho - Depoimentos Portais Relacionados Empresas e Negócios ENAT eSocial ITR Orientações para celebração de convênios Nota Fiscal de Serviço Eletrônica (NFS-e) Nota Fiscal Eletrônica Nota Fiscal Eletrônica do Ouro (NF-e Ouro) Portal CNIR Procuradoria da Fazend…”
+- **data-04d902e5f4** — CONTENT CHANGED. Review https://www.customs.gov.sg/at-customs/arriving-in-singapore/duty-free-concession-gst-relief/ and re-verify: customs-items.json:alcohol-sg, customs-items.json:tobacco-sg.
+  - Removed: “Back to Arriving in Singapore Other pages in Arriving in Singapore Declaration and Payment of Taxes Customs@SG Web Application Prohibited and Controlled Goods Traveller&#x27;s Guide GST Exemption for Investment Precious Metals Re-importing Goods Sent Overseas for Activities Ha…”
+  - Added: “Back to Arriving in Singapore Other pages in Arriving in Singapore Declaration and Payment of Taxes Customs@SG Web Application Prohibited and Controlled Goods Traveller&#x27;s Guide GST Exemption for Investment Precious Metals Re-importing Goods Sent Overseas for Activities Ha…”
+- **data-292ac2145e** — CONTENT CHANGED. Review https://www.hsa.gov.sg/tobacco-regulation/vaping-enforcement/ and re-verify: customs-items.json:nicotine-pouches-sg, customs-items.json:heated-tobacco-sg.
+  - Removed: “Back to Tobacco regulation Other pages in Tobacco regulation Overview of tobacco control Report tobacco-related offences Tobacco licences See all pages Back to top Health Sciences Authority Announcements Products regulation Health services and info regulation Blood donation La…”
+  - Added: “Back to Tobacco regulation Other pages in Tobacco regulation Overview of tobacco control Report tobacco-related offences Tobacco licences See all pages Back to top Health Sciences Authority Announcements Products regulation Health services and info regulation Blood donation La…”
+- **data-6fe2dd5fce** — CONTENT CHANGED. Review https://www.customs.gov.sg/doing-business/import-operations/import-procedures/controlled-and-prohibited-goods-for-imports/ and re-verify: customs-items.json:e-cigarettes-sg, customs-items.json:chewing-gum-sg.
+  - Removed: “Back to Import Procedures Other pages in Import Procedures Import Procedures Overview Authorised Piers and Places Claiming Preferential Tariff Treatment for Dutiable Imports Depositing Goods in Free Trade Zones Depositing Goods in Licensed or Zero-GST Warehouses Documents for …”
+  - Added: “Back to Import Procedures Other pages in Import Procedures Import Procedures Overview Authorised Piers and Places Claiming Preferential Tariff Treatment for Dutiable Imports Depositing Goods in Free Trade Zones Depositing Goods in Licensed or Zero-GST Warehouses Documents for …”
+- **data-e2b2401231** — CONTENT CHANGED. Review https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/viagens-internacionais/guia-do-viajante/entrada-no-brasil/dinheiro-em-especie and re-verify: customs-items.json:cash-br.
+  - Removed: “Isenções e Outros Benefícios Operador Econômico Autorizado Painel Receita Prêmio de Criatividade e Inovação (PCI) Receita Sintonia Reforma Tributária do Consumo Remessa Conforme Participação Social Audiências e Consultas Públicas Conselhos e Órgãos Colegiados Congressos Ouvido…”
+  - Removed: “Vídeos das Histórias de Trabalho Portais Relacionados Empresas e Negócios ENAT eSocial ITR Orientações para celebração de convênios Nota Fiscal de Serviço Eletrônica (NFS-e) Nota Fiscal Eletrônica Nota Fiscal Eletrônica do Ouro (NF-e Ouro) Portal CNIR Procuradoria da Fazenda (…”
+  - Removed: “Vídeos das Histórias de Trabalho Portais Relacionados Empresas e Negócios ENAT eSocial ITR Orientações para celebração de convênios Nota Fiscal de Serviço Eletrônica (NFS-e) Nota Fiscal Eletrônica Nota Fiscal Eletrônica do Ouro (NF-e Ouro) Portal CNIR Procuradoria da Fazenda (…”
+  - Added: “Isenções e Outros Benefícios Operador Econômico Autorizado Painel Receita Prêmio de Criatividade e Inovação (PCI) Receita Sintonia Reforma Tributária do Consumo Remessa Conforme Participação Social Audiências e Consultas Públicas Conselhos e Órgãos Colegiados Congressos Ouvido…”
+  - Added: “Histórias de Trabalho - Depoimentos Portais Relacionados Empresas e Negócios ENAT eSocial ITR Orientações para celebração de convênios Nota Fiscal de Serviço Eletrônica (NFS-e) Nota Fiscal Eletrônica Nota Fiscal Eletrônica do Ouro (NF-e Ouro) Portal CNIR Procuradoria da Fazend…”
+  - Added: “Histórias de Trabalho - Depoimentos Portais Relacionados Empresas e Negócios ENAT eSocial ITR Orientações para celebração de convênios Nota Fiscal de Serviço Eletrônica (NFS-e) Nota Fiscal Eletrônica Nota Fiscal Eletrônica do Ouro (NF-e Ouro) Portal CNIR Procuradoria da Fazend…”
+- **data-4e97fc29d1** — CONTENT CHANGED. Review https://www.auswaertiges-amt.de/de/reiseundsicherheit/aegyptensicherheit-212622 and re-verify: customs-items.json:controlled-medication-eg, entry-requirements.json:DE>EG.
+  - Removed: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht TÜRKEI &nbsp; Türkei &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Removed: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und Aufenthalt Kons…”
+  - Removed: “20.11.2026 Artikel Der Haushalt des Auswärtigen Amts 2027: Diplomatie braucht Ressourcen Mit einem reduzierten Haushaltsvolumen von knapp 6 Milliarden Euro für 2027 erfüllt das Auswärtige Amt seine vielfältigen Aufgaben in einem zunehmend schwierigen internationalen Umfeld.”
+  - Removed: “17.11.2026 Artikel Chancen zum Frieden nutzen: Außenminister Wadephul in Armenien und Aserbaidschan Für Armenien und Aserbaidschan bietet sich eine historische Chance für einen dauerhaften Frieden.”
+  - Removed: “Die Nachbarländer im Südkaukasus sind enge Partner Deutschlands.”
+  - Removed: “Ihre Annäherung unterstützt Deutschland ausdrücklich.”
+  - Removed: “Sie bietet Perspektiven für die Menschen der Region und wirkt stabilisierend.”
+  - Added: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht записаться на очередь &nbsp; TÜRKEI &nbsp; Elektronische reisegenehmigung eta nach Großbritannien &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Added: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und Aufenthalt Kons…”
+  - Added: “05.12.2026 Artikel Frieden und Stabilität fördern, faire Wirtschaftsbeziehungen stärken: Außenminister Wadephul reist nach Pakistan und China Außenminister Wadephul reist vom 5.”
+  - Added: “Dezember nach Islamabad und Peking.”
+  - Added: “Im Mittelpunkt steht die Rolle beider Länder für Frieden und Stabilität, auch mit Blick auf internationale Handelswege.”
+  - Added: “In China wird es zudem um faire Handelsbeziehungen gehen.”
+  - Added: “02.12.2026 Artikel Die Sicherheitsarchitektur in Europa stabilisieren: Außenminister Wadephul reist zum NATO -Außenminister­treffen nach Brüssel und zum Ministerrat der OSZE nach Lugano Außenminister Wadephul reist heute nach Brüssel zum Treffen der NATO -Außenminister und nim…”
+  - Added: “Im Mittelpunkt der Gespräche steht die Sicherheit in Europa, die Unterstützung der Ukraine ist ein wichtiger Teil davon.”
+- **data-e0937854d6** — CONTENT CHANGED. Review https://travel.gc.ca/destinations/egypt and re-verify: customs-items.json:controlled-medication-eg, customs-items.json:cash-eg, entry-requirements.json:CA>EG.
+  - Removed: “Egypt travel advice Skip to main content Skip to "About government" Language selection Français Government of Canada Search Search Travel and tourism Search Menu Main Menu Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment and natura…”
+  - Removed: “Learn more: Rabies: Symptoms and treatment Polio The World Health Organization (WHO), at the time of their last report, identified this country as no longer poliovirus-infected, but as having been previously infected within the last 24 months.”
+  - Removed: “Polio is spread from person to person and through contaminated food and water.”
+  - Removed: “Infection with polio virus can cause paralysis and death in individuals of any age who are not immune.”
+  - Removed: “Polio can be prevented by vaccination.”
+  - Removed: “Recommendations: Be sure that your polio vaccinations are up to date before travelling.”
+  - Removed: “Polio is part of the routine vaccine schedule for children in Canada.”
+  - Removed: “One booster dose of the polio vaccine is recommended as an adult .”
+  - …and 4 more removed
+  - Added: “Egypt travel advice Skip to main content Skip to "About government" Language selection Français Government of Canada Search Search Travel and tourism Search Menu Main Menu Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment and natura…”
+  - Added: “Learn more: Rabies: Symptoms and treatment Safe food and water precautions Eating or drinking unsafe food or water, or swimming in contaminated water can make you sick while travelling.”
+  - Added: “Travel and your sexual orientation, gender identity, gender expression and sex characteristics Back to top Natural disasters and climate Climate change Extreme and unusual weather events are becoming more frequent worldwide and may affect your travel plans.”
+  - Added: “Flooding Heavy rains can cause severe flooding and landslides, especially in low-lying areas in northern Egypt.”
+  - Added: “Local services Emergency services In case of emergency, dial: general assistance: 112 medical assistance: 113 police: 122 ambulance: 123 tourist police: 126 fire department: 180 Consular assistance During business hours: contact the office nearest to you.”
+  - Added: “Date modified: 01 December 2026 15:11 ET Date modified:&#32; 2025-11-24 About this site Government of Canada All contacts Departments and agencies About government Themes and topics Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment …”
+- **data-d8a9ae5704** — CONTENT CHANGED. Review https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/personal-medications/ and re-verify: customs-items.json:medication-sg, customs-items.json:peptides-sg, customs-items.json:medicated-gum-sg (+1 more).
+  - Removed: “Back to Travelling with medication and medical devices to Singapore Other pages in Travelling with medication and medical devices to Singapore Travelling with medical devices to Singapore See all pages Back to top Health Sciences Authority Announcements Products regulation Hea…”
+  - Added: “Back to Travelling with medication and medical devices to Singapore Other pages in Travelling with medication and medical devices to Singapore Travelling with medical devices to Singapore See all pages Back to top Health Sciences Authority Announcements Products regulation Hea…”
+- **data-df6449938f** — CONTENT CHANGED. Review https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/viagens-internacionais/guia-do-viajante/entrada-no-brasil/proibicoes-restricoes and re-verify: customs-items.json:cannabis-br, customs-items.json:weapons-br.
+  - Removed: “Isenções e Outros Benefícios Operador Econômico Autorizado Painel Receita Prêmio de Criatividade e Inovação (PCI) Receita Sintonia Reforma Tributária do Consumo Remessa Conforme Participação Social Audiências e Consultas Públicas Conselhos e Órgãos Colegiados Congressos Ouvido…”
+  - Removed: “Vídeos das Histórias de Trabalho Portais Relacionados Empresas e Negócios ENAT eSocial ITR Orientações para celebração de convênios Nota Fiscal de Serviço Eletrônica (NFS-e) Nota Fiscal Eletrônica Nota Fiscal Eletrônica do Ouro (NF-e Ouro) Portal CNIR Procuradoria da Fazenda (…”
+  - Removed: “Vídeos das Histórias de Trabalho Portais Relacionados Empresas e Negócios ENAT eSocial ITR Orientações para celebração de convênios Nota Fiscal de Serviço Eletrônica (NFS-e) Nota Fiscal Eletrônica Nota Fiscal Eletrônica do Ouro (NF-e Ouro) Portal CNIR Procuradoria da Fazenda (…”
+  - Added: “Isenções e Outros Benefícios Operador Econômico Autorizado Painel Receita Prêmio de Criatividade e Inovação (PCI) Receita Sintonia Reforma Tributária do Consumo Remessa Conforme Participação Social Audiências e Consultas Públicas Conselhos e Órgãos Colegiados Congressos Ouvido…”
+  - Added: “Histórias de Trabalho - Depoimentos Portais Relacionados Empresas e Negócios ENAT eSocial ITR Orientações para celebração de convênios Nota Fiscal de Serviço Eletrônica (NFS-e) Nota Fiscal Eletrônica Nota Fiscal Eletrônica do Ouro (NF-e Ouro) Portal CNIR Procuradoria da Fazend…”
+  - Added: “Histórias de Trabalho - Depoimentos Portais Relacionados Empresas e Negócios ENAT eSocial ITR Orientações para celebração de convênios Nota Fiscal de Serviço Eletrônica (NFS-e) Nota Fiscal Eletrônica Nota Fiscal Eletrônica do Ouro (NF-e Ouro) Portal CNIR Procuradoria da Fazend…”
+- **data-f01601b567** — CONTENT CHANGED. Review https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/ and re-verify: customs-items.json:injectable-medication-sg.
+  - Removed: “Health Sciences Authority Announcements Products regulation Health services and info regulation Blood donation Lab services Who we are E-Services Careers Report adverse events Report incidents for enforcement HSA Data Protection Policy Reach us Contact Feedback © 2026 Governme…”
+  - Added: “Health Sciences Authority Announcements Products regulation Health services and info regulation Blood donation Lab services Who we are E-Services Careers Report adverse events Report incidents for enforcement HSA Data Protection Policy Reach us Contact Feedback © 2026 Governme…”
+- **data-f61f4b51ba** — CONTENT CHANGED. Review https://www.police.gov.sg/E-Services/Lodge-Cash-Movement-Report-For-Carriers-Recipients-or-Senders and re-verify: customs-items.json:cash-sg.
+  - Removed: “National Service Our Present and History Keeping Singapore as one of the safest countries in the world Our Present and History Police Day SPF200 Police Heritage Trail Police Heritage Centre Close E-Services Home E-Services Access Police E-Services For Individual Home For Indiv…”
+  - Removed: “Faces of SPF: UAV Officer SI Maisurah Binte Md Rahim&#xA0; Crimewatch at 40&#xA0; No Room for Vice National SaferSG Awards Ceremony 2026: Celebrating Our Partners in Keeping Singapore Safe&#xA0; Exercise Quicksilver 12: Validating Readiness, Strengthening Partnerships Home Tea…”
+  - Removed: “Statistics Home Statistics Find out more about Singapore&#x27;s crime, scams and traffic statistics Media Hub Read latest news and updates from Police News Access official Police News Releases News Appeal For Next-Of-Kin &#x2013; Unidentified Man Believed To Be Mr Yap Thiam Si…”
+  - Removed: “Police Life Faces of SPF: UAV Officer SI Maisurah Binte Md Rahim&#xA0; Crimewatch at 40&#xA0; No Room for Vice National SaferSG Awards Ceremony 2026: Celebrating Our Partners in Keeping Singapore Safe&#xA0; Exercise Quicksilver 12: Validating Readiness, Strengthening Partnersh…”
+  - Removed: “1 / 2 BACK TO TOP E-Services Banner Home E-Services Lodge Cash Movement Report For Carriers, Recipients or Senders Lodge Cash Movement Report For Carriers, Recipients or Senders Please ensure that you have read all the necessary information before applying.”
+  - Added: “National Service Our Present and History Keeping Singapore as one of the safest countries in the world Our Present and History Police Day SPF200 Police Heritage Trail Police Heritage Centre Close E-Services Home E-Services Access Police E-Services For Individual Home For Indiv…”
+  - Added: “Volunteers in Blue: Celebrating Our Volunteers on International Volunteer Day Beyond Our Shores: My Voyage Aboard ITSUKUSHIMA 2026 Keeping Youths Away from Gangs Faces of SPF: UAV Officer SI Maisurah Binte Md Rahim&#xA0; Crimewatch at 40&#xA0; No Room for Vice National SaferSG…”
+  - Added: “Statistics Home Statistics Find out more about Singapore&#x27;s crime, scams and traffic statistics Media Hub Read latest news and updates from Police News Access official Police News Releases News Singaporean Man To Be Charged For His Involvement In Government Officials Imper…”
+  - Added: “Police Life Volunteers in Blue: Celebrating Our Volunteers on International Volunteer Day Beyond Our Shores: My Voyage Aboard ITSUKUSHIMA 2026 Keeping Youths Away from Gangs Faces of SPF: UAV Officer SI Maisurah Binte Md Rahim&#xA0; Crimewatch at 40&#xA0; No Room for Vice Nati…”
+  - Added: “Apply for Qualified Driving Licence (New, Renewal and Replacement) - "Retrieve Latest Name" and "Verify with ICA" functions will be unavailable on 8 December 2026, from 00:01hrs to 06:00hrs, due to scheduled maintenance.”
+  - Added: “1 / 3 BACK TO TOP E-Services Banner Home E-Services Lodge Cash Movement Report For Carriers, Recipients or Senders Lodge Cash Movement Report For Carriers, Recipients or Senders Please ensure that you have read all the necessary information before applying.”
+- **data-9a6c9c8e61** — CONTENT CHANGED. Review https://www.fda.gov/industry/import-basics/personal-importation and re-verify: customs-items.json:injectable-medication-us, customs-items.json:peptides-us.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-5cc9ad4661** — CONTENT CHANGED. Review https://www.caa.co.za/industry-information/uas/ and re-verify: customs-items.json:drones-za.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-8756aa4104** — CONTENT CHANGED. Review https://www.odc.gov.au/travellers/travelling-or-australia-medicines-and-medical-devices and re-verify: customs-items.json:controlled-medication-au.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-f71e1212b6** — CONTENT CHANGED. Review https://www.legislation.gov.au/F1996B03651/latest/text and re-verify: customs-items.json:growth-hormone-au, customs-items.json:kratom-au, customs-items.json:phenibut-au.
+  - Removed: “Customs (Prohibited Imports) Regulations 1956 - Federal Register of Legislation &lt;link rel="stylesheet" href="styles.84630ab4f3c563f3.css"&gt; Skip to main Australian Government Federal Register of Legislation Site navigation Help and resources Register for My Account Sign i…”
+  - Removed: “to a foreign country 3E Criteria for regulation&nbsp;4F—importation of firearms and related items used overseas in lawful shooting competitions, or lawful hunting activities 3F Criteria for regulation&nbsp;4H—Defense Trade Cooperation Treaty 4 Goods the importation of which is…”
+  - Removed: “Meaning of certified collector 8 Meaning of sanctioned activity Schedule&nbsp;7—Articles of glazed ceramic ware, methods of testing and permissible levels of metal release Schedule&nbsp;7A—Substances the importation of which is prohibited if permission is not granted under reg…”
+  - Added: “Customs (Prohibited Imports) Regulations 1956 - Federal Register of Legislation &lt;link rel="stylesheet" href="styles.e20b9a31bb1eb52b.css"&gt; Skip to main Australian Government Federal Register of Legislation Site navigation Help and resources Register for My Account Sign i…”
+  - Added: “to a foreign country 3E Criteria for regulation&nbsp;4F—importation of firearms and related items used overseas in lawful shooting competitions, or lawful hunting activities 3F Criteria for regulation&nbsp;4H—Defense Trade Cooperation Treaty 4 Goods the importation of which is…”
+  - Added: “Meaning of certified collector 8 Meaning of sanctioned activity Schedule&nbsp;7—Articles of glazed ceramic ware, methods of testing and permissible levels of metal release Schedule&nbsp;7A—Substances the importation of which is prohibited if permission is not granted under reg…”
+- **data-093068cb1a** — CONTENT CHANGED. Review https://www.legislation.gov.au/F2026L01327/latest/text and re-verify: customs-items.json:peptides-au, customs-items.json:melatonin-au, customs-items.json:kratom-au (+1 more).
+  - Removed: “Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 - Federal Register of Legislation &lt;link rel="stylesheet" href="styles.84630ab4f3c563f3.css"&gt; Skip to main Australian Government Federal Register of Legislation Site navigation Help and resources Register f…”
+  - Added: “Therapeutic Goods (Poisons Standard—October 2026) Instrument 2026 - Federal Register of Legislation &lt;link rel="stylesheet" href="styles.e20b9a31bb1eb52b.css"&gt; Skip to main Australian Government Federal Register of Legislation Site navigation Help and resources Register f…”
+- **data-5bb7157771** — CONTENT CHANGED. Review https://www.customs.govt.nz/travel-to-and-from-new-zealand/prohibited-and-restricted-items/ and re-verify: customs-items.json:controlled-medication-nz, customs-items.json:cannabis-nz, customs-items.json:weapons-nz (+3 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-70472d00ac** — CONTENT CHANGED. Review https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202408/t20240808_497240.shtml and re-verify: customs-items.json:cbd-cn.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-4dc290f52d** — CONTENT CHANGED. Review https://www.faa.gov/uas/resources/foreign_operators and re-verify: customs-items.json:drones-us.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-a48cbe72d8** — CONTENT CHANGED. Review https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?mi=13807&cntntsId=7640 and re-verify: customs-items.json:cannabis-kr, customs-items.json:cbd-kr, customs-items.json:controlled-medication-kr (+1 more).
+  - Removed: “비가공증명 비가공증명제도 발급내역조회 개인 통관 해외직구(전자상거래) 통관절차 해외직구물품 관세환급 여행자 휴대품 통관 입국장 면세점 해외 이사물품 간이 통관절차 출·입국 외환신고 기업부담 완화제도 보세공장 제도 관세환급 관세분할납부 대상 수입 부가세 납부유예제도 중소기업 활력지원 프로그램 해외통관 애로 해소 관세조사 유예 납세협력 프로그램 관세 안심 플랜 보정 제도 AEO 제도 납세신고 도움정보 특수관계과세가격사전심사(ACVA) 성실신고 이행확인 관세조사 종합심사 원산지 표시 원산지 검증 …”
+  - Added: “비가공증명 비가공증명제도 발급내역조회 개인 통관 해외직구(전자상거래) 통관절차 해외직구물품 관세환급 여행자 휴대품 통관 입국장 면세점 해외 이사물품 간이 통관절차 출·입국 외환신고 기업부담 완화제도 보세공장 제도 관세환급 관세분할납부 대상 수입 부가세 납부유예제도 중소기업 활력지원 프로그램 해외통관 애로 해소 관세조사 유예 납세협력 프로그램 관세 안심 플랜 보정 제도 AEO 제도 납세신고 도움정보 특수관계과세가격사전심사(ACVA) 성실신고 이행확인 관세조사 종합심사 원산지 표시 원산지 검증 …”
+- **data-e4df25cfa5** — CONTENT CHANGED. Review https://www.who.int/vietnam/news/detail/11-12-2025-world-health-organization-welcomes-national-assembly-s-strong-stance-on-banned-e-cigarettes-and-heated-tobacco-products and re-verify: customs-items.json:e-cigarettes-vn.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-9390a51ecc** — CONTENT CHANGED. Review https://sertifikasicdob.pom.go.id/wasdisobat/sas/ and re-verify: customs-items.json:medication-id, customs-items.json:controlled-medication-id, customs-items.json:narcotic-medication-id.
+  - Removed: “23, Jakarta pusat 10560 Indonesia Email: sertifikasicdob@pom.go.id OSS WA: wa.me/62811-6774-642 Email: kontak@oss.go.id Statistik pengunjung Views hari ini: 3 Views Bulan ini: 6,563 Views Total: 216,960 Visitor Online: 0 Visitor hari ini: 3 Visitor bulan ini: 4,028 Visitor Tot…”
+  - Added: “23, Jakarta pusat 10560 Indonesia Email: sertifikasicdob@pom.go.id OSS WA: wa.me/62811-6774-642 Email: kontak@oss.go.id Statistik pengunjung Views hari ini: 2 Views Bulan ini: 6,671 Views Total: 218,592 Visitor Online: 0 Visitor hari ini: 2 Visitor bulan ini: 4,057 Visitor Tot…”
+- **data-4b0be3075a** — CONTENT CHANGED. Review https://www.casa.gov.au/knowyourdrone/drone-rules and re-verify: customs-items.json:drones-au.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-c95335fbfc** — CONTENT CHANGED. Review https://www.caas.gov.sg/unmanned-aircraft/registration-deregistration/ and re-verify: customs-items.json:drones-sg.
+  - Removed: “Back to Unmanned Aircraft Other pages in Unmanned Aircraft Requirements for flying unmanned aircraft No-fly zones and UA flying areas Remote identification Operator and activity permits Unmanned aircraft basic training Unmanned aircraft pilot licence See all pages Back to top …”
+  - Added: “Back to Unmanned Aircraft Other pages in Unmanned Aircraft Requirements for flying unmanned aircraft No-fly zones and UA flying areas Remote identification Operator and activity permits Unmanned aircraft basic training Unmanned aircraft pilot licence See all pages Back to top …”
+- **data-0b2f68d4b0** — CONTENT CHANGED. Review https://food.ec.europa.eu/plants/plant-health-and-biosecurity/trade-plants-plant-products-non-eu-countries_en and re-verify: customs-items.json:fresh-produce-eu, customs-items.json:fresh-produce-cy.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-c50563ba1a** — CONTENT CHANGED. Review https://english1.visitkorea.or.kr/enu/TRV/TV_ENG_2_4.jsp and re-verify: customs-items.json:meat-dairy-kr, customs-items.json:fresh-produce-kr.
+  - Removed: “Official Site of Korea Tourism Org.: Animal/Plant Quarantines Contents SNS LOGIN Interactive Map SITEMAP Language 日本語 中文(简体） 中文(繁體) Français Español Deutsch Pусский ภาษาไทย Bahasa Indonesia Tiếng Việt عربي 한국어 GO GNB menu Open Search box Show Serach Box Hide Search Visit KOREA…”
+  - Added: “Official Site of Korea Tourism Org.: Animal/Plant Quarantines Contents SNS LOGIN Interactive Map SITEMAP Language 日本語 中文(简体） 中文(繁體) Français Español Deutsch Pусский ภาษาไทย Bahasa Indonesia Tiếng Việt عربي 한국어 GO GNB menu Open Search box Show Serach Box Hide Search Visit KOREA…”
+- **data-98357d5666** — CONTENT CHANGED. Review https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/index_en.htm and re-verify: customs-items.json:fresh-produce-eu.
+  - Removed: “FAQs FAQs - Taking animal products, food or plants with you EU legislation Commission Delegated Regulation on certain categories of animals and goods exempted from official controls at border control posts, specific controls on passengers’ personal luggage Open as an external …”
+  - Added: “FAQs FAQs - Taking animal products, food or plants with you EU legislation Council Regulation on the protection of species of wild fauna and flora Open as an external link Commission Delegated Regulation on certain categories of animals and goods exempted from official control…”
+- **data-5a08c3aa40** — CONTENT CHANGED. Review https://www.bai.gov.ph/Stakeholders/MeatProductsImport and re-verify: customs-items.json:meat-dairy-ph.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-856d7742d9** — CONTENT CHANGED. Review https://regeringen.se/pressmeddelanden/2025/02/regeringen-narkotikaklassar-kratom/ and re-verify: customs-items.json:kratom-se.
+  - Removed: “Regeringen narkotikaklassar kratom - Regeringen.se Aktivera javascript i din webbläsare Hoppa till huvudinnehåll Meny Huvudnavigering Sveriges regering Allt om Sveriges regering Statsr&#xE5;dsberedningen Ulf Kristersson, Stats&shy;minister Jessica Rosencrantz, EU-&shy;minister…”
+  - Removed: “Presskontakt Simon Hoff Pressekreterare hos socialminister Jakob Forssmed Telefon (växel) 08-405 10 00 Genv&#xE4;g Folkhälsomyndighetens webbplats: Information om kratom &nbsp;- extern webbplats, Dela Facebook &nbsp;- öppnas i ny flik, extern webbplats, X &nbsp;- öppnas i ny f…”
+  - Removed: “2026:123 Publicerad 23 oktober 2026 · Kommitt&#xE9;direktiv , R&#xE4;ttsliga dokument fr&#xE5;n Regeringen , Socialdepartementet Uppdrag till Folkh&#xE4;lsomyndigheten om ink&#xF6;p av antivirala l&#xE4;kemedel mot influensa och andra pandemivirus Publicerad 30 september 2026 …”
+  - Removed: “Om Regeringskansliet Inställningar av kakor”
+  - Added: “Regeringen narkotikaklassar kratom - Regeringen.se Aktivera javascript i din webbläsare Hoppa till huvudinnehåll Gå till regeringen.se Arkivet inneh&#xE5;ller sidor fr&#xE5;n regeringen.se publicerade mellan 2022 och 2026.”
+  - Added: “Detta &#xE4;r en arkiverad sida fr&#xE5;n regeringen.se.”
+  - Added: “Arkiverad: 2026-12-04 Statsråd: Jakob Forssmed Statsminister: Ulf Kristersson Material fr&#xE5;n tidigare regeringar Pressmeddelande från Socialdepartementet Regeringen narkotikaklassar kratom Publicerad 10 februari 2025 Regeringen har beslutat att narkotikaklassa växten Mitra…”
+  - Added: “Genv&#xE4;g Folkhälsomyndighetens webbplats: Information om kratom Det h&#xE4;r &#xE4;r Regeringskansliets arkiverade webbplats”
+- **data-873f33ef3b** — CONTENT CHANGED. Review https://www.gov.br/agricultura/pt-br/assuntos/vigilancia-agropecuaria/viajantes-e-bagagens and re-verify: customs-items.json:meat-dairy-br, customs-items.json:fresh-produce-br.
+  - Removed: “Abrir menu principal de navegação Ministério da Agricultura e Pecuária Termos mais buscados Desenrola Brasil mei assinatura enem imposto de renda Termos mais buscados Desenrola Brasil mei assinatura Acesso à Informação Institucional Estrutura Organizacional Comissão de Ética O…”
+  - Removed: “Apoio a Projetos Monitoramento das Ações de Assistência Técnica Capacitação de Produtores e Técnicos no Meio Rural Desenvolvimento da Classe Média Rural Câmaras Setoriais e Temáticas Calendário de Reuniões Câmaras Setoriais Agendas estratégicas Câmaras Temáticas A CGAC Relatór…”
+  - Removed: “Lista de Bens Agropecuários que podem ou não ingressar no Brasil Declaração Obrigatória Viajar com animais de estimação Travelers: Baggage and pets Acesso à Informação Institucional Estrutura Organizacional Comissão de Ética O Ministério Vinculadas, Autarquias e Outros Comitês…”
+  - Removed: “Apoio a Projetos Monitoramento das Ações de Assistência Técnica Capacitação de Produtores e Técnicos no Meio Rural Desenvolvimento da Classe Média Rural Câmaras Setoriais e Temáticas Calendário de Reuniões Câmaras Setoriais Agendas estratégicas Câmaras Temáticas A CGAC Relatór…”
+  - Added: “Abrir menu principal de navegação Ministério da Agricultura e Pecuária Termos mais buscados Desenrola Brasil mei assinatura enem imposto de renda Termos mais buscados Desenrola Brasil mei assinatura Acesso à Informação Institucional Estrutura Organizacional Comissão de Ética O…”
+  - Added: “Apoio a Projetos Monitoramento das Ações de Assistência Técnica Capacitação de Produtores e Técnicos no Meio Rural Desenvolvimento da Classe Média Rural Câmaras Setoriais e Temáticas Calendário de Reuniões Câmaras Setoriais Agendas estratégicas Câmaras Temáticas A CGAC Relatór…”
+  - Added: “EVENTO EXTERNO AFASTAMENTO PARA PÓS-GRADUAÇÃO EVENTO VIRTUAL - Sem certificação Redes sociais EN sp Yb In Links externos DFT Estágio Probatório Carreiras de Ciência e Tecnologia PDP PDP 2026 PDP 2025 PDP 2024 PDP PDP 2023 PDP 2022 PDP 2021 PDP 2020 PAEC Anos Anteriores PDP 202…”
+  - Added: “Lista de Bens Agropecuários que podem ou não ingressar no Brasil Declaração Obrigatória Viajar com animais de estimação Travelers: Baggage and pets Acesso à Informação Institucional Estrutura Organizacional Comissão de Ética O Ministério Vinculadas, Autarquias e Outros Comitês…”
+  - Added: “EVENTO EXTERNO AFASTAMENTO PARA PÓS-GRADUAÇÃO EVENTO VIRTUAL - Sem certificação Redes sociais EN sp Yb In Links externos DFT Estágio Probatório Carreiras de Ciência e Tecnologia PDP PDP 2026 PDP 2025 PDP 2024 PDP PDP 2023 PDP 2022 PDP 2021 PDP 2020 PAEC Anos Anteriores PDP 202…”
+- **data-a149f86a81** — CONTENT CHANGED. Review https://npqsd.bpi-npqsd.com.ph/import/how-to-import/ and re-verify: customs-items.json:fresh-produce-ph.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-7a2936c2df** — CONTENT CHANGED. Review https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=47964 and re-verify: customs-items.json:prescription-medication-cn.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-e676467fce** — CONTENT CHANGED. Review https://www.drugoffice.gov.hk/eps/do/en/consumer/news_informations/faq.html and re-verify: customs-items.json:prescription-medication-hk, customs-items.json:controlled-medication-hk.
+  - Removed: “Drug Office - Frequently Asked Questions Skip to main content News &amp; Information &gt; Frequently Asked Questions Frequently Asked Questions &nbsp; General Information Buying and selling medicines Medicine shops Prescription New Arrangement for Drug Dispensing Service in th…”
+  - Removed: “You may find more information on the regulation of Chinese medicines on the Chinese Medicine Council’s website ( www.cmchk.org.hk )or the website of the Chinese Medicine Regulatory Office of Department of Health ( www.cmro.gov.hk ).”
+  - Removed: “You may also call the Chinese Medicine Regulatory Office of Department of Health (Tel.: 2319 5119) for enquiries relating to Chinese medicines.”
+  - Removed: “The information of all registered pharmaceutical products can be identified from: (1) Drug Office’s website: By entering the pharmaceutical product’s particulars such as its English product name or its Hong Kong registration number, information can be obtained through the “Sea…”
+  - Removed: “Information on the registration certificate holder of a pharmaceutical product can be found from the “Search Drug Database” of Drug Office’s website at the following link: http://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html Q.10 As registered pharmaceutic…”
+  - Removed: “The application of these licences should be submitted to the Drug Information and Import/Export Control Division of the Drug Office of Department of Health.”
+  - Removed: “You may also call the Drug Office of Department of Health (Tel.: 3974 4180) for enquiries relating to import/export of pharmaceutical products and medicine or Customs and Excise Department (Tel.: 2815 7711) for general enquiry on Customs clearance.”
+  - Removed: “In addition, any visitor (including visitor to Hong Kong for transit) who wishes to bring medicine containing dangerous drugs defined under the Dangerous Drugs Ordinance, Chapter 134, Laws of Hong Kong, into Hong Kong for personal use must obtain prior written approval issued …”
+  - …and 8 more removed
+  - Added: “Centre for Medical Products Regulation - Frequently Asked Questions Skip to main content News &amp; Information &gt; Frequently Asked Questions Frequently Asked Questions &nbsp; General Information Buying and selling medicines Medicine shops Prescription New Arrangement for Dr…”
+  - Added: “You may find more information on the regulation of Chinese medicines on the Chinese Medicine Council’s website ( www.cmchk.org.hk )or the website of the Chinese Medicines Regulation Office of Department of Health ( www.cmro.gov.hk ).”
+  - Added: “You may also call the Chinese Medicines Regulation Office of Department of Health (Tel.: 2319 5119) for enquiries relating to Chinese medicines.”
+  - Added: “The information of all registered pharmaceutical products can be identified from: (1) Centre for Medical Products Regulation’s website: By entering the pharmaceutical product’s particulars such as its English product name or its Hong Kong registration number, information can b…”
+  - Added: “Information on the registration certificate holder of a pharmaceutical product can be found from the “Search Drug Database” of Centre for Medical Products Regulation’s website at the following link: http://www.drugoffice.gov.hk/eps/do/en/consumer/search_drug_database.html Q.10…”
+  - Added: “The application of these licences should be submitted to the Import and Export Section of the Centre for Medical Products Regulation of Department of Health.”
+  - Added: “You may also call the Centre for Medical Products Regulation of Department of Health (Tel.: 3974 4180) for enquiries relating to import/export of pharmaceutical products and medicine or Customs and Excise Department (Tel.: 2815 7711) for general enquiry on Customs clearance.”
+  - Added: “In addition, any visitor (including visitor to Hong Kong for transit) who wishes to bring medicine containing dangerous drugs defined under the Dangerous Drugs Ordinance, Chapter 134, Laws of Hong Kong, into Hong Kong for personal use must obtain prior written approval issued …”
+  - …and 8 more added
+- **data-51871a09ab** — CONTENT CHANGED. Review https://www.customs.govt.nz/personal/travel-to-and-from-nz/duty-free-shopping/faqs/ and re-verify: customs-items.json:e-cigarettes-nz.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-940a0b3dad** — CONTENT CHANGED. Review https://www.carina.rs/en/passengers/passenger-custom-clerance/FAQ/tourists.html and re-verify: customs-items.json:alcohol-rs, customs-items.json:tobacco-rs, customs-items.json:e-cigarettes-rs (+7 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-11b6f457eb** — CONTENT CHANGED. Review https://web.customs.gov.tw/ekaohsiung/singlehtml/c718884d9be040dcb652112cdbabad3a?cntId=cb9e98e0aa664b4eb58f638076ddbeef and re-verify: customs-items.json:cash-tw.
+  - Removed: “Issued：Information Management Office Release date：2021-05-10 Click times：47754 Open About KHC Director Organization & Functions Jurisdiction History of KHC Characteristics Location & Transportation Travelers Must Know Departure Arrival VAT Refund for Foreigners Contact Informa…”
+  - Added: “Issued：Information Management Office Release date：2021-05-10 Click times：47913 Open About KHC Director Organization & Functions Jurisdiction History of KHC Characteristics Location & Transportation Travelers Must Know Departure Arrival VAT Refund for Foreigners Contact Informa…”
+- **data-a5f9b31a99** — CONTENT CHANGED. Review https://www.mohw.gov.tw/cp-6649-79226-1.html and re-verify: customs-items.json:prescription-medication-tw.
+  - Removed: “出遊常備用藥及攜帶藥品出入境規定- 衛生福利部 按 Enter 到主內容區 ::: 回首頁 RSS 雙語詞彙 部長信箱 網站導覽 En Aa 小 中 大 進階 熱門關鍵字 健康幣 寒流 流感疫苗 加熱菸 您的瀏覽器不支援javascript功能，若網頁功能無法正常使用時，請開啟瀏覽器Javscript狀態。 本部簡介 部長 次長 主任秘書 行政組織 本部單位及所屬機關 使命願景及重大政策 政策報導 部徽設計說明 最新消息 焦點新聞 真相說明 公告訊息 活動訊息 招標資訊 就業資訊 便民服務 消費者保護 部長信箱 人民線上申辦服務專區 表單下載 諮詢…”
+  - Added: “出遊常備用藥及攜帶藥品出入境規定- 衛生福利部 按 Enter 到主內容區 ::: 回首頁 RSS 雙語詞彙 部長信箱 網站導覽 En Aa 小 中 大 進階 熱門關鍵字 腎 血糖 健康幣 長照 您的瀏覽器不支援javascript功能，若網頁功能無法正常使用時，請開啟瀏覽器Javscript狀態。 本部簡介 部長 次長 主任秘書 行政組織 本部單位及所屬機關 使命願景及重大政策 政策報導 部徽設計說明 最新消息 焦點新聞 真相說明 公告訊息 活動訊息 招標資訊 就業資訊 便民服務 消費者保護 部長信箱 人民線上申辦服務專區 表單下載 諮詢服務專線…”
+- **data-706f5e9ee2** — CONTENT CHANGED. Review https://web.customs.gov.tw/etaipei/singlehtml/1373?cntId=4a12960866294b029ad6bea2fa4ff4da and re-verify: customs-items.json:cannabis-tw.
+  - Removed: “Issued：Secretariat Release date：2024-10-11 Click times：16041 Open About TPC About TPC Administration Plan Director Medium and long-term plans Location Duties of TPC Units and Telephone Travel Arrival Departure Unaccompanied Luggage VAT Refund for Foreigners Contact Information…”
+  - Added: “Issued：Secretariat Release date：2024-10-11 Click times：16103 Open About TPC About TPC Administration Plan Director Medium and long-term plans Location Duties of TPC Units and Telephone Travel Arrival Departure Unaccompanied Luggage VAT Refund for Foreigners Contact Information…”
+- **data-173780e8cc** — CONTENT CHANGED. Review https://web.customs.gov.tw/en/singlehtml/1865?cntId=cus16_87451_1865 and re-verify: customs-items.json:alcohol-tw, customs-items.json:tobacco-tw.
+  - Removed: “&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Issued：Department of Customs Clearance Affairs Release date：2026-07-08 Click times：20507 Open About Us Organization Structure About the Director General Tariff System Customs Museum Contact Us Cargo Clearance Non-intrusive Inspection, …”
+  - Removed: “Last updated:2026-11-30”
+  - Added: “&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Issued：Department of Customs Clearance Affairs Release date：2026-07-08 Click times：20807 Open About Us Organization Structure About the Director General Tariff System Customs Museum Contact Us Cargo Clearance Non-intrusive Inspection, …”
+  - Added: “Last updated:2026-12-07”
+- **data-10dfe4d4ba** — CONTENT CHANGED. Review https://web.customs.gov.tw/taichung/singlehtml/274?cntId=523e44c77a674455b2385edfd0c24af3 and re-verify: customs-items.json:cbd-tw.
+  - Removed: “未經許可購買CBD產品進口，小心觸法受罰-臺中關中文版網站 您的瀏覽器不支援或未開啟JavaScript功能，將無法正常使用本系統，請開啟瀏覽器JavaScript功能，以利系統順利執行。 X 訊息 關閉 ::: 跳到主要內容 網站導覽 分類檢索 聯絡我們 常見問答 English 字級大小 小 中 大 ::: 熱門搜尋： x 認識臺中關 本關簡介 歷史沿革 本關特色 機關首長 歷任首長 施政計畫 機關願景 組織系統表 業務職掌 交通資訊 聯絡資訊 貨物通關 優質企業(AEO)專區 海運快遞專區 貨物通關須知 申辦業務須知 申辦業務答詢 業者常見錯…”
+  - Added: “未經許可購買CBD產品進口，小心觸法受罰-臺中關中文版網站 您的瀏覽器不支援或未開啟JavaScript功能，將無法正常使用本系統，請開啟瀏覽器JavaScript功能，以利系統順利執行。 X 訊息 關閉 ::: 跳到主要內容 網站導覽 分類檢索 聯絡我們 常見問答 English 字級大小 小 中 大 ::: 熱門搜尋： x 認識臺中關 本關簡介 歷史沿革 本關特色 機關首長 歷任首長 施政計畫 機關願景 組織系統表 業務職掌 交通資訊 聯絡資訊 貨物通關 優質企業(AEO)專區 海運快遞專區 貨物通關須知 申辦業務須知 申辦業務答詢 業者常見錯…”
+- **data-d8e49e1dbe** — CONTENT CHANGED. Review https://web.customs.gov.tw/etaipei/singlehtml/1367?cntId=df67c73ce2f449f09c487bf7f3ed88bb and re-verify: customs-items.json:meat-dairy-tw.
+  - Removed: “&nbsp;General Affairs Section, Inspection Division TEL:+886-3-398-2293 &nbsp; &nbsp; [RELLINKS]: &nbsp;Animal and Plant Health Inspection Agency Ministry of Agriculture - APHIA Issued：Inspection Division Release date：2024-07-22 Click times：222719 Annex Download FAQs contact in…”
+  - Added: “&nbsp;General Affairs Section, Inspection Division TEL:+886-3-398-2293 &nbsp; &nbsp; [RELLINKS]: &nbsp;Animal and Plant Health Inspection Agency Ministry of Agriculture - APHIA Issued：Inspection Division Release date：2024-07-22 Click times：223781 Annex Download FAQs contact in…”
+- **data-68132d9734** — CONTENT CHANGED. Review https://web.customs.gov.tw/en/singlehtml/3457?cntId=cus16_175758_3457 and re-verify: customs-items.json:e-cigarettes-tw.
+  - Removed: “Content Maintainers: General Affairs Section, Inspection Division TEL:+886-3-3982293 Issued：Inspection Division Release date：2020-05-06 Click times：65987 Open About Us Organization Structure About the Director General Tariff System Customs Museum Contact Us Cargo Clearance Non…”
+  - Removed: “Last updated:2026-11-30”
+  - Added: “Content Maintainers: General Affairs Section, Inspection Division TEL:+886-3-3982293 Issued：Inspection Division Release date：2020-05-06 Click times：66369 Open About Us Organization Structure About the Director General Tariff System Customs Museum Contact Us Cargo Clearance Non…”
+  - Added: “Last updated:2026-12-07”
+- **data-75713189f8** — CONTENT CHANGED. Review https://web.customs.gov.tw/ekaohsiung/singlehtml/9a18ddca4652423ba5e2f6801a8fe492?cntId=935f25ca5d15405a82a328b9f2813af0 and re-verify: customs-items.json:weapons-tw.
+  - Removed: “&nbsp; Issued：Information Management Office Release date：2021-09-09 Click times：4931 Open About KHC Director Organization & Functions Jurisdiction History of KHC Characteristics Location & Transportation Travelers Must Know Departure Arrival VAT Refund for Foreigners Contact I…”
+  - Added: “&nbsp; Issued：Information Management Office Release date：2021-09-09 Click times：4977 Open About KHC Director Organization & Functions Jurisdiction History of KHC Characteristics Location & Transportation Travelers Must Know Departure Arrival VAT Refund for Foreigners Contact I…”
+- **data-c86bb2a170** — CONTENT CHANGED. Review https://web.customs.gov.tw/taipei/singlehtml/3392?cntId=cus2_3392_3392_1351 and re-verify: customs-items.json:fresh-produce-tw.
+  - Removed: “關於各國核發CITES許可證之機構，您可參考 CITES網頁 ；相關輸入規定，您可參考 貿易署網頁 。 (二) 野生動物保育法(第24條)規定： 保育類野生動物之產製品非經主管機關行政院農業部林保署(下稱林保署)或海洋委員會海洋保育署(下稱海保署)之同意，不得輸入或輸出。 若未檢附輸出入同意文件，將由主管機關依法處分，並面臨罰鍰或刑事責任。 海洋哺乳類野生動物之產製品，非經海保署同意，均不得輸入。 關於保育類物種名錄，您可參考「 陸域保育類野生動物名錄 」及「 海洋保育類野生動物名錄 」。 ♦林保署服務專線：02-23515441 ♦ 林保署署長信…”
+  - Added: “關於各國核發CITES許可證之機構，您可參考 CITES網頁 ；相關輸入規定，您可參考 貿易署網頁 。 (二) 野生動物保育法(第24條)規定： 保育類野生動物之產製品非經主管機關行政院農業部林保署(下稱林保署)或海洋委員會海洋保育署(下稱海保署)之同意，不得輸入或輸出。 若未檢附輸出入同意文件，將由主管機關依法處分，並面臨罰鍰或刑事責任。 海洋哺乳類野生動物之產製品，非經海保署同意，均不得輸入。 關於保育類物種名錄，您可參考「 陸域保育類野生動物名錄 」及「 海洋保育類野生動物名錄 」。 ♦林保署服務專線：02-23515441 ♦ 林保署署長信…”
+- **data-44d4f6a723** — CONTENT CHANGED. Review https://www.gob.pe/1116-ingresar-equipaje-al-pais-ingresar-y-salir-con-dinero-del-pais and re-verify: customs-items.json:cash-pe.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-47a9b8e55b** — CONTENT CHANGED. Review https://www.gob.pe/institucion/senasa/campa%C3%B1as/6969-amigo-viajero and re-verify: customs-items.json:meat-dairy-pe, customs-items.json:fresh-produce-pe.
+  - Removed: “- Campañas - Servicio Nacional de Sanidad Agraria del Perú - Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe Inicio El Estado MIDAGRI SENASA Campañas y eventos ¡Amigo viajero!”
+  - Added: “- Campañas - Servicio Nacional de Sanidad Agraria del Perú - Plataforma del Estado Peruano Saltar a contenido principal Ante el FEN: notifica la ocurrencia de nuevas plagas en tu predio Leer alerta completa Cerrar aviso Texto de búsqueda en gob.pe Inicio El Estado MIDAGRI SENA…”
+- **data-13c8494ce6** — CONTENT CHANGED. Review https://www.aduanas.gob.do/manual-del-viajero/ and re-verify: customs-items.json:alcohol-do, customs-items.json:tobacco-do, customs-items.json:cash-do (+8 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-1ca7f9b7aa** — CONTENT CHANGED. Review https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1165_2019.htm and re-verify: customs-items.json:alcohol-co, customs-items.json:tobacco-co, customs-items.json:goods-allowance-co.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-7de4a52d6d** — CONTENT CHANGED. Review https://www.idac.gob.do/es/idac-advierte-sobre-uso-de-drones-sin-autorizacion-en-el-centro-olimpico-juan-pablo-duarte/ and re-verify: customs-items.json:drones-do.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-57b6280b03** — CONTENT CHANGED. Review https://www.argentina.gob.ar/justicia/derechofacil/leysimple/mercosur-traslado-de-medicamentos and re-verify: customs-items.json:controlled-medication-ar.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-fddf00f24c** — CONTENT CHANGED. Review https://travel.gc.ca/destinations/colombia and re-verify: customs-items.json:weapons-co, customs-items.json:drones-co.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-8f9b4dbb65** — CONTENT CHANGED. Review http://www.secretariasenado.gov.co/senado/basedoc/ley_0599_2000_pr014.html and re-verify: customs-items.json:cannabis-co.
+  - Removed: “Leyes desde 1992 - Vigencia expresa y control de constitucionalidad [LEY_0599_2000_PR014] &Uacute;ltima actualizaci&oacute;n: 15 de noviembre de 2026 - (Diario Oficial No.”
+  - Removed: “53.685 - 9 de noviembre de 2026) Derechos de autor reservados - Prohibida su reproducci�n Inicio Art�culo 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 33A 34 35 36 37 38 38A 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 5…”
+  - Removed: “Notas de Vigencia Notas de Vigencia Jurisprudencia Vigencia Jurisprudencia Vigencia Legislaci&oacute;n Anterior Anterior | Siguiente Disposiciones analizadas por Avance Jur&iacute;dico Casa Editorial S.A.S.� "Leyes desde 1992 - Vigencia Expresa y Sentencias de Constitucionalid…”
+  - Removed: “53.685 - 9 de noviembre de 2026) Las notas de vigencia, concordancias, notas del editor, forma de presentaci�n y disposici�n de la compilaci�n est�n protegidas por las normas sobre derecho de autor.”
+  - Added: “Leyes desde 1992 - Vigencia expresa y control de constitucionalidad [LEY_0599_2000_PR014] &Uacute;ltima actualizaci&oacute;n: 30 de noviembre de 2026 - (Diario Oficial No.”
+  - Added: “53.698 - 22 de noviembre de 2026) Derechos de autor reservados - Prohibida su reproducci�n Inicio Art�culo 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 33A 34 35 36 37 38 38A 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 …”
+  - Added: “Notas de Vigencia Notas de Vigencia Jurisprudencia Vigencia Jurisprudencia Vigencia Legislaci&oacute;n Anterior Anterior | Siguiente Disposiciones analizadas por Avance Jur&iacute;dico Casa Editorial S.A.S.� "Leyes desde 1992 - Vigencia Expresa y Sentencias de Constitucionalid…”
+  - Added: “53.698 - 22 de noviembre de 2026) Las notas de vigencia, concordancias, notas del editor, forma de presentaci�n y disposici�n de la compilaci�n est�n protegidas por las normas sobre derecho de autor.”
+- **data-891eac910b** — CONTENT CHANGED. Review https://www.ica.gov.co/noticias/agricola-y-pecuaria/ica-hace-recomendaciones-a-viajeros-internacionale.aspx and re-verify: customs-items.json:meat-dairy-co, customs-items.json:fresh-produce-co.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-4b40ab3390** — CONTENT CHANGED. Review https://www.auswaertiges-amt.de/de/service/laender/jordanien-node/jordaniensicherheit-218008 and re-verify: customs-items.json:alcohol-jo, customs-items.json:tobacco-jo, customs-items.json:weapons-jo (+4 more).
+  - Removed: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht TÜRKEI &nbsp; Türkei &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Removed: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Sie sind hier: Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und …”
+  - Removed: “20.11.2026 Artikel Der Haushalt des Auswärtigen Amts 2027: Diplomatie braucht Ressourcen Mit einem reduzierten Haushaltsvolumen von knapp 6 Milliarden Euro für 2027 erfüllt das Auswärtige Amt seine vielfältigen Aufgaben in einem zunehmend schwierigen internationalen Umfeld.”
+  - Removed: “17.11.2026 Artikel Chancen zum Frieden nutzen: Außenminister Wadephul in Armenien und Aserbaidschan Für Armenien und Aserbaidschan bietet sich eine historische Chance für einen dauerhaften Frieden.”
+  - Removed: “Die Nachbarländer im Südkaukasus sind enge Partner Deutschlands.”
+  - Removed: “Ihre Annäherung unterstützt Deutschland ausdrücklich.”
+  - Removed: “Sie bietet Perspektiven für die Menschen der Region und wirkt stabilisierend.”
+  - Added: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht записаться на очередь &nbsp; TÜRKEI &nbsp; Elektronische reisegenehmigung eta nach Großbritannien &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Added: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Sie sind hier: Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und …”
+  - Added: “05.12.2026 Artikel Frieden und Stabilität fördern, faire Wirtschaftsbeziehungen stärken: Außenminister Wadephul reist nach Pakistan und China Außenminister Wadephul reist vom 5.”
+  - Added: “Dezember nach Islamabad und Peking.”
+  - Added: “Im Mittelpunkt steht die Rolle beider Länder für Frieden und Stabilität, auch mit Blick auf internationale Handelswege.”
+  - Added: “In China wird es zudem um faire Handelsbeziehungen gehen.”
+  - Added: “02.12.2026 Artikel Die Sicherheitsarchitektur in Europa stabilisieren: Außenminister Wadephul reist zum NATO -Außenminister­treffen nach Brüssel und zum Ministerrat der OSZE nach Lugano Außenminister Wadephul reist heute nach Brüssel zum Treffen der NATO -Außenminister und nim…”
+  - Added: “Im Mittelpunkt der Gespräche steht die Sicherheit in Europa, die Unterstützung der Ukraine ist ein wichtiger Teil davon.”
+- **data-c4888ac556** — CONTENT CHANGED. Review https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=99936&param2=136926&param3=1 and re-verify: customs-items.json:cash-cr.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-885c42c4ef** — CONTENT CHANGED. Review https://www.auswaertiges-amt.de/de/service/laender/katar-node/katarsicherheit-202280 and re-verify: customs-items.json:alcohol-qa, customs-items.json:pork-products-qa.
+  - Removed: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht TÜRKEI &nbsp; Türkei &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Removed: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Sie sind hier: Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und …”
+  - Removed: “20.11.2026 Artikel Der Haushalt des Auswärtigen Amts 2027: Diplomatie braucht Ressourcen Mit einem reduzierten Haushaltsvolumen von knapp 6 Milliarden Euro für 2027 erfüllt das Auswärtige Amt seine vielfältigen Aufgaben in einem zunehmend schwierigen internationalen Umfeld.”
+  - Removed: “17.11.2026 Artikel Chancen zum Frieden nutzen: Außenminister Wadephul in Armenien und Aserbaidschan Für Armenien und Aserbaidschan bietet sich eine historische Chance für einen dauerhaften Frieden.”
+  - Removed: “Die Nachbarländer im Südkaukasus sind enge Partner Deutschlands.”
+  - Removed: “Ihre Annäherung unterstützt Deutschland ausdrücklich.”
+  - Removed: “Sie bietet Perspektiven für die Menschen der Region und wirkt stabilisierend.”
+  - Added: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht записаться на очередь &nbsp; TÜRKEI &nbsp; Elektronische reisegenehmigung eta nach Großbritannien &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Added: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Sie sind hier: Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und …”
+  - Added: “05.12.2026 Artikel Frieden und Stabilität fördern, faire Wirtschaftsbeziehungen stärken: Außenminister Wadephul reist nach Pakistan und China Außenminister Wadephul reist vom 5.”
+  - Added: “Dezember nach Islamabad und Peking.”
+  - Added: “Im Mittelpunkt steht die Rolle beider Länder für Frieden und Stabilität, auch mit Blick auf internationale Handelswege.”
+  - Added: “In China wird es zudem um faire Handelsbeziehungen gehen.”
+  - Added: “02.12.2026 Artikel Die Sicherheitsarchitektur in Europa stabilisieren: Außenminister Wadephul reist zum NATO -Außenminister­treffen nach Brüssel und zum Ministerrat der OSZE nach Lugano Außenminister Wadephul reist heute nach Brüssel zum Treffen der NATO -Außenminister und nim…”
+  - Added: “Im Mittelpunkt der Gespräche steht die Sicherheit in Europa, die Unterstützung der Ukraine ist ein wichtiger Teil davon.”
+- **data-db579d7249** — CONTENT CHANGED. Review https://travel.gc.ca/destinations/qatar and re-verify: customs-items.json:drones-qa.
+  - Added: “Climate change Extreme and unusual weather events are becoming more frequent worldwide and may affect your travel plans.”
+- **data-308abda122** — CONTENT CHANGED. Review https://jca.gov.jm/faq/what-are-my-duty-free-allowances-and-exemptions and re-verify: customs-items.json:alcohol-jm, customs-items.json:tobacco-jm.
+  - Removed: “Recent Posts Queen&#8217;s Warehouse 230 &#8211; Sale 23/26 Public Motor Vehicle Auction Monday December 14, 2026 Increase in the Environmental Protection Levy Rate from 0.5% to 0.85% Implementation New Environmental Protection Levy Rate IMPORTANT NOTICE TO STAKEHOLDERS Change…”
+  - Added: “Recent Posts Queen&#8217;s Warehouse 230 &#8211; Sale 23/26 Public Motor Vehicle Auction Monday December 14, 2026 Increase in the Environmental Protection Levy Rate from 0.5% to 0.85% IMPORTANT NOTICE TO STAKEHOLDERS Changes to Cheque Payment Limits Effective September 1, 2026…”
+- **data-c92ca79a1a** — CONTENT CHANGED. Review https://www.bahamascustoms.gov.bs/visitor-info/arriving/ and re-verify: customs-items.json:alcohol-bs, customs-items.json:tobacco-bs.
+  - Removed: “Arriving Departing Private Aircraft Declarations Pleasure Vessel Clearance Latest News Security Council 1718 Sanctions Committee Updates One Entry on Its Sanctions List November 19, 2026 Bahamas Customs Auction Listing (December 2026) November 17, 2026 Security Council 1518 Sa…”
+  - Added: “Arriving Departing Private Aircraft Declarations Pleasure Vessel Clearance Latest News Public Notice &#8211; Brokerage Examination 2027 November 30, 2026 Security Council 1718 Sanctions Committee Updates One Entry on Its Sanctions List November 19, 2026 Bahamas Customs Auction…”
+- **data-b0760b9f1d** — CONTENT CHANGED. Review https://www.bahamascustoms.gov.bs/accordions/general-travelers-questions/ and re-verify: customs-items.json:cash-bs, customs-items.json:meat-dairy-bs, customs-items.json:fresh-produce-bs (+1 more).
+  - Removed: “If approved, a Customs Broker's Licence costs $100.00 All News Security Council 1718 Sanctions Committee Updates One Entry on Its Sanctions List On 13 November 2026, the Security Council Committee established pursuant to resolution 1718 (2006) enacted the amendments, specified…”
+  - Removed: “Box N 155 [&hellip;] Pleasure Vessel Clearance (Recent Changes Summary 2026) Page 1 of 48 1 2 3 4 5 ...”
+  - Removed: “&raquo; Last &raquo; Laws Downloads Tutorials FAQ’s Latest News Duty Calculator Tariff Search Latest News Security Council 1718 Sanctions Committee Updates One Entry on Its Sanctions List November 19, 2026 Bahamas Customs Auction Listing (December 2026) November 17, 2026 Secur…”
+  - Added: “If approved, a Customs Broker's Licence costs $100.00 All News Public Notice &#8211; Brokerage Examination 2027 PUBLIC NOTICE &#8211; customs broker exam 2027 Security Council 1718 Sanctions Committee Updates One Entry on Its Sanctions List On 13 November 2026, the Security Co…”
+  - Added: “Box N 155 [&hellip;] Page 1 of 48 1 2 3 4 5 ...”
+  - Added: “&raquo; Last &raquo; Laws Downloads Tutorials FAQ’s Latest News Duty Calculator Tariff Search Latest News Public Notice &#8211; Brokerage Examination 2027 November 30, 2026 Security Council 1718 Sanctions Committee Updates One Entry on Its Sanctions List November 19, 2026 Baha…”
+- **data-ee94711958** — CONTENT CHANGED. Review https://www.jcaa.gov.jm/recreational-ua-operators-or-hobbyists/ and re-verify: customs-items.json:drones-jm.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-847e8c05cb** — CONTENT CHANGED. Review https://www.bahamascustoms.gov.bs/imports-and-exports/prohibited-and-restricted-imports-and-exports/ and re-verify: customs-items.json:weapons-bs.
+  - Removed: “For more details on Prohibited and Restricted Goods General Customs Procedures Temporary Imports Imports to Freeport, Grand Bahama Prohibited and Restricted Imports and Exports Click2Clear (C2C) Exemptions and Concessions Offered by the Ministry of Finance Latest News Security…”
+  - Added: “For more details on Prohibited and Restricted Goods General Customs Procedures Temporary Imports Imports to Freeport, Grand Bahama Prohibited and Restricted Imports and Exports Click2Clear (C2C) Exemptions and Concessions Offered by the Ministry of Finance Latest News Public N…”
+- **data-62c453de71** — CONTENT CHANGED. Review https://travel.gc.ca/destinations/tanzania and re-verify: customs-items.json:cash-tz, customs-items.json:plastic-bags-tz.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-79a72d38cc** — CONTENT CHANGED. Review https://www.dcea.go.tz/pages/fact-about-marijuana and re-verify: customs-items.json:cannabis-tz.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-06386a5865** — CONTENT CHANGED. Review https://recalls-rappels.canada.ca/en/alert-recall/think-twice-injecting-peptides-bought-online-unauthorized-products-can-seriously-harm and re-verify: customs-items.json:peptides-ca.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-02ca25db1c** — CONTENT CHANGED. Review https://www.tcaa.go.tz/pages/drones and re-verify: customs-items.json:drones-tz.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-a4d0914454** — CONTENT CHANGED. Review https://www.medsafe.govt.nz/safety/Alerts/Consumer-advisory-Unapproved-peptide-products-health-warning.asp and re-verify: customs-items.json:peptides-nz.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-3b21236f0d** — CONTENT CHANGED. Review https://www.legislation.gov.uk/uksi/2001/3998/regulation/4 and re-verify: customs-items.json:growth-hormone-gb.
+  - Removed: “E ngland, W ales, S cotland and N orthern I reland) Show Timeline of Changes Opening Options Open whole Instrument Open Instrument without Schedules Open Schedules only More Resources Original: King's Printer Version View more Changes over time for: Section 4 Alternative versi…”
+  - Added: “E ngland, W ales, S cotland and N orthern I reland) Show Timeline of Changes Opening Options Open whole Instrument Open Instrument without Schedules Open Schedules only More Resources Original: King's Printer Version View more Changes over time for: Section 4 Alternative versi…”
+- **data-349401efa3** — CONTENT CHANGED. Review https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/personal-import/ and re-verify: customs-items.json:medical-devices-sg.
+  - Removed: “Back to Travelling with medication and medical devices to Singapore Other pages in Travelling with medication and medical devices to Singapore Travelling with medications to Singapore See all pages Back to top Health Sciences Authority Announcements Products regulation Health …”
+  - Added: “Back to Travelling with medication and medical devices to Singapore Other pages in Travelling with medication and medical devices to Singapore Travelling with medications to Singapore See all pages Back to top Health Sciences Authority Announcements Products regulation Health …”
+- **data-11d23308cf** — CONTENT CHANGED. Review https://www.cnb.gov.sg/singapore-drug-situation/drugs--psychoactive-substances--and-inhalants/kratom/ and re-verify: customs-items.json:kratom-sg.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-ff8d4489f7** — CONTENT CHANGED. Review https://www.aemps.gob.es/medicamentos-de-uso-humano/estupefacientes-y-psicotropos/certificados-y-permisos-para-el-transporte-de-medicamentos-estupefacientes-y-psicotropos-por-viajeros-en-tratamiento-medico/ and re-verify: customs-items.json:controlled-medication-es.
+  - Removed: “Empleo público y becas Sede Electrónica Contratación pública de la AEMPS Proyectos I+D+i Cooperación internacional Información y atención a la ciudadanía Portal de Transparencia Tasas COVID‑19 Preguntas y respuestas frecuentes Legislación Medicamentos de uso humano CIMA: Centr…”
+  - Added: “Empleo público y becas Sede Electrónica Contratación pública de la AEMPS Proyectos I+D+i Cooperación internacional Información y atención a la ciudadanía Portal de Transparencia Tasas COVID‑19 Preguntas y respuestas frecuentes Legislación Medicamentos de uso humano CIMA: Centr…”
+- **data-108b02f0ff** — CONTENT CHANGED. Review https://www.mda.gov.my/index.php/industry/exemption/personal-use-medical-device and re-verify: customs-items.json:medical-devices-my.
+  - Removed: “EXAMPLES AND SITUATIONS:&nbsp; Examples and Situations of Personal Use Medical Device &nbsp; &nbsp; Date of upload: 10th July 2026&nbsp; Prepared by:&nbsp;Policy and Strategic Planning Division&nbsp; Uploaded by: Corporate Communication Division Medical Device Authority (MDA),…”
+  - Added: “EXAMPLES AND SITUATIONS:&nbsp; Examples and Situations of Personal Use Medical Device &nbsp; &nbsp; Date of upload: 10th July 2026&nbsp; Prepared by:&nbsp;Policy and Strategic Planning Division&nbsp; Uploaded by: Corporate Communication Division Medical Device Authority (MDA),…”
+- **data-4629067e82** — CONTENT CHANGED. Review https://www.aduanas.gub.uy/innovaportal/v/12000/8/innova.front/equipaje_de_turistas_extranjeros_o_uruguayos_que_retornan_de_viajes.html and re-verify: customs-items.json:alcohol-uy, customs-items.json:prescription-medication-uy, customs-items.json:fresh-produce-uy (+2 more).
+  - Removed: “ADUANAS - EQUIPAJE DE TURISTAS EXTRANJEROS O URUGUAYOS QUE RETORNAN DE VIAJES Ir al contenido Funcionarios Accesos - Usuarios Concursos y llamados Compras y Licitaciones Contáctenos Inicio Buscar por Usuario Contraseña Chatbot Compacto Realice su consulta Menú de Opciones &tim…”
+  - Added: “ADUANAS - EQUIPAJE DE TURISTAS EXTRANJEROS O URUGUAYOS QUE RETORNAN DE VIAJES Ir al contenido Desarrolladores Funcionarios Accesos - Usuarios Concursos y llamados Compras y Licitaciones Contáctenos Inicio Buscar por Usuario Contraseña Chatbot Compacto Realice su consulta Menú …”
+- **data-3b8cfb8724** — CONTENT CHANGED. Review https://www.uino.gov.ba/portal/en/information-for-citizens-and-travelers-2/ and re-verify: customs-items.json:alcohol-ba, customs-items.json:tobacco-ba, customs-items.json:cash-ba (+3 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-bac03f0959** — CONTENT CHANGED. Review https://lex.uz/ru/docs/2978666 and re-verify: customs-items.json:prescription-medication-uz, customs-items.json:controlled-medication-uz, customs-items.json:prohibited-narcotics-uz (+1 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-8859b7069a** — CONTENT CHANGED. Review https://frcs.org.fj/our-services/customs/travellers/visiting-fiji/arriving-in-fiji/ and re-verify: customs-items.json:alcohol-fj, customs-items.json:tobacco-fj, customs-items.json:e-cigarettes-fj (+4 more).
+  - Removed: “Arriving in Fiji &#8211; FRCS Skip to content About Us Careers Public Notice CIS VMS TPOS Authenticator FAQs Contact Us Search Menu Latest News Our Services Our Portals Forms Tenders Taxation Customs Legislation VAT Monitoring System Individuals Businesses and Organizations Pr…”
+  - Removed: “On Arrival At the immigration checkpoint, present: Your completed arrival card Passport Any supporting documents (e.g., visa approvals, airline tickets, authority letters) 2.”
+  - Removed: “Customs Declarations You must tick ‘Yes’ in the Customs section of your arrival card if you are carrying: Prohibited or restricted items (refer to the Prohibited Imports and Exports Regulations 1986 ) Currency of FJ$10,000 or more (or equivalent in foreign currency) Biosecurit…”
+  - Removed: “Alcohol &amp; Tobacco (for travelers 18+) Allowed duty-free if: Accompanied by the traveler Not for sale or on behalf of others Tobacco Allowance: Up to 200 cigarettes, or 200g cigars/tobacco, or A combination not exceeding 200g E-cigarettes: up to 200ml/mg Chewing tobacco is …”
+  - Removed: “Goods Exceeding Allowances Subject to duty if: Intended for commercial use (e.g., samples, business equipment) Professional or technical equipment Personal goods exceeding FJ$2,000 in value (excluding used personal effects) Tip: Keep receipts for all purchases, including duty-…”
+  - Removed: “Currency Declaration Declare if carrying FJ$10,000 or more (or equivalent in foreign currency or negotiable instruments).”
+  - Removed: “You must complete a Border Currency Reporting Form if applicable.”
+  - Removed: “Medicines If carrying prescription or controlled drugs: Bring a doctor’s prescription Ensure the medicine is for personal use and medically necessary 7.”
+  - …and 9 more removed
+  - Added: “Arriving in Fiji &#8211; FRCS Skip to content About Us Careers Public Notice CIS VMS TPOS Authenticator FAQs Contact Us Search Menu Latest News Our Services Our Portals Forms Tenders Taxation Customs Legislation VAT Monitoring System Individuals Businesses and Organizations Pr…”
+  - Added: “On Arrival At the immigration checkpoint, present: Your&nbsp; completed arrival card Passport Any supporting documents (e.g., visa approvals, airline tickets, authority letters) 2.”
+  - Added: “Customs Declarations You must tick&nbsp; ‘Yes’ &nbsp;in the Customs section of your arrival card if you are carrying: Prohibited or restricted items &nbsp;(refer to the&nbsp; Prohibited Imports and Exports Regulations 1986 ) Currency &nbsp;of FJ$10,000 or more (or equivalent i…”
+  - Added: “Alcohol &amp; Tobacco (for travelers 18+) Allowed duty-free if: Accompanied by the traveler Not for sale or on behalf of others Tobacco Allowance: Up to 200 cigarettes, or 200g cigars/tobacco, or A combination not exceeding 200g E-cigarettes: up to 200ml/mg Chewing tobacco is …”
+  - Added: “Goods Exceeding Allowances Subject to duty if: Intended for commercial use (e.g., samples, business equipment) Professional or technical equipment Personal goods exceeding FJ$2,000 in value (excluding used personal effects) Tip: &nbsp;Keep receipts for all purchases, including…”
+  - Added: “Currency Declaration Declare if carrying&nbsp; FJ$10,000 or more &nbsp;(or equivalent in foreign currency or negotiable instruments).”
+  - Added: “You must complete a&nbsp; Border Currency Reporting Form &nbsp;if applicable.”
+  - Added: “Medicines If carrying prescription or controlled drugs: Bring a&nbsp; doctor’s prescription Ensure the medicine is for personal use and medically necessary 7.”
+  - …and 8 more added
+- **data-8000258802** — CONTENT CHANGED. Review https://www.immigration.govt.nz/ and re-verify: destinations.json:NZ.
+  - Removed: “Immigration New Zealand :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.”
+  - Removed: “Moving to New Zealand Resident visas to live in New Zealand Refugees and asylum seeker information Setting up your life in New Zealand Staying safe and knowing your rights Where to apply for New Zealand citizenship and a passport About us About us News centre How we work Our s…”
+  - Removed: “27 Nov 2026 Two ways of showing your commitment for Permanent Resident Visa to be suspended from 30 May 2027 The Minister of Immigration is providing 6 months&#039; notice that 2 older investment and business ways of showing commitment to New Zealand for Permanent Resident Vis…”
+  - Removed: “All announcements Top visas Visitor Visa People travelling on a passport from some countries must apply for a Visitor Visa to visit New Zealand.”
+  - Added: “Immigration New Zealand :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Application system upgrade Issued: Monday 07 Dec 2026, 08:00 am NZDT Between 21:00 and 23:00 on Wednesday 9 December 2026 (NZST), some ap…”
+  - Added: “You should save and exit any draft applications before this time.”
+  - Added: “See the list of applications affected: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.”
+  - Added: “Moving to New Zealand Resident visas to live in New Zealand Refugees and asylum seeker information Setting up your life in New Zealand Staying safe and knowing your rights Where to apply for New Zealand citizenship and a passport About us About us News centre How we work Our s…”
+  - Added: “27 Nov 2026 Electronic monitoring available for some immigration cases Immigration Compliance can now apply to use electronic monitoring instead of detention in some cases, including when a person is unlawfully in New Zealand and liable for deportation or turnaround.”
+  - Added: “27 Nov 2026 Two ways of showing your commitment for Permanent Resident Visa to be suspended from 30 May 2027 The Minister of Immigration is providing 6 months&#039; notice that 2 older investment and business ways of showing commitment to New Zealand for Permanent Resident Vis…”
+- **data-650fb19b4b** — CONTENT CHANGED. Review https://www.hikorea.go.kr/Main.pt and re-verify: destinations.json:KR.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-9ddbcf051b** — CONTENT CHANGED. Review https://www.mfa.gov.rs/en and re-verify: destinations.json:RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-d4f37f4649** — CONTENT CHANGED. Review https://www.boca.gov.tw/cp-149-4486-7785a-2.html and re-verify: destinations.json:TW, entry-requirements.json:US>TW, entry-requirements.json:GB>TW (+61 more).
+  - Removed: “Passport Apply for a Passport(Taiwan) Apply for a Passport(Abroad) Passport Photos Application Directions for a Second ROC Passport Applying for Past Passport Records Passport FAQs Application Forms Passport Act and Regulations ePassport Project Operating Directions for Issuan…”
+  - Added: “Passport Apply for a Passport(Taiwan) Apply for a Passport(Abroad) Passport Photos Application Directions for a Second ROC Passport Applying for Past Passport Records Passport FAQs Application Forms Passport Act and Regulations ePassport Project Operating Directions for Issuan…”
+- **data-2291a6c7c3** — CONTENT CHANGED. Review https://www.gob.pe/institucion/rree/informes-publicaciones/2315744-requerimientos-y-exoneracion-de-visas-para-ciudadanos-extranjeros-que-cuenten-con-pasaportes-ordinarios and re-verify: destinations.json:PE, entry-requirements.json:US>PE, entry-requirements.json:GB>PE (+63 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-8ea37d5d34** — CONTENT CHANGED. Review https://serviciomigraciones.cl/permanencia-transitoria/subcategorias/turistas/ and re-verify: destinations.json:CL.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-774724250f** — CONTENT CHANGED. Review https://www.migraciones.gob.ar/accesible/indexdnm.php?visas and re-verify: destinations.json:AR, entry-requirements.json:US>AR, entry-requirements.json:GB>AR (+59 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-8231b49067** — CONTENT CHANGED. Review https://www.mfa.am/en/visa/ and re-verify: destinations.json:AM, entry-requirements.json:CA>AM, entry-requirements.json:MX>AM (+9 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-096b2114f9** — CONTENT CHANGED. Review https://www.immigration.gov.bs/entry-requirements/before-your-arrival/ and re-verify: destinations.json:BS, entry-requirements.json:US>BS, entry-requirements.json:AU>BS (+58 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-cd08948d7d** — CONTENT CHANGED. Review https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/regimen-visas-admision and re-verify: destinations.json:UY, entry-requirements.json:US>UY, entry-requirements.json:GB>UY (+63 more).
+  - Removed: “Régimen de visas de admisión | MI Pasar al contenido principal gub.uy Ministerio del Interior Institucional Creación y Evolución histórica Cometidos Plan estratégico Estructura del organismo Información de gestión Recursos Humanos Concursos Adquisiciones Normativa Transparenci…”
+  - Added: “Régimen de visas de admisión | MI Pasar al contenido principal gub.uy Ministerio del Interior Institucional Creación y Evolución histórica Cometidos Plan estratégico Estructura del organismo Información de gestión Recursos Humanos Concursos Adquisiciones Normativa Transparenci…”
+- **data-da792a7b6e** — CONTENT CHANGED. Review https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html and re-verify: entry-requirements.json:GB>CA, entry-requirements.json:AU>CA, entry-requirements.json:NZ>CA (+5 more).
+  - Removed: “Page details 2026-11-23 About this site Immigration and citizenship Help Centre Contact us Check your application status Government of Canada All contacts Departments and agencies About government Themes and topics Jobs Immigration and citizenship Travel and tourism Business B…”
+  - Added: “Page details 2026-12-07 About this site Immigration and citizenship Help Centre Contact us Check your application status Government of Canada All contacts Departments and agencies About government Themes and topics Jobs Immigration and citizenship Travel and tourism Business B…”
+- **data-75fc7ce0aa** — CONTENT CHANGED. Review https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html and re-verify: entry-requirements.json:BR>CA, entry-requirements.json:MX>CA, entry-requirements.json:AR>CA (+3 more).
+  - Removed: “Eligible visa-required countries Antigua and Barbuda Argentina Brazil Costa Rica Mexico Morocco Panama Philippines St.”
+  - Removed: “Document navigation Next: How to apply Page details 2026-10-30 About this site Immigration and citizenship Help Centre Contact us Check your application status Government of Canada All contacts Departments and agencies About government Themes and topics Jobs Immigration and ci…”
+  - Added: “Eligible visa-required countries Antigua and Barbuda Argentina Brazil Costa Rica Indonesia Malaysia Mexico Morocco Panama Philippines St.”
+  - Added: “Document navigation Next: How to apply Page details 2026-12-02 About this site Immigration and citizenship Help Centre Contact us Check your application status Government of Canada All contacts Departments and agencies About government Themes and topics Jobs Immigration and ci…”
+- **data-d36a48c46d** — CONTENT CHANGED. Review https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list and re-verify: entry-requirements.json:UA>GB, entry-requirements.json:CN>GB, entry-requirements.json:IN>GB (+13 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-7b66b413cb** — CONTENT CHANGED. Review https://image.mfa.go.th/mfa/0/umufy3EgqL/Con0926/Visa_Exemption_(EN)_0.jpg and re-verify: entry-requirements.json:US>TH, entry-requirements.json:GB>TH, entry-requirements.json:CA>TH (+61 more).
+- **data-a6194710d4** — CONTENT CHANGED. Review https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/special-category-visa-subclass-444 and re-verify: entry-requirements.json:NZ>AU.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-5393933587** — CONTENT CHANGED. Review https://www.mfa.gov.sg/Countries-Regions/U/United-Arab-Emirates/Travel-Page and re-verify: entry-requirements.json:SG>AE.
+  - Removed: “Back to top Ministry of Foreign Affairs Travelling overseas Get help overseas Visiting Singapore Careers Newsroom About MFA ICJ Candidature (opens in new tab) Lee Kuan Yew Exchange Fellowship (opens in new tab) Courses at Singapore Cooperation Programme (opens in new tab) Find…”
+  - Added: “Back to top Ministry of Foreign Affairs Travelling overseas Get help overseas Visiting Singapore Careers Newsroom About MFA ICJ Candidature (opens in new tab) Lee Kuan Yew Exchange Fellowship (opens in new tab) Courses at Singapore Cooperation Programme (opens in new tab) Find…”
+- **data-0d9eb8aeb8** — CONTENT CHANGED. Review https://travel.gc.ca/destinations/united-arab-emirates and re-verify: entry-requirements.json:CA>AE.
+  - Removed: “The sum can be in: cash cheques money orders traveller’s cheques other convertible assets Back to top Natural disasters and climate Heat waves Humidity and heat may be most severe during the hot season, from June to September.”
+  - Added: “The sum can be in: cash cheques money orders traveller’s cheques other convertible assets Back to top Natural disasters and climate Climate change Extreme and unusual weather events are becoming more frequent worldwide and may affect your travel plans.”
+  - Added: “Heat waves Humidity and heat may be most severe during the hot season, from June to September.”
+- **data-86e11246b1** — CONTENT CHANGED. Review https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/ and re-verify: entry-requirements.json:US>NZ, entry-requirements.json:CA>NZ, entry-requirements.json:JP>NZ (+6 more).
+  - Removed: “New Zealand Electronic Travel Authority (NZeTA) &raquo; Immigration New Zealand New Zealand Electronic Travel Authority (NZeTA) :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Lo…”
+  - Added: “New Zealand Electronic Travel Authority (NZeTA) &raquo; Immigration New Zealand New Zealand Electronic Travel Authority (NZeTA) :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Application system upgrade Issued…”
+  - Added: “You should save and exit any draft applications before this time.”
+  - Added: “See the list of applications affected: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.”
+- **data-b2656e9c32** — CONTENT CHANGED. Review https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/ and re-verify: entry-requirements.json:AR>NZ, entry-requirements.json:CL>NZ, entry-requirements.json:IN>NZ (+48 more).
+  - Removed: “Visa waiver countries and territories :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.”
+  - Added: “Visa waiver countries and territories :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Application system upgrade Issued: Monday 07 Dec 2026, 08:00 am NZDT Between 21:00 and 23:00 on Wednesday 9 December 2026 (…”
+  - Added: “You should save and exit any draft applications before this time.”
+  - Added: “See the list of applications affected: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.”
+- **data-0f91cc45e8** — CONTENT CHANGED. Review https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/australian-citizens-and-permanent-residents-travelling-to-new-zealand/ and re-verify: entry-requirements.json:AU>NZ.
+  - Removed: “Australian citizens and permanent residents travelling to New Zealand :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to vis…”
+  - Added: “Australian citizens and permanent residents travelling to New Zealand :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Application system upgrade Issued: Monday 07 Dec 2026, 08:00 am NZDT Between 21:00 and 23:0…”
+  - Added: “You should save and exit any draft applications before this time.”
+  - Added: “See the list of applications affected: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.”
+- **data-64692f38bb** — CONTENT CHANGED. Review https://www.immigration.govt.nz/visas/visitor-visa/ and re-verify: entry-requirements.json:UA>NZ, entry-requirements.json:CN>NZ.
+  - Removed: “Visitor Visa &raquo; Immigration New Zealand Visitor Visa :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.”
+  - Added: “Visitor Visa &raquo; Immigration New Zealand Visitor Visa :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Application system upgrade Issued: Monday 07 Dec 2026, 08:00 am NZDT Between 21:00 and 23:00 on Wednesd…”
+  - Added: “You should save and exit any draft applications before this time.”
+  - Added: “See the list of applications affected: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.”
+- **data-3da5c23937** — CONTENT CHANGED. Review https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/ and re-verify: entry-requirements.json:GB>NZ.
+  - Removed: “Visa Waiver Visitor Visa &raquo; Immigration New Zealand Visa Waiver Visitor Visa :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Process to apply For employers Login Visit Toro Visit Toro Learn what you need …”
+  - Added: “Visa Waiver Visitor Visa &raquo; Immigration New Zealand Visa Waiver Visitor Visa :: Immigration New Zealand Skip to main content Skip to main navigation Skip to secondary navigation Skip to search Application system upgrade Issued: Monday 07 Dec 2026, 08:00 am NZDT Between 21…”
+  - Added: “You should save and exit any draft applications before this time.”
+  - Added: “See the list of applications affected: Planned upgrades for 2026 Process to apply For employers Login Visit Toro Visit Toro Learn what you need to do to visit New Zealand.”
+- **data-36d3e3eff3** — CONTENT CHANGED. Review https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen and re-verify: entry-requirements.json:US>AE, entry-requirements.json:AU>AE, entry-requirements.json:NZ>AE (+53 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-69d2a1a23a** — CONTENT CHANGED. Review https://mx.china-embassy.gov.cn/esp/LSFW/consular1/202510/t20251001_11722302.htm and re-verify: entry-requirements.json:MX>CN.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-bc79659f2b** — CONTENT CHANGED. Review https://il.china-embassy.gov.cn/eng/lsfw/visa/ and re-verify: entry-requirements.json:IL>CN.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-b9247b2304** — CONTENT CHANGED. Review https://washington.mfa.gov.sg/visa-and-entry-requirements/ and re-verify: entry-requirements.json:US>SG.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-d5a3b3a276** — CONTENT CHANGED. Review https://travel.gc.ca/destinations/saudi-arabia and re-verify: entry-requirements.json:CA>SA.
+  - Removed: “Saudi Arabia travel advice Skip to main content Skip to "About government" Language selection Français Government of Canada Search Search Travel and tourism Search Menu Main Menu Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment and…”
+  - Removed: “Back to top Safety and security Tensions in the Middle East The security situation remains volatile due to ongoing military activity in the region.”
+  - Removed: “Missile and drone attacks on airports in Saudi Arabia have affected operations and caused flight disruptions at several airports.”
+  - Removed: “Date modified: 23 November 2026 16:02 ET Date modified:&#32; 2025-12-03 About this site Government of Canada All contacts Departments and agencies About government Themes and topics Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment …”
+  - Added: “Saudi Arabia travel advice Skip to main content Skip to "About government" Language selection Français Government of Canada Search Search Travel and tourism Search Menu Main Menu Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment and…”
+  - Added: “Back to top Safety and security Security situation The security situation remains volatile due to ongoing military activity in the region.”
+  - Added: “Missile and drone attacks have targeted various sites in Saudi Arabia, including in the capital, Riyadh.”
+  - Added: “Landmark financial sector buildings, as well as energy infrastructure and government sites, have been targeted.”
+  - Added: “Further attacks remain possible.”
+  - Added: “Strikes have impacted several airports in Saudi Arabia, affecting operations and causing flight disruptions.”
+  - Added: “Date modified: 06 December 2026 13:26 ET Date modified:&#32; 2025-12-03 About this site Government of Canada All contacts Departments and agencies About government Themes and topics Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment …”
+- **data-56c0bd7029** — CONTENT CHANGED. Review https://travel.gc.ca/destinations/brazil and re-verify: entry-requirements.json:CA>BR.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-a1a9234753** — CONTENT CHANGED. Review https://www.smartraveller.gov.au/destinations/asia/singapore and re-verify: entry-requirements.json:AU>SG.
+  - Removed: “Singapore Travel Advice &amp; Safety | Smartraveller Skip to main content Smartraveller Facebook Twitter Instagram YouTube Subscribe for updates Search Smartraveller Search Browse destinations Main navigation Home Travel essentials The essentials checklist قائمة التحقّق قبل ال…”
+  - Removed: “More information: Singapore Police Force Protests and civil unrest Extreme weather and natural disasters Singapore is hot and humid year-round and can experience extreme weather , with commonly occurring heavy rain and lightning.&nbsp; The monsoon seasons are usually from Dece…”
+  - Added: “Singapore Travel Advice &amp; Safety | Smartraveller Skip to main content Smartraveller Facebook Twitter Instagram YouTube Subscribe for updates Search Smartraveller Search Browse destinations Main navigation Home Travel essentials The essentials checklist قائمة التحقّق قبل ال…”
+  - Added: “More information: Singapore Police Force Protests and civil unrest Extreme weather and natural disasters El Niño conditions are expected to strengthen from late 2026 and into 2027, bringing changes to temperatures and rainfall.”
+  - Added: “This may increase the risk of droughts, wildfires, floods and/or severe storms.”
+  - Added: “More information: El Niño – World Meteorological Organisation El Niño causing global weather extremes | Smartraveller Singapore is hot and humid year-round and can experience extreme weather , with commonly occurring heavy rain and lightning.&nbsp; The monsoon seasons are usua…”
+- **data-5c099b0e77** — CONTENT CHANGED. Review https://tokyo.mfa.gov.sg/visa-information/ and re-verify: entry-requirements.json:JP>SG.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-b34160b1e9** — CONTENT CHANGED. Review https://travel.gc.ca/destinations/singapore and re-verify: entry-requirements.json:CA>SG.
+  - Removed: “Singapore travel advice Skip to main content Skip to "About government" Language selection Français Government of Canada Search Search Travel and tourism Search Menu Main Menu Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment and na…”
+  - Removed: “Useful links Travel and your sexual orientation, gender identity, gender expression and sex characteristics Foreign Representatives in Canada Canadian passports and other travel documents Visas Tourist visa: not required for stays of up to 30 days Business visa: not required f…”
+  - Removed: “The Singapore Immigration and Checkpoints Authority may also approve, under certain circumstances, an extension of the 30-day stay period.”
+  - Removed: “Useful links Visa extensions – Immigration and Checkpoints Authority of Singapore Work pass exemptions – Ministry of Manpower of Singapore Entry security requirements – Singaporean Immigration and checkpoints authority Other entry requirements Customs officials may ask you to …”
+  - Removed: “Date modified: 27 November 2026 15:59 ET Date modified:&#32; 2025-12-03 About this site Government of Canada All contacts Departments and agencies About government Themes and topics Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment …”
+  - Added: “Singapore travel advice Skip to main content Skip to "About government" Language selection Français Government of Canada Search Search Travel and tourism Search Menu Main Menu Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment and na…”
+  - Added: “Useful links Travel and your sexual orientation, gender identity, gender expression and sex characteristics Foreign Representatives in Canada Canadian passports and other travel documents Visas Tourist visa: not required for stays of up to 90 days Business visa: not required f…”
+  - Added: “Applications for extension of stay are assessed on case-by-case basis by the Singapore Immigration &amp; Checkpoints Authority.”
+  - Added: “Useful links Visa extensions – Singapore Immigration &amp; Checkpoints Authority Work pass exemptions – Ministry of Manpower of Singapore Entry and departure security requirements – Singapore Immigration &amp; Checkpoints Authority Other entry requirements Customs officials ma…”
+  - Added: “Date modified: 01 December 2026 09:27 ET Date modified:&#32; 2025-12-03 About this site Government of Canada All contacts Departments and agencies About government Themes and topics Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment …”
+- **data-9a39695772** — CONTENT CHANGED. Review https://seoul.mfa.gov.sg/consular-services/visa-information/ and re-verify: entry-requirements.json:KR>SG.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-0eaa965b94** — CONTENT CHANGED. Review https://brasilia.mfa.gov.sg/important-information/visa-free-entry-for-brazilians/ and re-verify: entry-requirements.json:BR>SG.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-a331946eb0** — CONTENT CHANGED. Review https://china.embassy.gov.au/bjng/Visas_and_Migration.html and re-verify: entry-requirements.json:CN>AU.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-8feaf957ba** — CONTENT CHANGED. Review https://www.cbp.gov/travel/international-visitors/visa-waiver-program and re-verify: entry-requirements.json:IN>US, travel-authorisations.json:esta.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-8ca9822bd2** — CONTENT CHANGED. Review https://www.mfa.gov.sg/Overseas-Mission/Beijing/consular-services/visa-information/ and re-verify: entry-requirements.json:CN>SG.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-8fec820e0f** — CONTENT CHANGED. Review https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_indian_nationals.html and re-verify: entry-requirements.json:IN>HK.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-3ad0dfaece** — CONTENT CHANGED. Review https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/malaysia/ and re-verify: entry-requirements.json:SG>MY.
+  - Removed: “Travelling overseas I need help overseas Visiting Singapore Careers Newsroom About MFA eRegister trip (opens in new tab) Home Travelling overseas Travel advisories/notices and visa information Malaysia Travel page with travel notice Malaysia 26 June 2023 Use our advice togethe…”
+  - Removed: “Back to top Ministry of Foreign Affairs Travelling overseas Get help overseas Visiting Singapore Careers Newsroom About MFA ICJ Candidature (opens in new tab) Lee Kuan Yew Exchange Fellowship (opens in new tab) Courses at Singapore Cooperation Programme (opens in new tab) Find…”
+  - Added: “Travelling overseas I need help overseas Visiting Singapore Careers Newsroom About MFA eRegister trip (opens in new tab) Home Travelling overseas Travel advisories/notices and visa information Malaysia Travel page Malaysia Use our advice together with your own research from re…”
+  - Added: “Back to top Ministry of Foreign Affairs Travelling overseas Get help overseas Visiting Singapore Careers Newsroom About MFA ICJ Candidature (opens in new tab) Lee Kuan Yew Exchange Fellowship (opens in new tab) Courses at Singapore Cooperation Programme (opens in new tab) Find…”
+- **data-f038010c28** — CONTENT CHANGED. Review https://www.gov.br/mre/pt-br/embaixada-mexico/requisitos-para-entrada-de-ciudanos-mexicanos-en-brasil-para-turismo-o-negocios and re-verify: entry-requirements.json:MX>BR.
+  - Removed: “Abrir menu principal de navegação Ministério das Relações Exteriores Termos mais buscados Desenrola Brasil mei assinatura enem imposto de renda Termos mais buscados Desenrola Brasil mei assinatura GOV.BR Serviços Buscar serviços por Categorias Órgãos Estados Serviços por públi…”
+  - Added: “Abrir menu principal de navegação Ministério das Relações Exteriores Termos mais buscados Desenrola Brasil mei assinatura enem imposto de renda Termos mais buscados Desenrola Brasil mei assinatura GOV.BR Serviços Buscar serviços por Categorias Órgãos Estados Serviços por públi…”
+- **data-4344672611** — CONTENT CHANGED. Review https://www.smartraveller.gov.au/destinations/asia/malaysia and re-verify: entry-requirements.json:AU>MY.
+  - Removed: “Malaysia Travel Advice &amp; Safety | Smartraveller Skip to main content Smartraveller Facebook Twitter Instagram YouTube Subscribe for updates Search Smartraveller Search Browse destinations Main navigation Home Travel essentials The essentials checklist قائمة التحقّق قبل الس…”
+  - Removed: “More information: Partying safely while overseas Extreme weather and natural disasters Malaysia experiences severe weather and natural disasters , including: earthquakes tsunamis flooding landslides severe rainstorms heatwaves If there's a natural disaster: secure your passpor…”
+  - Added: “Malaysia Travel Advice &amp; Safety | Smartraveller Skip to main content Smartraveller Facebook Twitter Instagram YouTube Subscribe for updates Search Smartraveller Search Browse destinations Main navigation Home Travel essentials The essentials checklist قائمة التحقّق قبل الس…”
+  - Added: “More information: Partying safely while overseas Extreme weather and natural disasters El Niño conditions are expected to strengthen from late 2026 and into 2027, bringing changes to temperatures and rainfall.”
+  - Added: “This may increase the risk of droughts, wildfires, floods and/or severe storms.”
+  - Added: “More information: El Niño – World Meteorological Organisation El Niño causing global weather extremes | Smartraveller Malaysia experiences severe weather and natural disasters , including: earthquakes tsunamis flooding landslides severe rainstorms heatwaves If there's a natura…”
+- **data-760b59240a** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sjedinjene-americke-drzave and re-verify: entry-requirements.json:US>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-20eb9a730e** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/ujedinjeno-kraljevstvo and re-verify: entry-requirements.json:GB>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-982327ab5d** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kanada and re-verify: entry-requirements.json:CA>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-c6bc242831** — CONTENT CHANGED. Review https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/pengecualian-visa-malaysia-china-bagi-lawatan-jangka-pendek-berkuat-kuasa-esok/ and re-verify: entry-requirements.json:CN>MY.
+  - Removed: “Pengecualian visa Malaysia-China bagi lawatan jangka pendek, berkuat kuasa esok - Portal Berita RTM Skip to content Menu Utama Nasional Fokus Lensa 360 Perspektif Komentar Fakta Visual Fakta Ringkas Niaga Kes Global Arena Gemerlap Mandat Berita BES+ Info Cuaca Search Info Cuac…”
+  - Removed: “Disyorkan Dewan Rakyat lulus RUU Pindaan tujuh akta cukai Kerajaan-swasta perkukuh akses perkhidmatan awam Sultan Selangor seru alumni UPM terus menyumbang kepada universiti Agong perkenan 12 akta diluluskan sidang Parlimen lalu Sementara itu, individu yang merancang untuk tin…”
+  - Removed: “Kongsi berita Share on X (Twitter) Share on Facebook Share on WhatsApp Share on Telegram Berita sebelumnya 4 syarikat dilantik jadi PPKM, beroperasi 3 bulan lagi Berita seterusnya Lima kru vesel nelayan tempatan ditahan, beroperasi di zon larangan Artikel Tajaan Ajinomoto raih…”
+  - Removed: “Jangan Abaikan Pemakanan dan Kesihatan Anda Artikel Tajaan Zakat korporat McDonald’s Malaysia cecah RM16 juta sejak 2017 Artikel Tajaan Dokumentari 75 tahun KWSP bakal bersiaran di RTM, Astro AWANI PALING POPULAR Jet peribadi terhempas, timbalan menteri dan empat maut Global I…”
+  - Added: “Pengecualian visa Malaysia-China bagi lawatan jangka pendek, berkuat kuasa esok - Portal Berita RTM Skip to content Menu Utama Nasional Fokus Lensa 360 Perspektif Komentar Fakta Visual Fakta Ringkas Niaga Kes Global Arena Gemerlap Mandat Berita BES+ Info Cuaca Search Info Cuac…”
+  - Added: “Disyorkan UMSO teruskan legasi seni dua generasi diraja DAP putuskan Loke kembali bertugas sebagai Menteri Pengangkutan PDRM perkukuh perpaduan, hargai jasa pesara polis sempena Deepavali Projek pusat data di semenanjung catat pelaburan diluluskan RM368.39 bilion &#8211; MITI …”
+  - Added: “Kongsi berita Share on X (Twitter) Share on Facebook Share on WhatsApp Share on Telegram Berita sebelumnya 4 syarikat dilantik jadi PPKM, beroperasi 3 bulan lagi Berita seterusnya Lima kru vesel nelayan tempatan ditahan, beroperasi di zon larangan Artikel Tajaan Ajinomoto raih…”
+- **data-1546a7cc1c** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/australija and re-verify: entry-requirements.json:AU>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-41a131dc22** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/novi-zeland and re-verify: entry-requirements.json:NZ>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-8804d000e8** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/japan and re-verify: entry-requirements.json:JP>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-8b56bf85e1** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/singapur and re-verify: entry-requirements.json:SG>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-135ee557e1** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/izrael and re-verify: entry-requirements.json:IL>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-4cd3ad3df4** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/meksiko and re-verify: entry-requirements.json:MX>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-6aef7ce8fa** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/cile and re-verify: entry-requirements.json:CL>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-4f611b4cdd** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/brazil and re-verify: entry-requirements.json:BR>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-a8a28f5178** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/argentina and re-verify: entry-requirements.json:AR>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-6f9a09f970** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/koreja-republika and re-verify: entry-requirements.json:KR>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-34c21c34ba** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/ukrajina and re-verify: entry-requirements.json:UA>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-afb6308e9d** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kina and re-verify: entry-requirements.json:CN>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-ccc31df533** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/malezija and re-verify: entry-requirements.json:MY>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-2952b999e4** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/indija and re-verify: entry-requirements.json:IN>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-3034246cd4** — CONTENT CHANGED. Review https://www.boca.gov.tw/cp-220-1885-b6ae7-2.html and re-verify: entry-requirements.json:IN>TW.
+  - Removed: “(Taiwan) Travel Authorization Certificate (Applicable to citizens of India, Indonesia, Vietnam, the Philippines and Thailand) facebook twitter line Print Go Back ( alt + ← Go Back) Created：2014-09-26 Data Source：Bureau Of Consular Affairs Counter：31777 Updated：2023-01-12 Onlin…”
+  - Added: “(Taiwan) Travel Authorization Certificate (Applicable to citizens of India, Indonesia, Vietnam, the Philippines and Thailand) facebook twitter line Print Go Back ( alt + ← Go Back) Created：2014-09-26 Data Source：Bureau Of Consular Affairs Counter：32260 Updated：2023-01-12 Onlin…”
+- **data-dda228639e** — CONTENT CHANGED. Review https://travel.gc.ca/destinations/albania and re-verify: entry-requirements.json:CA>AL.
+  - Removed: “Albania travel advice Skip to main content Skip to "About government" Language selection Français Government of Canada Search Search Travel and tourism Search Menu Main Menu Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment and natu…”
+  - Added: “Albania travel advice Skip to main content Skip to "About government" Language selection Français Government of Canada Search Search Travel and tourism Search Menu Main Menu Jobs Immigration and citizenship Travel and tourism Business Benefits Health Taxes Environment and natu…”
+- **data-6501597386** — CONTENT CHANGED. Review https://www.mfa.gov.sg/Countries-Regions/A/Albania/Travel-Page and re-verify: entry-requirements.json:SG>AL.
+  - Removed: “Back to top Ministry of Foreign Affairs Travelling overseas Get help overseas Visiting Singapore Careers Newsroom About MFA ICJ Candidature (opens in new tab) Lee Kuan Yew Exchange Fellowship (opens in new tab) Courses at Singapore Cooperation Programme (opens in new tab) Find…”
+  - Added: “Back to top Ministry of Foreign Affairs Travelling overseas Get help overseas Visiting Singapore Careers Newsroom About MFA ICJ Candidature (opens in new tab) Lee Kuan Yew Exchange Fellowship (opens in new tab) Courses at Singapore Cooperation Programme (opens in new tab) Find…”
+- **data-06e3e2936a** — CONTENT CHANGED. Review https://www.dhs.gov/visa-waiver-program and re-verify: entry-requirements.json:FR>US, entry-requirements.json:ES>US, entry-requirements.json:DE>US (+45 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-359fff9c7a** — CONTENT CHANGED. Review https://www.auswaertiges-amt.de/de/reiseundsicherheit/japansicherheit-213032 and re-verify: entry-requirements.json:DE>JP.
+  - Removed: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht TÜRKEI &nbsp; Türkei &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Removed: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und Aufenthalt Kons…”
+  - Removed: “20.11.2026 Artikel Der Haushalt des Auswärtigen Amts 2027: Diplomatie braucht Ressourcen Mit einem reduzierten Haushaltsvolumen von knapp 6 Milliarden Euro für 2027 erfüllt das Auswärtige Amt seine vielfältigen Aufgaben in einem zunehmend schwierigen internationalen Umfeld.”
+  - Removed: “17.11.2026 Artikel Chancen zum Frieden nutzen: Außenminister Wadephul in Armenien und Aserbaidschan Für Armenien und Aserbaidschan bietet sich eine historische Chance für einen dauerhaften Frieden.”
+  - Removed: “Die Nachbarländer im Südkaukasus sind enge Partner Deutschlands.”
+  - Removed: “Ihre Annäherung unterstützt Deutschland ausdrücklich.”
+  - Removed: “Sie bietet Perspektiven für die Menschen der Region und wirkt stabilisierend.”
+  - Added: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht записаться на очередь &nbsp; TÜRKEI &nbsp; Elektronische reisegenehmigung eta nach Großbritannien &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Added: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und Aufenthalt Kons…”
+  - Added: “05.12.2026 Artikel Frieden und Stabilität fördern, faire Wirtschaftsbeziehungen stärken: Außenminister Wadephul reist nach Pakistan und China Außenminister Wadephul reist vom 5.”
+  - Added: “Dezember nach Islamabad und Peking.”
+  - Added: “Im Mittelpunkt steht die Rolle beider Länder für Frieden und Stabilität, auch mit Blick auf internationale Handelswege.”
+  - Added: “In China wird es zudem um faire Handelsbeziehungen gehen.”
+  - Added: “02.12.2026 Artikel Die Sicherheitsarchitektur in Europa stabilisieren: Außenminister Wadephul reist zum NATO -Außenminister­treffen nach Brüssel und zum Ministerrat der OSZE nach Lugano Außenminister Wadephul reist heute nach Brüssel zum Treffen der NATO -Außenminister und nim…”
+  - Added: “Im Mittelpunkt der Gespräche steht die Sicherheit in Europa, die Unterstützung der Ukraine ist ein wichtiger Teil davon.”
+- **data-b6a0622af6** — CONTENT CHANGED. Review https://www.nederlandwereldwijd.nl/reisadvies/japan and re-verify: entry-requirements.json:NL>JP.
+  - Removed: “Laatst gewijzigd op: 16-11-2026 Nog steeds geldig op: 30-11-2026 In het kort De kleurcode van het reisadvies voor een klein gebied in het zuidoosten van Fukushima is rood.”
+  - Added: “Laatst gewijzigd op: 16-11-2026 Nog steeds geldig op: 07-12-2026 In het kort De kleurcode van het reisadvies voor een klein gebied in het zuidoosten van Fukushima is rood.”
+- **data-ed03b958ef** — CONTENT CHANGED. Review https://www.gov.uk/guidance/visiting-the-uk-as-an-eu-eea-or-swiss-citizen and re-verify: entry-requirements.json:FR>GB, entry-requirements.json:ES>GB, entry-requirements.json:DE>GB (+28 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-fdaaec0f2f** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/francuska and re-verify: entry-requirements.json:FR>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-5d967016d1** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/holandija and re-verify: entry-requirements.json:NL>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-bf6c5d4124** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/italija and re-verify: entry-requirements.json:IT>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-fa1219e903** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/spanija and re-verify: entry-requirements.json:ES>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-b5c0f8da7f** — CONTENT CHANGED. Review https://mfa.gov.rs/en/citizens/travel-serbia/visa-regime/nemacka and re-verify: entry-requirements.json:DE>RS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-b4a2a6139e** — CONTENT CHANGED. Review https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651 and re-verify: entry-requirements.json:FR>AU, entry-requirements.json:ES>AU, entry-requirements.json:DE>AU (+33 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-5f9aa0495a** — CONTENT CHANGED. Review https://www.nederlandwereldwijd.nl/reisadvies/singapore and re-verify: entry-requirements.json:NL>SG.
+  - Removed: “Laatst gewijzigd op: 09-09-2026 Nog steeds geldig op: 30-11-2026 In het kort De kleurcode van het reisadvies voor Singapore is groen.”
+  - Added: “Laatst gewijzigd op: 09-09-2026 Nog steeds geldig op: 07-12-2026 In het kort De kleurcode van het reisadvies voor Singapore is groen.”
+- **data-816e36be6d** — CONTENT CHANGED. Review https://www.diplomatie.gouv.fr/fr/information-par-pays/singapour/conseils-aux-voyageurs-entree-sejour and re-verify: entry-requirements.json:FR>SG.
+  - Removed: “Postes à pourvoir Volontaires internationaux Apprentis Stagiaires Organisations internationales Militaires Autres adresses utiles Concours Organisation et actualités Tous les concours Travailler au ministère Les métiers de la diplomatie Mobilité géographique Nos valeurs Format…”
+  - Removed: “Liste des représentations françaises Ambassade de France à Singapour (compétente pour Brunei) 101-103 Cluny Park Road Singapour 259595 Singapour Tel : +65 68 80 78 00 Ambassade de France à Singapour Réseaux sociaux Facebook X Instagram Section consulaire de l’Ambassade de Fran…”
+  - Added: “Postes à pourvoir Volontaires internationaux Apprentis Stagiaires Organisations internationales Militaires Autres adresses utiles Concours Organisation et actualités Tous les concours Travailler au ministère Les métiers de la diplomatie Mobilité géographique Nos valeurs Format…”
+  - Added: “Liste des représentations françaises Ambassade de France à Singapour (compétente pour Brunei) 101-103 Cluny Park Road Singapour 259595 Singapour Tel : Contacter l&#039;ambassade Réseaux sociaux Facebook X Instagram Linkedin Section consulaire de l’Ambassade de France à Singapo…”
+- **data-74c4d8cdf2** — CONTENT CHANGED. Review https://www.auswaertiges-amt.de/de/service/laender/singapur-node/singapursicherheit-225412 and re-verify: entry-requirements.json:DE>SG.
+  - Removed: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht TÜRKEI &nbsp; Türkei &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Removed: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Sie sind hier: Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und …”
+  - Removed: “20.11.2026 Artikel Der Haushalt des Auswärtigen Amts 2027: Diplomatie braucht Ressourcen Mit einem reduzierten Haushaltsvolumen von knapp 6 Milliarden Euro für 2027 erfüllt das Auswärtige Amt seine vielfältigen Aufgaben in einem zunehmend schwierigen internationalen Umfeld.”
+  - Removed: “17.11.2026 Artikel Chancen zum Frieden nutzen: Außenminister Wadephul in Armenien und Aserbaidschan Für Armenien und Aserbaidschan bietet sich eine historische Chance für einen dauerhaften Frieden.”
+  - Removed: “Die Nachbarländer im Südkaukasus sind enge Partner Deutschlands.”
+  - Removed: “Ihre Annäherung unterstützt Deutschland ausdrücklich.”
+  - Removed: “Sie bietet Perspektiven für die Menschen der Region und wirkt stabilisierend.”
+  - Added: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht записаться на очередь &nbsp; TÜRKEI &nbsp; Elektronische reisegenehmigung eta nach Großbritannien &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Added: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Sie sind hier: Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und …”
+  - Added: “05.12.2026 Artikel Frieden und Stabilität fördern, faire Wirtschaftsbeziehungen stärken: Außenminister Wadephul reist nach Pakistan und China Außenminister Wadephul reist vom 5.”
+  - Added: “Dezember nach Islamabad und Peking.”
+  - Added: “Im Mittelpunkt steht die Rolle beider Länder für Frieden und Stabilität, auch mit Blick auf internationale Handelswege.”
+  - Added: “In China wird es zudem um faire Handelsbeziehungen gehen.”
+  - Added: “02.12.2026 Artikel Die Sicherheitsarchitektur in Europa stabilisieren: Außenminister Wadephul reist zum NATO -Außenminister­treffen nach Brüssel und zum Ministerrat der OSZE nach Lugano Außenminister Wadephul reist heute nach Brüssel zum Treffen der NATO -Außenminister und nim…”
+  - Added: “Im Mittelpunkt der Gespräche steht die Sicherheit in Europa, die Unterstützung der Ukraine ist ein wichtiger Teil davon.”
+- **data-389487502b** — CONTENT CHANGED. Review https://www.diplomatie.gouv.fr/fr/information-par-pays/emirats-arabes-unis/conseils-aux-voyageurs-entree-sejour and re-verify: entry-requirements.json:FR>AE, entry-requirements.json:AT>AE, entry-requirements.json:BE>AE (+41 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-5f314004bc** — CONTENT CHANGED. Review https://www.nederlandwereldwijd.nl/reisadvies/verenigde-arabische-emiraten and re-verify: entry-requirements.json:NL>AE.
+  - Removed: “Laatst gewijzigd op: 19-10-2026 Nog steeds geldig op: 30-11-2026 In het kort De veiligheidssituatie in de Verenigde Arabische Emiraten (VAE) is gestabiliseerd maar blijft onvoorspelbaar.”
+  - Added: “Laatst gewijzigd op: 19-10-2026 Nog steeds geldig op: 07-12-2026 In het kort De veiligheidssituatie in de Verenigde Arabische Emiraten (VAE) is gestabiliseerd maar blijft onvoorspelbaar.”
+- **data-f1346c738a** — CONTENT CHANGED. Review https://www.viaggiaresicuri.it/schede_paese/pdf/MDV.pdf and re-verify: entry-requirements.json:IT>MV.
+- **data-57f4a46ee5** — CONTENT CHANGED. Review https://www.auswaertiges-amt.de/de/reiseundsicherheit/vereinigtearabischeemiratesicherheit-202332 and re-verify: entry-requirements.json:DE>AE, entry-requirements.json:AT>AE, entry-requirements.json:BE>AE (+41 more).
+  - Removed: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht TÜRKEI &nbsp; Türkei &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Removed: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und Aufenthalt Kons…”
+  - Removed: “20.11.2026 Artikel Der Haushalt des Auswärtigen Amts 2027: Diplomatie braucht Ressourcen Mit einem reduzierten Haushaltsvolumen von knapp 6 Milliarden Euro für 2027 erfüllt das Auswärtige Amt seine vielfältigen Aufgaben in einem zunehmend schwierigen internationalen Umfeld.”
+  - Removed: “17.11.2026 Artikel Chancen zum Frieden nutzen: Außenminister Wadephul in Armenien und Aserbaidschan Für Armenien und Aserbaidschan bietet sich eine historische Chance für einen dauerhaften Frieden.”
+  - Removed: “Die Nachbarländer im Südkaukasus sind enge Partner Deutschlands.”
+  - Removed: “Ihre Annäherung unterstützt Deutschland ausdrücklich.”
+  - Removed: “Sie bietet Perspektiven für die Menschen der Region und wirkt stabilisierend.”
+  - Added: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht записаться на очередь &nbsp; TÜRKEI &nbsp; Elektronische reisegenehmigung eta nach Großbritannien &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Added: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und Aufenthalt Kons…”
+  - Added: “05.12.2026 Artikel Frieden und Stabilität fördern, faire Wirtschaftsbeziehungen stärken: Außenminister Wadephul reist nach Pakistan und China Außenminister Wadephul reist vom 5.”
+  - Added: “Dezember nach Islamabad und Peking.”
+  - Added: “Im Mittelpunkt steht die Rolle beider Länder für Frieden und Stabilität, auch mit Blick auf internationale Handelswege.”
+  - Added: “In China wird es zudem um faire Handelsbeziehungen gehen.”
+  - Added: “02.12.2026 Artikel Die Sicherheitsarchitektur in Europa stabilisieren: Außenminister Wadephul reist zum NATO -Außenminister­treffen nach Brüssel und zum Ministerrat der OSZE nach Lugano Außenminister Wadephul reist heute nach Brüssel zum Treffen der NATO -Außenminister und nim…”
+  - Added: “Im Mittelpunkt der Gespräche steht die Sicherheit in Europa, die Unterstützung der Ukraine ist ein wichtiger Teil davon.”
+- **data-fc8d8e971d** — CONTENT CHANGED. Review https://www.auswaertiges-amt.de/de/service/laender/malediven-node/maledivensicherheit/220382 and re-verify: entry-requirements.json:DE>MV.
+  - Removed: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht TÜRKEI &nbsp; Türkei &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Removed: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Sie sind hier: Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und …”
+  - Removed: “Aktuelles Das Büro des Honorarkonsuls in den Malediven ist bis auf Weiteres geschlossen.”
+  - Removed: “Eine konsularische Betreuung in Notfällen erfolgt durch die Deutsche Botschaft Colombo (Sri Lanka), siehe Reiseinfos – Zuständige Auslandsvertretung .”
+  - Removed: “die Ausstellung von Passersatzpapieren auf den Malediven aktuell nicht möglich ist.”
+  - Removed: “20.11.2026 Artikel Der Haushalt des Auswärtigen Amts 2027: Diplomatie braucht Ressourcen Mit einem reduzierten Haushaltsvolumen von knapp 6 Milliarden Euro für 2027 erfüllt das Auswärtige Amt seine vielfältigen Aufgaben in einem zunehmend schwierigen internationalen Umfeld.”
+  - Removed: “17.11.2026 Artikel Chancen zum Frieden nutzen: Außenminister Wadephul in Armenien und Aserbaidschan Für Armenien und Aserbaidschan bietet sich eine historische Chance für einen dauerhaften Frieden.”
+  - Removed: “Die Nachbarländer im Südkaukasus sind enge Partner Deutschlands.”
+  - …and 3 more removed
+  - Added: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht записаться на очередь &nbsp; TÜRKEI &nbsp; Elektronische reisegenehmigung eta nach Großbritannien &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Added: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Sie sind hier: Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und …”
+  - Added: “Aktuelles Das Büro des deutschen Honorarkonsuls in den Malediven ist seit dem 24.”
+  - Added: “September 2026 und bis auf Weiteres geschlossen.”
+  - Added: “Notfälle werden durch die Deutsche Botschaft Colombo (Sri Lanka) als zuständige Auslandsvertretung aus der Ferne betreut; eine unmittelbare konsularische Betreuung vor Ort ist derzeit nicht möglich.”
+  - Added: “Es ist mit längeren Bearbeitungszeiten sowie einem eingeschränkten Hilfsangebot zu rechnen, siehe Reiseinfos – Zuständige Auslandsvertretung .”
+  - Added: “die Ausstellung von Passersatzpapieren in den Malediven aktuell nicht möglich ist.”
+  - Added: “05.12.2026 Artikel Frieden und Stabilität fördern, faire Wirtschaftsbeziehungen stärken: Außenminister Wadephul reist nach Pakistan und China Außenminister Wadephul reist vom 5.”
+  - …and 6 more added
+- **data-3464f208cc** — CONTENT CHANGED. Review https://www.nederlandwereldwijd.nl/reisadvies/maldiven and re-verify: entry-requirements.json:NL>MV.
+  - Removed: “Laatst gewijzigd op: 09-09-2026 Nog steeds geldig op: 30-11-2026 In het kort De kleurcode van het reisadvies voor de Maldiven is geel.”
+  - Removed: “Aardbevingen en tsunami’s Op de Marshalleilanden is een risico op aardbevingen en tsunami’s.”
+  - Added: “Laatst gewijzigd op: 09-09-2026 Nog steeds geldig op: 07-12-2026 In het kort De kleurcode van het reisadvies voor de Maldiven is geel.”
+  - Added: “Aardbevingen en tsunami’s Op de Maldiven is een risico op aardbevingen en tsunami’s.”
+- **data-a75b1e85a5** — CONTENT CHANGED. Review https://www.diplomatie.gouv.fr/fr/information-par-pays/egypte/conseils-aux-voyageurs-entree-sejour and re-verify: entry-requirements.json:FR>EG.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-194db24629** — CONTENT CHANGED. Review https://www.nederlandwereldwijd.nl/reisadvies/saoedi-arabie and re-verify: entry-requirements.json:NL>SA.
+  - Removed: “Laatst gewijzigd op: 22-10-2026 Nog steeds geldig op: 30-11-2026 In het kort Sinds begin september 2026 zijn er in verschillende delen van Saoedi-Arabië regelmatig drone- en raketaanvallen vanuit de Houthi’s in Jemen.”
+  - Added: “Laatst gewijzigd op: 22-10-2026 Nog steeds geldig op: 07-12-2026 In het kort Sinds begin september 2026 zijn er in verschillende delen van Saoedi-Arabië regelmatig drone- en raketaanvallen vanuit de Houthi’s in Jemen.”
+- **data-2755a8eee2** — CONTENT CHANGED. Review https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Singapur and re-verify: entry-requirements.json:ES>SG.
+  - Removed: “Recomendaciones vigentes a 23 de noviembre de 2026 Última actualización el 6 de mayo de 2026 Notas importantes NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS.&#160;Se sugiere leer con atención el resto&#160;de estas recomendaciones de viaje.&#160; Singapur es …”
+  - Removed: “Antes de entrar en Singapur, todos los viajeros deberán cumplimentar el&#160; formulario de llegada (SG Arrival Pass) S e recomienda encarecidamente respetar la normativa del país.”
+  - Removed: “Incluso en tránsito en el aeropuerto, un pequeño hurto puede resultar en retención por esta policía.”
+  - Removed: “Los desórdenes públicos están particularmente sancionados, por lo que se recomienda a los viajeros evitar participar en todo tipo de altercado, aun menor, especialmente en locales de ocio nocturno.”
+  - Removed: “Documentación y visados Antes de entrar en Singapur, todos los viajeros deberán cumplimentar el &#160; formulario de llegada (SG Arrival Pass) .”
+  - Removed: “Es necesario viajar con un pasaporte&#160; con validez superior a 6 meses&#160;para poder entrar en Singapur .”
+  - Removed: “&#160; Entrada Las autoridades singapurenses , a través de las aerolíneas, realizan un control en origen de los viajeros aéreos con destino a Singapur, incluyendo la comprobación de la vigencia del pasaporte mayor de 6 meses.”
+  - Removed: “En el caso de que no cumpla los requisitos para entrar en Singapur, estas autoridades pueden emitir una orden de no embarque (Non Boarding Directive), por la que la aerolínea queda obligada a impedirle el embarque.”
+  - …and 21 more removed
+  - Added: “Recomendaciones vigentes a 7 de diciembre de 2026 Última actualización el 25 de noviembre de 2026 Notas importantes NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS.&#160;Se sugiere leer con atención el resto&#160;de estas recomendaciones de viaje.&#160; Singapu…”
+  - Added: “Antes de entrar en Singapur, todos los viajeros deberán cumplimentar el&#160; formulario de llegada (SG Arrival Card) S e recomienda encarecidamente respetar la normativa del país.”
+  - Added: “Su contravención es delito y las autoridades de Singapur están intensificando la lucha contra estos dispositivos,&#160;especialmente los que contienen etomidato​.”
+  - Added: “Incluso en tránsito en el aeropuerto, un pequeño hurto puede resultar en retención por esta policía durante semanas.”
+  - Added: “Los desórdenes públicos están particularmente sancionados, por lo que se recomienda a los viajeros evitar todo tipo de altercado, aun menor, especialmente en locales de ocio nocturno.”
+  - Added: “Documentación y visados Antes de entrar en Singapur, todos los viajeros deberán cumplimentar el &#160; formulario de llegada (SG Arrival Card) .&#160;Este trámite es gratuito y puede realizarse dentro de los tres días anteriores a la llegada (incluido el día de llegada).”
+  - Added: “Se recomienda prestar atención a la existencia de páginas web no oficiales que ofrecen la realización de este trámite a cambio de un precio.​ Es necesario viajar con un pasaporte&#160; con validez superior a 6 meses&#160;para poder entrar en Singapur .”
+  - Added: “&#160; Entrada Las autoridades singapurenses , a través de las aerolíneas, realizan un control en origen de los viajeros aéreos con destino a Singapur, incluyendo la comprobación de la vigencia del pasaporte mayor de 6 meses.&#160;Este control se realiza tras la facturación y …”
+  - …and 30 more added
+- **data-60adf2dadc** — CONTENT CHANGED. Review https://www.nederlandwereldwijd.nl/reisadvies/egypte and re-verify: entry-requirements.json:NL>EG.
+  - Removed: “Zoeken De Nederlandse ambassade in Caïro is tijdelijk gesloten voor publiek Lees meer informatie NederlandWereldwijd Home Reisadviezen Reisadvies Egypte Ministerie van Buitenlandse Zaken Reist u naar Egypte?”
+  - Removed: “Laatst gewijzigd op: 19-06-2026 Nog steeds geldig op: 30-11-2026 In het kort De kleurcode van het reisadvies is rood voor Noord-Sinaï, de grenzen met Libië en Sudan, de Hala’ib-driehoek en Bir Tawil.”
+  - Removed: “Neem contact op met de lokale autoriteiten, uw hotel of reisorganisatie als u een vraag heeft over de actuele situatie.”
+  - Added: “Zoeken NederlandWereldwijd Home Reisadviezen Reisadvies Egypte Ministerie van Buitenlandse Zaken Reist u naar Egypte?”
+  - Added: “Laatst gewijzigd op: 03-12-2026 Nog steeds geldig op: 07-12-2026 In het kort De kleurcode van het reisadvies is rood voor Noord-Sinaï, de grenzen met Libië en Sudan, de Hala’ib-driehoek en Bir Tawil.”
+  - Added: “Neem contact op met de lokale autoriteiten, uw accommodatie of reisorganisatie als u een vraag heeft over de actuele situatie.”
+- **data-e1c353988d** — CONTENT CHANGED. Review https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Maldivas and re-verify: entry-requirements.json:ES>MV.
+  - Removed: “Recomendaciones vigentes a 23 de noviembre de 2026 Última actualización el 18 de junio de 2026 Notas importantes NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS.”
+  - Removed: “Direcciones y teléfonos de interés La Embajada de Maldivas acreditada en España es su&#160; Representación en Londres 22 Nottingham Place&#160;Londres W1U 5NJ.&#160;Reino Unido Teléfono&#58;+44 (0)207 224 2135 Fax&#58; +44 (0)207 224 2157 Correo electrónico&#58;&#160; info@mal…”
+  - Added: “Recomendaciones vigentes a 7 de diciembre de 2026 Última actualización el 18 de junio de 2026 Notas importantes NO HAY RESTRICCIONES ESPECÍFICAS RELATIVAS A VIAJES A ESTE PAÍS.”
+  - Added: “Direcciones y teléfonos de interés La Embajada de Maldivas acreditada en España es su&#160; Representación en Londres 22 Nottingham Place&#160;Londres W1U 5NJ.&#160;Reino Unido Teléfono&#58;+44 (0)207 224 2135 Fax&#58; +44 (0)207 224 2157 Correo electrónico&#58;&#160; info@mal…”
+- **data-67b9008b4f** — CONTENT CHANGED. Review https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Arabia+Saud%C3%AD and re-verify: entry-requirements.json:ES>SA.
+  - Removed: “Recomendaciones vigentes a 30 de noviembre de 2026 Última actualización el 10 de junio de 2026 Notas importantes E l espacio aéreo de Arabia Saudí se encuentra abierto.”
+  - Removed: “Se aconseja aplazar viaje hasta nuevo aviso.”
+  - Removed: “LA REGIÓN DE ORIENTE PRÓXIMO SE ENCUENTRA AFECTADA POR UN CONFLICTO DE ALCANCE REGIONAL.”
+  - Removed: “Para los ciudadanos españoles que se encuentren en Arabia Saudí que deseen abandonar el país, existen opciones de vuelos comerciales activos y el espacio aéreo se mantiene abierto.”
+  - Removed: “Habida cuenta de la inestabilidad por el conflicto regional, los vuelos &#160;están sujetos a modificaciones sin previo aviso.”
+  - Removed: “Se ruega inscribirse en el Registro consular de la Embajada de España en Arabia Saudí como transeúnte en el caso de ciudadanos no residentes.”
+  - Removed: “Correo electrónico&#58;&#160; emb.riad.info@maec.es Página web Oficina Comercial,&#160; P.O.Box 94327, Riyadh-11693.&#160; Tel&#58; +966 11 464 51 25 y 11 461 21 53.&#160; Fax&#58; +966 11 462 13 03 |&#160; Correo electrónico&#58;&#160; riad@comercio.mineco.es ​ Consulado Hono…”
+  - Added: “Recomendaciones vigentes a 7 de diciembre de 2026 Última actualización el 4 de diciembre de 2026 Notas importantes LA REGIÓN DE ORIENTE PRÓXIMO SE ENCUENTRA AFECTADA POR UN CONFLICTO DE ALCANCE REGIONAL.”
+  - Added: “El espacio aéreo de Arabia Saudí se encuentra abierto, si bien la mayoría de aeropuertos del país presentan numerosos retrasos y cancelaciones.”
+  - Added: “El aeropuerto de Riad mantiene una actividad muy limitada debido a los frecuentes ataques que lo convierten en objetivo militar.”
+  - Added: “Para los ciudadanos españoles que se encuentren en Arabia Saudí que deseen abandonar el país, existen opciones de vuelos comerciales activos, principalmente desde el aeropuerto de Jeddah.”
+  - Added: “Habida cuenta de la inestabilidad por el conflicto regional, los vuelos&#160;están sujetos a modificaciones sin previo aviso.”
+  - Added: “Las fronteras terrestres del país permanecen abiertas.&#160; Se ruega inscribirse en el Registro consular de la Embajada de España en Arabia Saudí como transeúnte en el caso de ciudadanos no residentes.”
+  - Added: “Correo electrónico&#58;&#160; emb.riad.info@maec.es Página web Oficina Comercial,&#160; P.O.Box 94327, Riyadh-11693.&#160; Tel&#58; +966 11 464 51 25 y 11 461 21 53.&#160; Fax&#58; +966 11 462 13 03 |&#160; Correo electrónico&#58;&#160; riad@comercio.mineco.es ​ Consulado Hono…”
+- **data-9001f1414d** — CONTENT CHANGED. Review https://www.auswaertiges-amt.de/de/service/laender/tuerkei-node/tuerkeisicherheit-201962 and re-verify: entry-requirements.json:DE>TR.
+  - Removed: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht TÜRKEI &nbsp; Türkei &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Removed: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Sie sind hier: Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und …”
+  - Removed: “20.11.2026 Artikel Der Haushalt des Auswärtigen Amts 2027: Diplomatie braucht Ressourcen Mit einem reduzierten Haushaltsvolumen von knapp 6 Milliarden Euro für 2027 erfüllt das Auswärtige Amt seine vielfältigen Aufgaben in einem zunehmend schwierigen internationalen Umfeld.”
+  - Removed: “17.11.2026 Artikel Chancen zum Frieden nutzen: Außenminister Wadephul in Armenien und Aserbaidschan Für Armenien und Aserbaidschan bietet sich eine historische Chance für einen dauerhaften Frieden.”
+  - Removed: “Die Nachbarländer im Südkaukasus sind enge Partner Deutschlands.”
+  - Removed: “Ihre Annäherung unterstützt Deutschland ausdrücklich.”
+  - Removed: “Sie bietet Perspektiven für die Menschen der Region und wirkt stabilisierend.”
+  - Added: “Inhalt Geben Sie ein Suchwort ein Suche Häufig gesucht записаться на очередь &nbsp; TÜRKEI &nbsp; Elektronische reisegenehmigung eta nach Großbritannien &nbsp; Anzahl gefundener Suchergebnisse: Keine passenden Schlagwörter gefunden.”
+  - Added: “Reisen und Gesundheit Deutsche Auslandsvertretungen in Ihrem Reiseland Vertretungen Ihres Reiselandes in Deutschland Aktuelle Reisewarnungen Reise- und Sicherheit: Letzte Aktualisierungen Sie sind hier: Service Service Zurück zur ersten Navigationsebene Zur Übersicht Visa und …”
+  - Added: “05.12.2026 Artikel Frieden und Stabilität fördern, faire Wirtschaftsbeziehungen stärken: Außenminister Wadephul reist nach Pakistan und China Außenminister Wadephul reist vom 5.”
+  - Added: “Dezember nach Islamabad und Peking.”
+  - Added: “Im Mittelpunkt steht die Rolle beider Länder für Frieden und Stabilität, auch mit Blick auf internationale Handelswege.”
+  - Added: “In China wird es zudem um faire Handelsbeziehungen gehen.”
+  - Added: “02.12.2026 Artikel Die Sicherheitsarchitektur in Europa stabilisieren: Außenminister Wadephul reist zum NATO -Außenminister­treffen nach Brüssel und zum Ministerrat der OSZE nach Lugano Außenminister Wadephul reist heute nach Brüssel zum Treffen der NATO -Außenminister und nim…”
+  - Added: “Im Mittelpunkt der Gespräche steht die Sicherheit in Europa, die Unterstützung der Ukraine ist ein wichtiger Teil davon.”
+- **data-83bb1acff8** — CONTENT CHANGED. Review https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Egipto and re-verify: entry-requirements.json:ES>EG.
+  - Removed: “Recomendaciones vigentes a 30 de noviembre de 2026 Última actualización el 19 de octubre de 2026 Notas importantes Eg ipto es un país que tiene actualmente un buen nivel de seguridad general, con una mejora notable durante los últimos años.”
+  - Removed: “&#160; Agencias de transferencia internacional de dinero&#58; - Western Union&#58; Tel&#58; 19190 (disponible llamando desde Egipto sin prefijo) - MoneyGram&#58; Tel&#58; 2 2395 9842/3 &#160; &#160; Más información España y Dinamarca aportan 27,4 millones de euros para financi…”
+  - Added: “Recomendaciones vigentes a 7 de diciembre de 2026 Última actualización el 19 de octubre de 2026 Notas importantes Eg ipto es un país que tiene actualmente un buen nivel de seguridad general, con una mejora notable durante los últimos años.”
+  - Added: “&#160; Agencias de transferencia internacional de dinero&#58; - Western Union&#58; Tel&#58; 19190 (disponible llamando desde Egipto sin prefijo) - MoneyGram&#58; Tel&#58; 2 2395 9842/3 &#160; &#160; Más información Albares y Robles participan en la conferencia ministerial sobr…”
+- **data-12168ba3d8** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=64&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:US>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-64094db459** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=39&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:CA>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-265a605f98** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=184&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:GB>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-09315aef12** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=15&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:AU>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-0b1c05f7a2** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=169&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:NZ>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-2293d238e6** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=123&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:JP>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-c785c72fe4** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=48&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:KR>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-cf31cdd519** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=211&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:SG>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-c4970c2c74** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=143&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:MY>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-c0a55bf677** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=42&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:CN>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-c910072701** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=92&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:IN>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-7b529a5bdf** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=120&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:IL>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-7d87e8d664** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=238&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:UA>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-87c5931edc** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=152&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:MX>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-b55faf3aca** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=31&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:BR>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-7fe9e0bd81** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=12&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:AR>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-5d26d72239** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=41&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:CL>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-164ae2a3e9** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=70&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:FR>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-ca69e9eb84** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=4&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:DE>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-bcadf7b7ae** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=63&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:ES>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-db4f976bb1** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=121&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:IT>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-e4cc1248e1** — CONTENT CHANGED. Review https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=171&tipoPasaporte=Ordinario&tipoVisa=visa_ts and re-verify: entry-requirements.json:NL>DO.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-91ef7d5549** — CONTENT CHANGED. Review https://www.diplomatie.gouv.fr/fr/information-par-pays/jordanie/conseils-aux-voyageurs-entree-sejour and re-verify: entry-requirements.json:FR>JO.
+  - Removed: “Liste des représentations françaises Ambassade de France en Jordanie 40, Al-Mutanabbi Street Jabal Amman PO Box 5348 Amman 11183 Jordanie Tel : +962 64 29 65 31 Ambassade de France en Jordanie Réseaux sociaux Facebook X Annuaire des représentations jordaniennes en France Accéd…”
+  - Added: “Liste des représentations françaises Ambassade de France en Jordanie 40, Al mutannabi street djebel Amman Amman 11183 Jordanie Tel : Contacter l&#039;ambassade Réseaux sociaux Facebook X Instagram Annuaire des représentations jordaniennes en France Accéder à l&#039;annuaire Ha…”
+- **data-9434f31edc** — CONTENT CHANGED. Review https://www.nederlandwereldwijd.nl/reisadvies/jordanie and re-verify: entry-requirements.json:NL>JO.
+  - Removed: “Laatst gewijzigd op: 08-09-2026 Nog steeds geldig op: 30-11-2026 In het kort De veiligheidssituatie in Jordanië is gestabiliseerd maar blijft onvoorspelbaar.”
+  - Added: “Laatst gewijzigd op: 08-09-2026 Nog steeds geldig op: 07-12-2026 In het kort De veiligheidssituatie in Jordanië is gestabiliseerd maar blijft onvoorspelbaar.”
+- **data-aa82802f5b** — CONTENT CHANGED. Review https://travel.gc.ca/destinations/jordan and re-verify: entry-requirements.json:CA>JO.
+  - Removed: “Back to top Natural disasters and climate Earthquakes Jordan is located in an active seismic zone.”
+  - Added: “Back to top Natural disasters and climate Climate change Extreme and unusual weather events are becoming more frequent worldwide and may affect your travel plans.”
+  - Added: “Earthquakes Jordan is located in an active seismic zone.”
+- **data-f8baeafbc9** — CONTENT CHANGED. Review https://www.nederlandwereldwijd.nl/reisadvies/bahamas and re-verify: entry-requirements.json:NL>BS, entry-requirements.json:AT>BS, entry-requirements.json:BE>BS (+36 more).
+  - Removed: “Laatst gewijzigd op: 12-06-2026 Nog steeds geldig op: 30-11-2026 In het kort De kleurcode van het reisadvies voor de Bahama’s is geel.”
+  - Added: “Laatst gewijzigd op: 01-12-2026 Nog steeds geldig op: 07-12-2026 In het kort De kleurcode van het reisadvies voor de Bahama’s is geel.”
+- **data-8602460429** — CONTENT CHANGED. Review https://travel.gc.ca/destinations/bahamas and re-verify: entry-requirements.json:CA>BS.
+  - Removed: “Box SS-6371, Nassau, Bahamas Telephone 1-876-926-1500 / 1-844-880-6519 Online form/Email Request assistance: United States and Caribbean WhatsApp +1-202-931-0753 Signal +1-343-337-4357 Internet Nassau - Honorary consul of Canada Facebook Canada in the Bahamas X (Twitter) Canad…”
+  - Removed: “Box 1500, Kingston, Jamaica Telephone 1-876-926-1500 / 1-844-880-6519 Fax 1-876-733-3493 Online form/Email Request assistance: United States and Caribbean WhatsApp +1-202-931-0753 Signal +1-343-337-4357 Internet Kingston - High Commission of Canada Facebook High Commission of …”
+  - Added: “Box SS-6371, Nassau, Bahamas Telephone 1-876-926-1500 / 1-844-880-6519 Contact form Request assistance: United States and Caribbean WhatsApp +1-202-931-0753 Signal +1-343-337-4357 Internet Nassau - Honorary consul of Canada Facebook Canada in the Bahamas X (Twitter) Canada in …”
+  - Added: “Box 1500, Kingston, Jamaica Telephone 1-876-926-1500 / 1-844-880-6519 Fax 1-876-733-3493 Contact form Request assistance: United States and Caribbean WhatsApp +1-202-931-0753 Signal +1-343-337-4357 Internet Kingston - High Commission of Canada Facebook High Commission of Canad…”
+- **data-ece01c8323** — CONTENT CHANGED. Review https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/tanzania/ and re-verify: entry-requirements.json:SG>TZ.
+  - Removed: “Back to top Ministry of Foreign Affairs Travelling overseas Get help overseas Visiting Singapore Careers Newsroom About MFA ICJ Candidature (opens in new tab) Lee Kuan Yew Exchange Fellowship (opens in new tab) Courses at Singapore Cooperation Programme (opens in new tab) Find…”
+  - Added: “Back to top Ministry of Foreign Affairs Travelling overseas Get help overseas Visiting Singapore Careers Newsroom About MFA ICJ Candidature (opens in new tab) Lee Kuan Yew Exchange Fellowship (opens in new tab) Courses at Singapore Cooperation Programme (opens in new tab) Find…”
+- **data-a365e1f693** — CONTENT CHANGED. Review https://www.diplomatie.gouv.fr/fr/information-par-pays/cambodge/conseils-aux-voyageurs-entree-sejour and re-verify: entry-requirements.json:FR>KH.
+  - Removed: “Postes à pourvoir Volontaires internationaux Apprentis Stagiaires Organisations internationales Militaires Autres adresses utiles Concours Organisation et actualités Tous les concours Travailler au ministère Les métiers de la diplomatie Mobilité géographique Nos valeurs Format…”
+  - Removed: “Liste des représentations françaises Ambassade de France au Cambodge 1, boulevard Monivong BP 18 Phnom Penh France Tel : +855 23 260 010 La France au Cambodge Réseaux sociaux Ambassade de France au Cambodge La France au Cambodge Section consulaire de l’Ambassade de France à Ph…”
+  - Added: “Postes à pourvoir Volontaires internationaux Apprentis Stagiaires Organisations internationales Militaires Autres adresses utiles Concours Organisation et actualités Tous les concours Travailler au ministère Les métiers de la diplomatie Mobilité géographique Nos valeurs Format…”
+  - Added: “Liste des représentations françaises Ambassade de France au Cambodge 1, Monivong Boulevard 12 201 Phnom Penh France Tel : Contacter l&#039;ambassade Réseaux sociaux Facebook Instagram X Telegram Section consulaire de l’Ambassade de France à Phnom Penh 1, boulevard Monivong BP …”
+- **data-1401e7be28** — CONTENT CHANGED. Review https://www.gob.ec/mremh/tramites/concesion-visa-visitante-temporal-turista-90-dias and re-verify: entry-requirements.json:CN>EC, entry-requirements.json:IN>EC, entry-requirements.json:AL>EC.
+  - Removed: “1422 75 Cuéntanos el problema Tenemos en cuenta todos los comentarios, ya que nos ayudan a mejorar constantemente la información.”
+  - Added: “1425 75 Cuéntanos el problema Tenemos en cuenta todos los comentarios, ya que nos ayudan a mejorar constantemente la información.”
+- **data-c4191cfa4f** — CONTENT CHANGED. Review https://www.nederlandwereldwijd.nl/reisadvies/cambodja and re-verify: entry-requirements.json:NL>KH.
+  - Removed: “Laatst gewijzigd op: 10-09-2026 Nog steeds geldig op: 30-11-2026 In het kort De kleurcode van het reisadvies is rood voor de strook van 5 kilometer vanaf de grens met Thailand.”
+  - Added: “Laatst gewijzigd op: 10-09-2026 Nog steeds geldig op: 07-12-2026 In het kort De kleurcode van het reisadvies is rood voor de strook van 5 kilometer vanaf de grens met Thailand.”
+- **data-fe18f110aa** — CONTENT CHANGED. Review https://www.mfa.am/en/visafreelist and re-verify: entry-requirements.json:US>AM, entry-requirements.json:GB>AM, entry-requirements.json:AU>AM (+40 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-c881091efd** — CONTENT CHANGED. Review https://www.mfa.am/en/whoneedvisa and re-verify: entry-requirements.json:AR>AM, entry-requirements.json:BR>AM, entry-requirements.json:CN>AM (+7 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-1340d49844** — CONTENT CHANGED. Review https://lex.uz/ru/docs/513096 and re-verify: entry-requirements.json:AU>UZ, entry-requirements.json:AR>UZ, entry-requirements.json:IL>UZ (+55 more).
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-e798f118b3** — CONTENT CHANGED. Review https://lex.uz/ru/docs/7807760 and re-verify: entry-requirements.json:US>UZ.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-3605d636a0** — CONTENT CHANGED. Review https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm and re-verify: entry-requirements.json:AT>AL, entry-requirements.json:BE>AL, entry-requirements.json:BG>AL (+20 more).
+  - Removed: “See also: Documents you need for travel in Europe FAQs FAQs - Travel documents for EU nationals EU legislation Visa waiver agreements Open as an external link Directive on the right of citizens of the Union and their family members to move and reside freely within the territor…”
+  - Added: “See also: Documents you need for travel in Europe FAQs FAQs - Travel documents for EU nationals EU legislation EU Directive on consular protection for unrepresented EU citizens in third countries Open as an external link Directive on the right of citizens of the Union and thei…”
+- **data-ff7506ae9c** — CONTENT CHANGED. Review https://utl.is/index.php/brottvisun-og-endurkomubann and re-verify: overstay-penalties.json:IS.
+  - (only wording that isn't sentence-shaped changed, e.g. a table or a date line)
+- **data-67e9ad9dd5** — CONTENT CHANGED. Review https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286 and re-verify: overstay-penalties.json:IT.
+  - Removed: “note: Entrata in vigore del decreto: 2-9-1998 (Ultimo aggiornamento all&#39;atto pubblicato il 16/10/2026) (GU n.191 del 18-08-1998 - Suppl.”
+  - Removed: “10 ter agg.4 agg.3 agg.2 agg.1 orig.”
+  - Removed: “TITOLO IV DIRITTO ALL'UNIT&Agrave; FAMILIARE E TUTELA DEI MINORI 28 agg.1 orig.”
+  - Added: “note: Entrata in vigore del decreto: 2-9-1998 (Ultimo aggiornamento all&#39;atto pubblicato il 27/11/2026) (GU n.191 del 18-08-1998 - Suppl.”
+  - Added: “10 ter agg.5 agg.4 agg.3 agg.2 agg.1 orig.”
+  - Added: “TITOLO IV DIRITTO ALL'UNIT&Agrave; FAMILIARE E TUTELA DEI MINORI 28 agg.2 agg.1 orig.”
+
+## Newly unreachable (URL moved? blocked?)
+
+- **data-432c6b3ae9** — fetch failed (no readable content (0 chars: JS-rendered page or bot challenge)): https://eur-lex.europa.eu/eli/dec/2022/2451/oj — used by countries.json:row
+- **data-891842a052** — fetch failed (HTTP 403): https://www.consilium.europa.eu/en/press/press-releases/2023/12/30/schengen-area-council-takes-move-towards-lifting-border-controls-with-bulgaria-and-romania/ — used by countries.json:row
+- **rw-visa-on-arrival** — fetch failed (fetch failed): https://www.migration.gov.rw/visa-on-arrival — used by data/entry-requirements.json (Rwanda DGIE visa-on-arrival terms by nationality group)
+- **data-51bc433d5a** — fetch failed (no readable content (10 chars: JS-rendered page or bot challenge)): https://laws.e-gov.go.jp/law/333AC0000000006 — used by customs-items.json:weapons-jp
+- **data-1db569ad6b** — fetch failed (HTTP 403): https://www.customs.go.th/list_strc_simple_neted.php?ini_content=individual_160503_03_160905_01&lang=en&left_menu=menu_individual_submenu_01_160421_01 — used by customs-items.json:alcohol-th, customs-items.json:tobacco-th
+- **data-785589a4a8** — fetch failed (HTTP 403): https://www.customs.go.th/cont_strc_simple.php?ini_content=individual_160426_01&lang=en&left_menu=menu_individual_submenu_03_01 — used by customs-items.json:weapons-th
+- **data-eb0cf7663e** — fetch failed (HTTP 418): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10201 — used by customs-items.json:cash-in
+- **data-93fba25636** — fetch failed (fetch failed): https://www.rra.gov.rw/fileadmin/img/passengers-baggage.html — used by customs-items.json:alcohol-rw, customs-items.json:tobacco-rw
+- **data-399c06a72c** — fetch failed (fetch failed): https://www.incb.org/documents/Travellers/files/TUR_ENG_2017.pdf — used by customs-items.json:controlled-medication-tr
+- **data-cdecc379f4** — fetch failed (HTTP 403): https://customs.gov.ph/guidelines-on-arriving-travelers/ — used by customs-items.json:alcohol-ph, customs-items.json:tobacco-ph, customs-items.json:weapons-ph
+- **data-e232714112** — fetch failed (HTTP 403): https://customs.gov.ph/foreign-currency/ — used by customs-items.json:cash-ph
+- **data-8c660dc850** — fetch failed (HTTP 404): https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A41994D0028 — used by customs-items.json:controlled-medication-eu
+- **data-03635be34c** — fetch failed (fetch failed): https://www.ede.gov.ae/documents/61005/0/Controlled+and+semi-controlled+medicines+list.pdf/9a7ac2c4-ec95-5b9a-9720-214314184141?t=1766997996140 — used by customs-items.json:controlled-medication-ae
+- **data-32a8adceb1** — fetch failed (HTTP 403): https://caap.gov.ph/wp-content/uploads/2025/05/Drone-Dos-and-Donts-Revised_final-scaled.jpg — used by customs-items.json:drones-ph
+- **data-250c693a47** — fetch failed (no readable content (82 chars: JS-rendered page or bot challenge)): https://www.aviation.govt.nz/rules/rule-part/part-101/ — used by customs-items.json:drones-nz
+- **data-01f92af026** — fetch failed (no readable content (0 chars: JS-rendered page or bot challenge)): https://www.sfa.gov.sg/bringing-food-for-private-consumption-from-overseas/list-of-food---food-products-allowed — used by customs-items.json:meat-dairy-sg, customs-items.json:fresh-produce-sg
+- **data-749e9a9d61** — fetch failed (no readable content (0 chars: JS-rendered page or bot challenge)): https://www.sfa.gov.sg/bringing-food-for-private-consumption-from-overseas/general-rule-to-bring-food-into-singapore-non-commercial — used by customs-items.json:fresh-produce-sg
+- **data-071996ca24** — fetch failed (no readable content (264 chars: JS-rendered page or bot challenge)): https://www.lakemedelsverket.se/en/treatment-and-prescription/buy-use-and-handle-medicines/travelling-with-medicines — used by customs-items.json:controlled-medication-se, customs-items.json:prescription-medication-se
+- **data-4a83e6e9a3** — fetch failed (The operation was aborted due to timeout): https://www.sfda.gov.sa/sites/default/files/2023-05/Drug12112023a1_0.pdf — used by customs-items.json:controlled-medication-sa
+- **data-2c6c93922f** — fetch failed (fetch failed): https://www.customs.govt.nz/travel-to-and-from-new-zealand/prohibited-and-restricted-items/food-and-other-risk-items — used by customs-items.json:meat-dairy-nz
+- **data-de64db291e** — fetch failed (fetch failed): https://ticaret.gov.tr/data/65966a8013b876fb4cb76a9d/2024-18%20Sayl%C4%B1%20Genelge.pdf — used by customs-items.json:e-cigarettes-tr
+- **data-2e2c4f0d59** — fetch failed (fetch failed): https://www.customs.go.kr/call/ad/crmcc/selectFaqViewPage.do?mi=6822&cnslKnwlSrno=436 — used by customs-items.json:e-cigarettes-kr, customs-items.json:tobacco-kr
+- **data-c62a85d1c0** — fetch failed (HTTP 403): https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/95621 — used by customs-items.json:e-cigarettes-ph
+- **data-032fe05cee** — fetch failed (terminated): http://mpa.hunan.gov.cn/mpa/ztzl/jdgz/202010/13874445/files/21616ca7499740d1818a884598a3b347.doc — used by customs-items.json:controlled-medication-cn, customs-items.json:psychotropic-category-2-cn
+- **data-1e5ed70cb5** — fetch failed (fetch failed): https://www.legco.gov.hk/yr20-21/english/brief/ncr218sf22pt4-e.pdf — used by customs-items.json:controlled-medication-hk
+- **data-3eb4f271c6** — fetch failed (HTTP 403): https://pharmacy.moh.gov.my/sites/default/files/document-upload/dda-first-schedule_0.pdf — used by customs-items.json:controlled-medication-my
+- **data-93f2970d6e** — fetch failed (HTTP 403): https://pharmacy.moh.gov.my/sites/default/files/document-upload/travellers-guide-bringing-medication-malaysia-personal-use-edited-16012019.pdf — used by customs-items.json:prescription-medication-my, customs-items.json:controlled-medication-my
+- **data-2bf5168878** — fetch failed (fetch failed): https://www.zdravlje.gov.rs/extfile/sr/447633/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%BF%D1%81%D0%B8%D1%85%D0%BE%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%BC%20%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%BC%20%D1%81%D1%83%D0%BF%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B0%D0%BC%D0%B0.pdf — used by customs-items.json:controlled-medication-rs
+- **data-0a761704b5** — fetch failed (HTTP 403): https://www.moh.gov.cy/moh/phs/phs.nsf/0C083A899BB653E4C22585340045E50D/$file/Application%20Form%20for%20Import%20for%20Personal%20Use.doc — used by customs-items.json:controlled-medication-cy
+- **data-a5629d7e06** — fetch failed (fetch failed): https://www.dian.gov.co/tramitesservicios/tramites-y-servicios/Paginas/tramites-aduaneros.aspx — used by customs-items.json:cash-co
+- **data-0a8ea1e26b** — fetch failed (fetch failed): https://www.moh.gov.cy/moh/phs/phs.nsf/drugsphych_en/drugsphych_en — used by customs-items.json:controlled-medication-cy
+- **data-931f388c0a** — fetch failed (fetch failed): https://carc.gov.jo/en/drones — used by customs-items.json:drones-jo
+- **data-1bca43e665** — fetch failed (fetch failed): https://www.gov.me/dokumenta/31c08da8-50ec-47ba-9975-a39fe4eca260 — used by customs-items.json:alcohol-me, customs-items.json:tobacco-me
+- **data-a1020d79ee** — fetch failed (fetch failed): https://www.gov.me/en/documents/eaa4743a-ed71-423c-b25c-324e228e6e10 — used by customs-items.json:controlled-medication-me, customs-items.json:cannabis-me
+- **data-166810afb2** — fetch failed (fetch failed): https://www.gov.me/dokumenta/96ae60dd-9608-426d-ac08-adeb6c656bee — used by customs-items.json:cash-me
+- **data-e1a50f635e** — fetch failed (fetch failed): https://www.customs.gov.qa/Arabic/Documents/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%20%D9%84%D9%84%D8%A7%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B1%D9%83%D9%8A%D8%A9%20%D8%A8%D9%85%D9%86%D8%A7%D9%81%D8%B0%20%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84%20%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89%20%D8%A8%D8%AF%D9%88%D9%84%20%D9%85%D8%AC%D9%84%D8%B3%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%20%D9%84%D8%AF%D9%88%D9%84%20%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9.pdf — used by customs-items.json:tobacco-qa
+- **data-f5fa644ce6** — fetch failed (fetch failed): https://cairo.embassy.qa/en/egypt/travel-tips — used by customs-items.json:cash-eg
+- **data-3e111641ba** — fetch failed (HTTP 404): https://www.swissmedic.ch/swissmedic/de/home/news/focus/einreise-in-die-schweiz-mit-medikamenten.html — used by customs-items.json:medication-ch
+- **data-c069ea46ec** — fetch failed (HTTP 404): https://www.sozialministerium.gv.at/Themen/Gesundheit/Drogen-und-Sucht/Suchtmittel-NPS-Drogenausgangsstoffe/Suchtmittelhaltige-Arzneimittel-im-Reiseverkehr/Mitnahme-von-Medikamenten-nach-%C3%96sterreich.html — used by customs-items.json:controlled-medication-at, customs-items.json:prescription-medication-at
+- **data-08548de162** — fetch failed (HTTP 404): https://www.sozialministerium.gv.at/Themen/Gesundheit/Drogen-und-Sucht/Suchtmittel-NPS-Drogenausgangsstoffe/Suchtmittelhaltige-Arzneimittel-im-Reiseverkehr/Bringing-medication-into-Austria---English-Version.html — used by customs-items.json:controlled-medication-at
+- **data-aaa0089848** — fetch failed (fetch failed): https://www.bfarm.de/EN/Federal-Opium-Agency/Narcotic-drugs/Travelling-with-narcotic-drugs/_node.html — used by customs-items.json:controlled-medication-de
+- **data-2207ac7983** — fetch failed (fetch failed): https://www.gesetze-im-internet.de/btmahv/__15.html — used by customs-items.json:controlled-medication-de
+- **data-ea95d8346d** — fetch failed (fetch failed): https://www.gesetze-im-internet.de/btmg_1981/anlage_iii.html — used by customs-items.json:controlled-medication-de
+- **data-20d673725a** — fetch failed (fetch failed): https://www.gesetze-im-internet.de/kcang/__1.html — used by customs-items.json:cannabis-de, customs-items.json:cbd-de
+- **data-c1067c0fe5** — fetch failed (fetch failed): https://www.gesetze-im-internet.de/kcang/__2.html — used by customs-items.json:cannabis-de, customs-items.json:cbd-de
+- **data-2594894b98** — fetch failed (fetch failed): https://www.zoll.de/DE/Privatpersonen/Reisen/Reisen-nach-Deutschland-aus-einem-nicht-eu-Staat/Einschraenkungen/Waffen-und-Munition/waffen-und-munition_node.html — used by customs-items.json:weapons-de
+- **data-f0073f39e6** — fetch failed (fetch failed): https://sante.public.lu/fr/espace-citoyen/dossiers-thematiques/m/medicaments-humains/voyager-medicaments-stupefiants.html — used by customs-items.json:controlled-medication-lu
+- **data-ea3d323726** — fetch failed (fetch failed): https://www.uradni-list.si/_pdf/2019/Ur/u2019069.pdf — used by customs-items.json:controlled-medication-si
+- **data-e8ba6b4f38** — fetch failed (HTTP 403): https://peraturan.bpk.go.id/Download/384474/permenkes-no-7-tahun-2025.pdf — used by customs-items.json:narcotic-medication-id
+- **data-3150423c03** — fetch failed (HTTP 500): https://lekovi.zdravstvo.gov.mk/documents.documentcomponent:downloadfile/1532346270?t%3Aac=2 — used by customs-items.json:controlled-medication-mk
+- **data-d0545f932b** — fetch failed (fetch failed): https://immigration.gov.ph/ — used by destinations.json:PH
+- **data-d2b46bc3aa** — fetch failed (HTTP 403): https://www.irishimmigration.ie/visa-non-visa-required-nationalities/ — used by destinations.json:IE, entry-requirements.json:US>IE, entry-requirements.json:CA>IE (+29 more)
+- **data-c74c837ec2** — fetch failed (fetch failed): https://www.parliament.gov.zm/sites/default/files/documents/acts/Dangerous%20Drugs%20Act.pdf — used by customs-items.json:controlled-medication-zm
+- **data-66e35a45f6** — fetch failed (fetch failed): https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/ — used by destinations.json:MY
+- **data-bca28dcfee** — fetch failed (HTTP 523): https://en.consul.mn/visa/c/83 — used by destinations.json:MN, entry-requirements.json:US>MN, entry-requirements.json:BR>MN (+28 more)
+- **data-fc1ccb4d12** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro — used by destinations.json:ME
+- **data-1c6a37105f** — fetch failed (HTTP 403): https://servicios.cancilleria.gob.bo/visas/api/paises — used by destinations.json:BO, entry-requirements.json:AR>BO, entry-requirements.json:AT>BO (+57 more)
+- **data-1e984ac23f** — fetch failed (HTTP 403): https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/35/9740 — used by entry-requirements.json:IL>PH
+- **data-4a750933f3** — fetch failed (fetch failed): https://immigration.gov.ph/visas/visa-upon-arrival-sevua/ — used by entry-requirements.json:CN>PH
+- **data-86fd2fa3cd** — fetch failed (fetch failed): https://rdb.rw/one-stop-centre/ — used by entry-requirements.json:CN>RW
+- **data-20c8ba6c40** — fetch failed (HTTP 403): https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/ — used by entry-requirements.json:CN>IE, entry-requirements.json:IN>IE, entry-requirements.json:BA>IE (+5 more)
+- **data-946955f5b2** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/GEO — used by entry-requirements.json:US>GE, entry-requirements.json:CA>GE, entry-requirements.json:AU>GE (+57 more)
+- **data-45446c5e39** — fetch failed (fetch failed): https://migration.gov.rw/visa-on-arrival — used by entry-requirements.json:IN>RW
+- **data-a152aa1e7a** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/MAR — used by entry-requirements.json:IT>MA
+- **data-a1dc4d0ce9** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/KEN — used by entry-requirements.json:IT>KE
+- **data-118a7feb85** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/USA — used by entry-requirements.json:IT>US
+- **data-ab5996880b** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/CAN — used by entry-requirements.json:IT>CA
+- **data-a05217e6aa** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/BRA — used by entry-requirements.json:IT>BR
+- **data-e7df2e75ab** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/MEX — used by entry-requirements.json:IT>MX
+- **data-7d48e8f65f** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/GBR — used by entry-requirements.json:IT>GB
+- **data-5022615ac4** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/THA — used by entry-requirements.json:IT>TH
+- **data-953901a7a6** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/VNM — used by entry-requirements.json:IT>VN
+- **data-6280b1b793** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/MYS — used by entry-requirements.json:IT>MY
+- **data-d6ac40722f** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/PHL — used by entry-requirements.json:IT>PH
+- **data-6ef6931142** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/MDV — used by entry-requirements.json:IT>MV
+- **data-941c891848** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/EGY — used by entry-requirements.json:IT>EG
+- **data-1dc7347835** — fetch failed (HTTP 403): https://www.chileatiende.gob.cl/fichas/3445-pasaporte — used by entry-requirements.json:CL>PE, entry-requirements.json:CL>CO, entry-requirements.json:CL>EC (+1 more)
+- **data-0386daca21** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/PER — used by entry-requirements.json:IT>PE
+- **data-2ca0acbbb6** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/DOM — used by entry-requirements.json:IT>DO
+- **data-284517d5a3** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/CRI — used by entry-requirements.json:IT>CR
+- **data-9ba9931111** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/QAT — used by entry-requirements.json:IT>QA
+- **data-4fe1230521** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-states-of-america — used by entry-requirements.json:US>ME
+- **data-a1c62dc9cb** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/australia — used by entry-requirements.json:AU>ME
+- **data-9944d04beb** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/canada — used by entry-requirements.json:CA>ME
+- **data-66cfc577a1** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-kingdom-of-great-britain-and-northern-ireland — used by entry-requirements.json:GB>ME
+- **data-59fe1ae919** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/new-zealand — used by entry-requirements.json:NZ>ME
+- **data-5b82e0dbd9** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/korea-republic-of-south-korea — used by entry-requirements.json:KR>ME
+- **data-615858ae34** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/japan — used by entry-requirements.json:JP>ME
+- **data-faca1f2034** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/singapore — used by entry-requirements.json:SG>ME
+- **data-2229be4888** — fetch failed (The operation was aborted due to timeout): https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm — used by entry-requirements.json:US>AR, entry-requirements.json:GB>AR, entry-requirements.json:CA>AR (+54 more)
+- **data-36326e78f2** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/china — used by entry-requirements.json:CN>ME
+- **data-3834dc57d8** — fetch failed (fetch failed): https://www.gov.me/en/article/montenegro-fully-aligns-its-visa-policy-with-the-european-union-citizens-of-numerous-countries-can-now-apply-for-a-montenegrin-visa — used by entry-requirements.json:CN>ME, entry-requirements.json:BY>ME, entry-requirements.json:RU>ME (+1 more)
+- **data-19e536cbc1** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malaysia — used by entry-requirements.json:MY>ME
+- **data-e355b35361** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/india — used by entry-requirements.json:IN>ME
+- **data-e02c46cbea** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ukraine — used by entry-requirements.json:UA>ME
+- **data-580ad67092** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/israel — used by entry-requirements.json:IL>ME
+- **data-b6565eda1d** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/brazil — used by entry-requirements.json:BR>ME
+- **data-7c7c5b7eda** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/mexico — used by entry-requirements.json:MX>ME
+- **data-df1bb5dcdd** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/france — used by entry-requirements.json:FR>ME
+- **data-b74772bb6d** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/chile — used by entry-requirements.json:CL>ME
+- **data-093f998102** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/argentina — used by entry-requirements.json:AR>ME
+- **data-589a108adf** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/germany — used by entry-requirements.json:DE>ME
+- **data-ae729a022f** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/JAM — used by entry-requirements.json:IT>JM
+- **data-5f663f0b17** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/italy — used by entry-requirements.json:IT>ME
+- **data-063775a0dc** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/spain — used by entry-requirements.json:ES>ME
+- **data-43cb399271-s** — fetch failed (cited section not found or empty (0 chars)): https://www.gov.uk/foreign-travel-advice/bahamas/entry-requirements — used by entry-requirements.json:GB>BS, entry-requirements.json:AT>BS, entry-requirements.json:BE>BS (+36 more)
+- **data-209aaf3388** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/BHS — used by entry-requirements.json:IT>BS
+- **data-4e9ce1b1cc** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/ECU — used by entry-requirements.json:IT>EC
+- **data-94a7f52fb0** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/ARM — used by entry-requirements.json:IT>AM
+- **data-b757832ef5** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/netherlands — used by entry-requirements.json:NL>ME
+- **data-ce3c601101** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/GHA — used by entry-requirements.json:US>GH, entry-requirements.json:GB>GH, entry-requirements.json:CA>GH (+62 more)
+- **data-b7558e9e70** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/SYC — used by entry-requirements.json:IT>SC
+- **data-bfaefcf71b** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/ZMB — used by entry-requirements.json:IT>ZM
+- **data-98815954bb** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/MUS — used by entry-requirements.json:IT>MU
+- **data-7d011ab762** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/ZWE — used by entry-requirements.json:IT>ZW
+- **data-b98679dd5c** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/KGZ — used by entry-requirements.json:US>KG, entry-requirements.json:GB>KG, entry-requirements.json:CA>KG (+55 more)
+- **data-d0e8ade46e** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/OMN — used by entry-requirements.json:US>OM, entry-requirements.json:GB>OM, entry-requirements.json:CA>OM (+61 more)
+- **data-b05150a0c4** — fetch failed (no readable content (16 chars: JS-rendered page or bot challenge)): https://www.viaggiaresicuri.it/find-country/country/BRN — used by entry-requirements.json:US>BN, entry-requirements.json:GB>BN, entry-requirements.json:CA>BN (+60 more)
+- **data-a83d8f6297** — fetch failed (HTTP 404): https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22015A0521(01) — used by entry-requirements.json:AT>AE, entry-requirements.json:BE>AE, entry-requirements.json:BG>AE (+18 more)
+- **data-3205c1e309** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/diplomatic-missions-to-montenegro/united-arab-emirates — used by entry-requirements.json:ME>AE
+- **data-83f1439719** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/austria — used by entry-requirements.json:AT>ME
+- **data-4f5d6f1a22** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/denmark — used by entry-requirements.json:DK>ME
+- **data-50cabd41f1** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/czech-republic — used by entry-requirements.json:CZ>ME
+- **data-56130084d7** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belgium — used by entry-requirements.json:BE>ME
+- **data-4d3309bf82** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bulgaria — used by entry-requirements.json:BG>ME
+- **data-ce9d835e3d** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/croatia — used by entry-requirements.json:HR>ME
+- **data-1d03417cba** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/cyprus — used by entry-requirements.json:CY>ME
+- **data-42d24a2b3a** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/estonia — used by entry-requirements.json:EE>ME
+- **data-82ad3e1e84** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/finland — used by entry-requirements.json:FI>ME
+- **data-125aee8ebf** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/luxembourg — used by entry-requirements.json:LU>ME
+- **data-3479750a90** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/greece — used by entry-requirements.json:GR>ME
+- **data-62e9fc0987** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/lithuania — used by entry-requirements.json:LT>ME
+- **data-e74930e7a6** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/latvia — used by entry-requirements.json:LV>ME
+- **data-08227195e0** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/ireland — used by entry-requirements.json:IE>ME
+- **data-b3f46971d6** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/hungary — used by entry-requirements.json:HU>ME
+- **data-7a28550157** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/malta — used by entry-requirements.json:MT>ME
+- **data-9612118e7b** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/poland — used by entry-requirements.json:PL>ME
+- **data-4f4662b509** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/albania — used by entry-requirements.json:AL>ME
+- **data-25e138d8fd** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/portugal — used by entry-requirements.json:PT>ME
+- **data-2bebd5fe8d** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/sweden — used by entry-requirements.json:SE>ME
+- **data-6341f3c1b2** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/slovenia — used by entry-requirements.json:SI>ME
+- **data-df4e169f7f** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/slovakia — used by entry-requirements.json:SK>ME
+- **data-8d11f352a4** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/romania — used by entry-requirements.json:RO>ME
+- **data-eb8598c673** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/andorra — used by entry-requirements.json:AD>ME
+- **data-825cb1df11** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/bosnia-and-herzegovina — used by entry-requirements.json:BA>ME
+- **data-68fac70eac** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/san-marino — used by entry-requirements.json:SM>ME
+- **data-abe94c9bbf** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/georgia — used by entry-requirements.json:GE>ME
+- **data-06d9932723** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/north-macedonia — used by entry-requirements.json:MK>ME
+- **data-072ee0deeb** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/monaco — used by entry-requirements.json:MC>ME
+- **data-f8d85916b3** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/moldova — used by entry-requirements.json:MD>ME
+- **data-27f6fd2b3c** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/kosovo — used by entry-requirements.json:XK>ME
+- **data-c4fdd77467** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638883511753966503 — used by entry-requirements.json:BE>BA
+- **data-b6f1899fa4** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638883494519747547 — used by entry-requirements.json:AT>BA
+- **data-f43decca3e** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638884251050581867 — used by entry-requirements.json:HR>BA
+- **data-6281cd3460** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638883531345686936 — used by entry-requirements.json:BG>BA
+- **data-07f3491e61** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638884175022732022 — used by entry-requirements.json:CZ>BA
+- **data-a5f1c033b4** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638887761830659875 — used by entry-requirements.json:CY>BA
+- **data-aad59a44d1** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638884194892215809 — used by entry-requirements.json:EE>BA
+- **data-1dff563512** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638884180185942653 — used by entry-requirements.json:DK>BA
+- **data-99a5de82a3** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638884225425865092 — used by entry-requirements.json:GR>BA
+- **data-f5746e5848** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638884209011970465 — used by entry-requirements.json:FI>BA
+- **data-f6c3a29709** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886780972585765 — used by entry-requirements.json:HU>BA
+- **data-56b5b6e10f** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_639222101785307612 — used by entry-requirements.json:IE>BA
+- **data-6e03e7207e** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886773596241280 — used by entry-requirements.json:LT>BA
+- **data-e7c4a660ea** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638884397584823001 — used by entry-requirements.json:LV>BA
+- **data-b32bce4154** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886790875262202 — used by entry-requirements.json:MT>BA
+- **data-adcb9b4e5e** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886775887040221 — used by entry-requirements.json:LU>BA
+- **data-0f59311f5a** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886875439854778 — used by entry-requirements.json:PL>BA
+- **data-933abda1e5** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886876828018609 — used by entry-requirements.json:PT>BA
+- **data-a29c2902b6** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638887765301578339 — used by entry-requirements.json:RO>BA
+- **data-98f121d8c0** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886945200626735 — used by entry-requirements.json:SK>BA
+- **data-f545406a7d** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886946546990155 — used by entry-requirements.json:SI>BA
+- **data-96b2efd7d1** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638887656343958811 — used by entry-requirements.json:SE>BA
+- **data-7ba16cdc30** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/serbia — used by entry-requirements.json:RS>ME
+- **data-94f376861e** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638975086772324997 — used by entry-requirements.json:AL>BA
+- **data-b5e262cf42** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638883481060049996 — used by entry-requirements.json:AD>BA
+- **data-3a6d088af9** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_639050098700037188 — used by entry-requirements.json:GE>BA
+- **data-71c3dbfef8** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638884171543811588 — used by entry-requirements.json:ME>BA
+- **data-11828de50d** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886809407303595 — used by entry-requirements.json:MD>BA
+- **data-9ef89dc098** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886811835502138 — used by entry-requirements.json:MC>BA
+- **data-72b36a39d0** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886943611766628 — used by entry-requirements.json:MK>BA
+- **data-9939f02849** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886917376997574 — used by entry-requirements.json:SM>BA
+- **data-1b281232e8** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886957200216716 — used by entry-requirements.json:RS>BA
+- **data-3c35205b77** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638887640244282053 — used by entry-requirements.json:VA>BA
+- **data-94f89deaf6** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_639222210020811154 — used by entry-requirements.json:TR>BA
+- **data-9adf7c68c5** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638883490864830189 — used by entry-requirements.json:AM>BA
+- **data-e4bfa1171c** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638883518204682391 — used by entry-requirements.json:BY>BA
+- **data-2f1697b34c** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886911908205123 — used by entry-requirements.json:RU>BA
+- **data-2303bec854** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_639215238587178303 — used by entry-requirements.json:AZ>BA
+- **data-2bed66495b** — fetch failed (HTTP 404): https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A22002A0430%2801%29 — used by entry-requirements.json:CH>AL, nationality-rules.json:row
+- **data-a3d53fa770** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/armenia — used by entry-requirements.json:AM>ME
+- **data-b4abcc7a9c** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/azerbaijan — used by entry-requirements.json:AZ>ME
+- **data-efabc64446** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/belarus — used by entry-requirements.json:BY>ME
+- **data-d0da769a54** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/russian-federation — used by entry-requirements.json:RU>ME
+- **data-e3644e452f** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/turkey — used by entry-requirements.json:TR>ME
+- **data-4fe60f06cf** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638884268062797702 — used by entry-requirements.json:IS>BA
+- **data-4f17edcc40** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886836641300367 — used by entry-requirements.json:NO>BA
+- **data-de7cb181b3** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638886764098495916 — used by entry-requirements.json:LI>BA
+- **data-e38e71b629** — fetch failed (fetch failed): https://www.mvp.gov.ba/bs/org_cmd57sdlc000nn43u2rk8pgsd_638887767276051162 — used by entry-requirements.json:CH>BA
+- **data-02d2c8688d** — fetch failed (HTTP 403): https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_3717_2023.htm — used by entry-requirements.json:AM>CO, entry-requirements.json:BY>CO, entry-requirements.json:XK>CO
+- **data-9e9d35e069** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/norway — used by entry-requirements.json:NO>ME
+- **data-7176157811** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/iceland — used by entry-requirements.json:IS>ME
+- **data-ea72ea1e2f** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/liechtenstein — used by entry-requirements.json:LI>ME
+- **data-6d0d8bd429** — fetch failed (fetch failed): https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/switzerland — used by entry-requirements.json:CH>ME
+- **data-677466c29b** — fetch failed (no readable content (62 chars: JS-rendered page or bot challenge)): https://www.retsinformation.dk/eli/retsinfo/2020/9906 — used by overstay-penalties.json:DK
+- **data-fed3f58f04** — fetch failed (no readable content (62 chars: JS-rendered page or bot challenge)): https://www.retsinformation.dk/eli/lta/2026/953 — used by overstay-penalties.json:DK
+- **data-f7e17e429f** — fetch failed (no readable content (8 chars: JS-rendered page or bot challenge)): https://www.e-sbirka.cz/eli/cz/sb/1999/326/2026-06-12 — used by overstay-penalties.json:CZ
+- **data-ecea9d34fb** — fetch failed (no readable content (69 chars: JS-rendered page or bot challenge)): https://esta.cbp.dhs.gov/ — used by travel-authorisations.json:esta
+- **data-ab3888a94a** — fetch failed (HTTP 403): https://lovebali.baliprov.go.id/ — used by trip-charges.json:bali-tourist-levy
